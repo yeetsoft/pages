@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="https://pages.yeetsoft.net/badge/badge.js" defer></script>
 <title>YeetSoft — Yeet the subscription.</title>
 <meta name="description" content="A software group for the people. We ship small, useful tools that are free or yours for one payment — never rented.">
 <meta name="theme-color" content="#FF5A1F">
@@ -18,6 +17,8 @@
   --muted: #4A4640;
   --rule: #E3DCD0;
   --primary: #FF5A1F;
+  --card: #FFFFFF;
+  --on-ink-muted: #B9B1A5;
 
   --sans: "Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -35,10 +36,22 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--sans);
-  /* Header is flush to the top edge; the page fills the viewport on short content. */
+  /* Header is flush to the top edge; the ideas band is flush to the bottom. */
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+}
+
+main { flex: 1; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 /* ─── Header ─────────────────────────────────────────────────────────── */
@@ -95,16 +108,9 @@ body {
   text-wrap: pretty;
 }
 
-/* ─── Shipped list ───────────────────────────────────────────────────── */
+/* ─── Section label, shared by Products and Shipped so far ───────────── */
 
-.shipped {
-  padding: 32px var(--gutter) 40px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.shipped h2 {
+.section-label {
   margin: 0;
   font-family: var(--mono);
   font-size: 12px;
@@ -113,6 +119,134 @@ body {
   text-transform: uppercase;
   padding-bottom: 10px;
   border-bottom: 2px solid var(--ink);
+}
+
+/* ─── Products ───────────────────────────────────────────────────────────
+   The bigger, slower-growing things, featured above the small tools: one
+   card each, logo, name and a line of five words or fewer. The whole card
+   is the link (the name's ::after covers it), so there is one tab stop and
+   one accessible name per product. */
+
+.products {
+  padding: 32px var(--gutter) 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.product-grid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.product {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    "mark text"
+    "url  url";
+  align-items: center;
+  column-gap: 16px;
+  row-gap: 16px;
+  padding: 18px 18px 14px;
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  box-shadow: 5px 5px 0 var(--ink);
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.product:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 var(--ink);
+}
+
+.product:active {
+  transform: translate(3px, 3px);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.product:has(a:focus-visible) {
+  outline: 3px solid var(--primary);
+  outline-offset: 4px;
+}
+
+.product-mark {
+  grid-area: mark;
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--tint, var(--bg));
+}
+
+.product-mark svg { width: 72%; height: 72%; }
+
+.product-text { grid-area: text; min-width: 0; }
+
+.product h3 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.product h3 a {
+  color: inherit;
+  text-decoration: none;
+  outline: none;
+}
+
+.product h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.product p {
+  margin: 6px 0 0;
+  font-size: 16px;
+  line-height: 1.3;
+  color: var(--muted);
+}
+
+.product-url {
+  grid-area: url;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.product-url .arrow {
+  font-weight: 600;
+  color: var(--ink);
+  transition: transform 120ms ease;
+}
+
+.product:hover .product-url .arrow { transform: translate(2px, -2px); }
+
+/* ─── Shipped list ───────────────────────────────────────────────────── */
+
+.shipped {
+  padding: 32px var(--gutter) 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
 .tools {
@@ -161,6 +295,152 @@ body {
   color: var(--muted);
 }
 
+/* ─── Ideas band ─────────────────────────────────────────────────────────
+   The page's bookend: ink where the masthead is orange. The one place on
+   the site that sends anything, so it says so right under the button. */
+
+.ideas {
+  background: var(--ink);
+  color: var(--bg);
+  /* The extra room at the bottom keeps the last line clear of the badge. */
+  padding: 40px var(--gutter) 88px;
+  display: grid;
+  gap: 24px;
+}
+
+.ideas[hidden] { display: none; }
+
+.ideas h2 {
+  margin: 0;
+  font-size: clamp(34px, calc(2.47vw + 24.4px), 56px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.ideas h2 em {
+  font-style: normal;
+  color: var(--primary);
+}
+
+.ideas-copy p {
+  margin: 14px 0 0;
+  font-size: 17px;
+  line-height: 1.4;
+  max-width: 34ch;
+  color: var(--on-ink-muted);
+  text-wrap: pretty;
+}
+
+.idea-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.idea-form textarea {
+  display: block;
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+  padding: 14px 16px;
+  border: 2px solid var(--bg);
+  border-radius: 14px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 18px/1.4 var(--sans);
+}
+
+.idea-form textarea::placeholder { color: #8C857A; }
+
+.idea-form textarea:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+}
+
+.idea-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+}
+
+.idea-form button {
+  appearance: none;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: var(--primary);
+  color: var(--ink);
+  padding: 12px 20px;
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 var(--bg);
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.idea-form button:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--bg); }
+.idea-form button:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--bg); }
+.idea-form button:focus-visible { outline: 3px solid var(--bg); outline-offset: 3px; }
+.idea-form button:disabled { cursor: progress; opacity: 0.75; }
+
+.idea-hint {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--on-ink-muted);
+}
+
+.idea-actions:has(.idea-status:not(:empty)) .idea-hint { display: none; }
+
+/* A phone has no keyboard shortcut to offer. */
+@media (hover: none), (max-width: 639px) {
+  .idea-hint { display: none; }
+}
+
+.idea-status {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.idea-status:empty { display: none; }
+.idea-status[data-tone="ok"] { color: var(--primary); }
+.idea-status[data-tone="error"] { color: #FFB59A; }
+
+.idea-note {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--on-ink-muted);
+  max-width: 60ch;
+}
+
+.ideas-robots {
+  margin: 0;
+  padding-top: 18px;
+  border-top: 1px solid #3A3631;
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--on-ink-muted);
+  overflow-wrap: anywhere;
+}
+
+.ideas-robots code {
+  font-family: inherit;
+  color: var(--bg);
+  background: #2A2723;
+  padding: 2px 6px;
+  border-radius: 6px;
+  user-select: all;
+}
+
 /* ─── Tablet: name and blurb share a baseline, still one column ──────── */
 
 @media (min-width: 640px) {
@@ -172,6 +452,11 @@ body {
   }
   .tools a { font-size: 17px; white-space: nowrap; }
   .tools .blurb { font-size: 17px; line-height: 1.35; }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+  }
 }
 
 /* ─── Desktop: the mockup's larger mark, wordmark and type scale ─────── */
@@ -190,12 +475,44 @@ body {
   .hero h1 { line-height: 0.98; letter-spacing: -0.035em; }
   .hero p { font-size: 22px; }
 
+  .section-label { font-size: 13px; padding-bottom: 12px; }
+
+  .products {
+    padding-top: 44px;
+    padding-bottom: 12px;
+    gap: 24px;
+  }
+  .product-grid {
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 32px;
+  }
+  .product {
+    column-gap: 24px;
+    row-gap: 22px;
+    padding: 26px 28px 18px;
+    box-shadow: 6px 6px 0 var(--ink);
+  }
+  .product:hover { box-shadow: 9px 9px 0 var(--ink); }
+  .product-mark { width: 96px; height: 96px; border-radius: 16px; }
+  .product h3 { font-size: 46px; }
+  .product p { margin-top: 10px; font-size: 20px; }
+  .product-url { font-size: 14px; padding-top: 14px; }
+
   .shipped {
     padding-top: 40px;
-    padding-bottom: 48px;
+    padding-bottom: 56px;
     gap: 20px;
   }
-  .shipped h2 { font-size: 13px; padding-bottom: 12px; }
+
+  .ideas {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: 64px;
+    row-gap: 32px;
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+  .ideas-copy p { font-size: 20px; margin-top: 18px; }
+  .ideas-robots { grid-column: 1 / -1; }
 }
 
 /* ─── Wide: split the list into two columns ──────────────────────────────
@@ -208,6 +525,10 @@ body {
     columns: 2;
     column-gap: 56px;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product, .product-url .arrow, .idea-form button { transition: none; }
 }
 </style>
 </head>
@@ -230,8 +551,41 @@ body {
 </header>
 
 <main>
-  <section class="shipped">
-    <h2>Shipped so far</h2>
+  <section class="products" aria-labelledby="products-title">
+    <h2 class="section-label" id="products-title">Products</h2>
+
+    <ul class="product-grid">
+      <li class="product" style="--tint: #ECEEFC">
+        <!-- Hatch's own mark, as served at hatchships.com (packages/ui/src/brand/hatchMark.ts in yeetsoft/hatch). -->
+        <span class="product-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+          <defs><linearGradient id="hatch-mark-gradient" gradientUnits="userSpaceOnUse" x1="16.5" y1="12" x2="83.5" y2="96"><stop offset="0" stop-color="#0066cc"/><stop offset="1" stop-color="#4b2fc4"/></linearGradient></defs>
+          <path fill="url(#hatch-mark-gradient)" d="M19.62 34.63C25.24 17.57 37.62 5 50 5C62.8 5 75.61 18.44 80.93 36.38L71 34L50 44L29 32Z"/>
+          <path fill="url(#hatch-mark-gradient)" d="M19.62 41.63L29 39L50 51L71 41L80.93 43.38C82.57 48.91 83.5 54.87 83.5 61C83.5 80.5 68.53 96 50 96C31.47 96 16.5 80.5 16.5 61C16.5 54.22 17.64 47.64 19.62 41.63Z"/>
+        </svg></span>
+        <div class="product-text">
+          <h3><a href="https://www.hatchships.com/">Hatch</a></h3>
+          <p>Kanban for AI coding agents.</p>
+        </div>
+        <span class="product-url" aria-hidden="true">hatchships.com <span class="arrow">↗</span></span>
+      </li>
+      <li class="product" style="--tint: #E4F4EC">
+        <!-- Placeholder mark until Aviary has its own: a birdhouse, roof and body as two pieces like Hatch's. -->
+        <span class="product-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+          <defs><linearGradient id="aviary-mark-gradient" gradientUnits="userSpaceOnUse" x1="16" y1="8" x2="84" y2="96"><stop offset="0" stop-color="#14A06B"/><stop offset="1" stop-color="#0B6E8F"/></linearGradient></defs>
+          <path d="M14 46 L50 16 L86 46" fill="none" stroke="url(#aviary-mark-gradient)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+          <path fill="url(#aviary-mark-gradient)" fill-rule="evenodd" d="M25 51 L50 31 L75 51 V88 Q75 95 68 95 H32 Q25 95 25 88 Z M40 64 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0 Z"/>
+        </svg></span>
+        <div class="product-text">
+          <h3><a href="https://github.com/yeetsoft/aviary">Aviary</a></h3>
+          <p>Enterprise-grade cloud at home.</p>
+        </div>
+        <span class="product-url" aria-hidden="true">github.com/yeetsoft/aviary <span class="arrow">↗</span></span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="shipped" aria-labelledby="shipped-title">
+    <h2 class="section-label" id="shipped-title">Shipped so far</h2>
 
     <ul class="tools">
       <!-- projects:start -->
@@ -251,6 +605,90 @@ body {
     </ul>
   </section>
 </main>
+
+<!-- Hidden until the ideas intake is live: remove `hidden` to show it. -->
+<section class="ideas" id="ideas" aria-labelledby="ideas-title" hidden>
+  <div class="ideas-copy">
+    <h2 id="ideas-title">What should we <em>yeet</em> next?</h2>
+    <p>Tell us about a small tool you wish existed. One line is plenty. Weird is good.</p>
+  </div>
+
+  <form class="idea-form" method="post" action="https://ideas.yeetsoft.net/">
+    <label class="visually-hidden" for="idea">Your idea for a tool</label>
+    <textarea id="idea" name="idea" rows="3" maxlength="2000" required placeholder="A tiny tool that…"></textarea>
+    <input type="hidden" name="via" value="www">
+    <div class="idea-actions">
+      <button type="submit">Yeet it <span aria-hidden="true">→</span></button>
+      <span class="idea-hint" aria-hidden="true">or ⌘/Ctrl + Enter</span>
+      <p class="idea-status" role="status" aria-live="polite"></p>
+    </div>
+    <p class="idea-note">The one box on this site that sends what you type: just the idea. No name, no email, no tracking.</p>
+  </form>
+
+  <p class="ideas-robots">Got a robot with opinions? Point it here, one idea per line: <code>curl --data-binary @ideas.txt ideas.yeetsoft.net</code></p>
+</section>
+
+<script>
+(function () {
+  var form = document.querySelector('.idea-form');
+  if (!form || !window.fetch || !window.URLSearchParams) return;
+
+  var box = form.querySelector('textarea');
+  var button = form.querySelector('button');
+  var status = form.querySelector('.idea-status');
+  // ?preview fakes the round trip, so the sent state can be seen before the
+  // intake exists.
+  var preview = /[?&]preview(=|&|$)/.test(location.search);
+
+  function say(tone, text) {
+    status.dataset.tone = tone;
+    status.textContent = text;
+  }
+
+  // Without script the form posts and the intake answers 303 back to
+  // /?idea=sent#ideas.
+  if (/[?&]idea=sent(&|$)/.test(location.search)) {
+    say('ok', '✓ Got it. Into the bucket it goes.');
+  }
+
+  box.addEventListener('keydown', function (event) {
+    if (event.key === 'Enter' && (event.metaKey || event.ctrlKey)) {
+      event.preventDefault();
+      form.requestSubmit();
+    }
+  });
+
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var idea = box.value.trim();
+    if (idea.length < 3) {
+      say('error', 'A few more words, please.');
+      box.focus();
+      return;
+    }
+
+    button.disabled = true;
+    say('', 'Yeeting…');
+
+    // Form-encoded, so the browser sends it without a CORS preflight.
+    var body = new URLSearchParams({ idea: idea, via: 'www' });
+    var sent = preview
+      ? new Promise(function (resolve) { setTimeout(function () { resolve({ ok: true }); }, 500); })
+      : fetch(form.action, { method: 'POST', body: body });
+
+    sent.then(function (response) {
+      if (!response.ok) throw new Error(String(response.status));
+      box.value = '';
+      say('ok', '✓ Got it. Into the bucket it goes. Got another?');
+      box.focus();
+    }).catch(function () {
+      say('error', 'That didn’t go through. Try again in a minute.');
+    }).then(function () {
+      button.disabled = false;
+    });
+  });
+})();
+</script>
 
 </body>
 </html>
