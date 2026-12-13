@@ -308,8 +308,6 @@ main { flex: 1; }
   gap: 24px;
 }
 
-.ideas[hidden] { display: none; }
-
 .ideas h2 {
   margin: 0;
   font-size: clamp(34px, calc(2.47vw + 24.4px), 56px);
@@ -606,14 +604,13 @@ main { flex: 1; }
   </section>
 </main>
 
-<!-- Hidden until the ideas intake is live: remove `hidden` to show it. -->
-<section class="ideas" id="ideas" aria-labelledby="ideas-title" hidden>
+<section class="ideas" id="ideas" aria-labelledby="ideas-title">
   <div class="ideas-copy">
     <h2 id="ideas-title">What should we <em>yeet</em> next?</h2>
     <p>Tell us about a small tool you wish existed. One line is plenty. Weird is good.</p>
   </div>
 
-  <form class="idea-form" method="post" action="https://ideas.yeetsoft.net/">
+  <form class="idea-form" method="post" action="https://www.yeetsoft.net/ideas">
     <label class="visually-hidden" for="idea">Your idea for a tool</label>
     <textarea id="idea" name="idea" rows="3" maxlength="2000" required placeholder="A tiny tool that…"></textarea>
     <input type="hidden" name="via" value="www">
@@ -625,7 +622,7 @@ main { flex: 1; }
     <p class="idea-note">The one box on this site that sends what you type: just the idea. No name, no email, no tracking.</p>
   </form>
 
-  <p class="ideas-robots">Got a robot with opinions? Point it here, one idea per line: <code>curl --data-binary @ideas.txt ideas.yeetsoft.net</code></p>
+  <p class="ideas-robots">Got a robot with opinions? Point it here, one idea per line: <code>curl --data-binary @ideas.txt https://www.yeetsoft.net/ideas</code></p>
 </section>
 
 <script>
