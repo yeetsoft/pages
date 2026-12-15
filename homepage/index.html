@@ -25,6 +25,11 @@
 
   /* Fluid between the two mockups: 24px @ 390px wide → 80px @ 1280px wide. */
   --gutter: clamp(24px, calc(6.292vw - 0.54px), 80px);
+
+  /* The same two widths: a band's top and bottom padding, 48px → 96px, and
+     the gap between a section label and what follows it, 24px → 36px. */
+  --band-y: clamp(48px, calc(5.393vw + 26.97px), 96px);
+  --band-gap: clamp(24px, calc(1.348vw + 18.74px), 36px);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -59,10 +64,10 @@ main { flex: 1; }
 .masthead {
   background: var(--primary);
   color: var(--ink);
-  padding: 28px var(--gutter) 36px;
+  padding: var(--band-y) var(--gutter);
   display: flex;
   flex-direction: column;
-  gap: 26px;
+  gap: 32px;
 }
 
 .brand {
@@ -128,12 +133,10 @@ main { flex: 1; }
    one accessible name per product. */
 
 .products {
-  /* The ink band that follows needs real air above it, not the 8px this
-     section used to end on when the list ran straight into it. */
-  padding: 32px var(--gutter);
+  padding: var(--band-y) var(--gutter);
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: var(--band-gap);
 }
 
 .product-grid {
@@ -142,7 +145,7 @@ main { flex: 1; }
   list-style: none;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 18px;
+  gap: 22px;
 }
 
 .product {
@@ -252,10 +255,10 @@ main { flex: 1; }
 .featured {
   background: var(--ink);
   color: var(--bg);
-  padding: 40px var(--gutter);
+  padding: var(--band-y) var(--gutter);
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: var(--band-gap);
 }
 
 .featured .section-label { border-bottom-color: var(--bg); }
@@ -266,7 +269,7 @@ main { flex: 1; }
   list-style: none;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 18px;
+  gap: 22px;
 }
 
 .feature {
@@ -368,10 +371,10 @@ main { flex: 1; }
 /* ─── Shipped list ───────────────────────────────────────────────────── */
 
 .shipped {
-  padding: 32px var(--gutter) 40px;
+  padding: var(--band-y) var(--gutter);
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: var(--band-gap);
 }
 
 .tools {
@@ -428,10 +431,9 @@ main { flex: 1; }
 .ideas {
   background: var(--ink);
   color: var(--bg);
-  /* The extra room at the bottom keeps the last line clear of the badge. */
-  padding: 40px var(--gutter) 88px;
+  padding: var(--band-y) var(--gutter);
   display: grid;
-  gap: 24px;
+  gap: var(--band-gap);
 }
 
 .ideas h2 {
@@ -579,23 +581,19 @@ main { flex: 1; }
 
   .product-grid {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 24px;
+    gap: 28px;
   }
 
   .feature-grid {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 24px;
+    gap: 28px;
   }
 }
 
 /* ─── Desktop: the mockup's larger mark, wordmark and type scale ─────── */
 
 @media (min-width: 900px) {
-  .masthead {
-    padding-top: 48px;
-    padding-bottom: 60px;
-    gap: 36px;
-  }
+  .masthead { gap: 44px; }
   .brand { gap: 14px; }
   .brand svg { width: 48px; height: 48px; }
   .brand-name { font-size: 30px; }
@@ -606,14 +604,9 @@ main { flex: 1; }
 
   .section-label { font-size: 13px; padding-bottom: 12px; }
 
-  .products {
-    padding-top: 44px;
-    padding-bottom: 44px;
-    gap: 24px;
-  }
   .product-grid {
     grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
-    gap: 32px;
+    gap: 40px;
   }
   .product {
     column-gap: 24px;
@@ -627,14 +620,9 @@ main { flex: 1; }
   .product p { margin-top: 10px; font-size: 20px; }
   .product-url { font-size: 14px; padding-top: 14px; }
 
-  .featured {
-    padding-top: 56px;
-    padding-bottom: 56px;
-    gap: 24px;
-  }
   .feature-grid {
     grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
-    gap: 32px;
+    gap: 40px;
   }
   .feature {
     column-gap: 24px;
@@ -647,18 +635,10 @@ main { flex: 1; }
   .feature h3 { font-size: 34px; }
   .feature p { margin-top: 10px; font-size: 17px; }
 
-  .shipped {
-    padding-top: 40px;
-    padding-bottom: 56px;
-    gap: 20px;
-  }
-
   .ideas {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     column-gap: 64px;
-    row-gap: 32px;
-    padding-top: 64px;
-    padding-bottom: 64px;
+    row-gap: var(--band-gap);
   }
   .ideas-copy p { font-size: 20px; margin-top: 18px; }
   .ideas-robots { grid-column: 1 / -1; }
