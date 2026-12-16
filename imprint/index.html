@@ -776,7 +776,7 @@
           let dataUrl;
           if (file.type === "application/pdf") {
             const buf = await file.arrayBuffer();
-            const pdf = await pdfjsLib.getDocument({ data: buf }).promise;
+            const pdf = await pdfjsLib.getDocument({ data: buf, isEvalSupported: false }).promise;
             const page = await pdf.getPage(1);
             const vp = page.getViewport({ scale: 1 });
             const cv = document.createElement("canvas");
