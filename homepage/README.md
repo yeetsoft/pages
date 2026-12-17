@@ -4,19 +4,19 @@ The YeetSoft front door: one page that features the products (Hatch, Aviary), in
 
 ## The page, top to bottom
 
-1. **Header**: the wordmark, "Yeet the subscription.", two lines of copy and one link, "Browse the web apps". Three decorative bursts, the biggest carrying the badge's slingshot.
+1. **Header**: the wordmark, a button "Why we work this way" (opens the `#why` sheet), "Yeet the subscription.", two lines of copy and one link, "Browse the web apps". Three decorative bursts, the biggest carrying the badge's slingshot.
 2. **Products**: hand-written cards for Hatch and Aviary.
-3. **Free and clear web apps** (`#apps`): a short intro and three points, then:
+3. **Free and clear web apps** (`#apps`): a short intro and three points with a soft button "How these apps work" (opens the `#free` sheet), then:
    - **Featured**: generated cards, one per project whose manifest sets `featured: true`.
    - **All the web apps** (`#all`): generated, every listed project once, in six groups.
 4. **Ideas band** (`#ideas`): "What should we yeet next?" and the form.
-5. **Footer**: the wordmark and one link, "Suggest a tool".
+5. **Footer**: the wordmark and three links: "Why we work this way", "How the web apps work" and "Suggest a tool".
 
 The page follows the system's light or dark setting. Every colour is a `light-dark()` pair; a browser without that function gets the light palette from an `@supports not` block. There is no theme button.
 
 ## Files
 
-- `index.html`: the whole page: markup, styles, the wordmark and the product marks in one file. Fonts load from Google Fonts. The only other request is the ideas form's POST, sent only when someone submits it. No build step.
+- `index.html`: the whole page: markup, styles, the two sheets, their script, the wordmark and the product marks in one file. Fonts load from Google Fonts. The only other request is the ideas form's POST, sent only when someone submits it. No build step.
 - `favicon.svg`: the icon.
 - `marks/`: one SVG per featured tool (`<folder>.svg`), shown on its card in Featured. Added by hand; the generator only checks the file is there.
 
@@ -33,6 +33,14 @@ Open `index.html` in a browser.
 ## Editing
 
 The Products cards are hand-written in `index.html`: logo, name, a line of five words or fewer, and the link. Hatch's mark is copied from hatchships.com. Aviary's birdhouse is a placeholder until Aviary has a mark of its own. The starburst is the badge's own outline (`SPLAT_PATH` in `projects/badge/badge.js`), pasted into the `burst` symbol.
+
+### The two sheets
+
+`#why` ("Small tools should be owned, not rented.") and `#free` ("Free, and yours.") are `<dialog class="sheet">` elements after the footer; their words are in `index.html` and nowhere else. A button or link to `#why` or `#free` opens one over the page, the page opened at `/#why` or `/#free` shows it at once, and Escape, Close, a click on the backdrop and Back close it and leave the address with no hash. Opening a sheet floods orange from where the visitor clicked (from the middle of the link for Enter, and not at all for a page opened on the hash); with `prefers-reduced-motion: reduce` a sheet opens and closes at once. The flood's origin is read from custom properties on the dialog by `::backdrop`, so a browser where `::backdrop` does not inherit them floods from the middle.
+
+Without script, or a browser with no `<dialog>`, the page reads whole and the ideas form posts; the sheet links do nothing. The second script in `index.html` is the sheets' alone and returns at once where `showModal` is missing.
+
+The `#free` fine print is a claim about every app, so change it only after checking the apps: no `document.cookie`, no analytics or beacon, and the only request that carries something of the visitor's is Homing's map tiles from OpenStreetMap, after "Show streets" is pressed.
 
 The ideas band is live and posts to the intake at `https://www.yeetsoft.net/ideas`, the same site as the page, so the browser sends it with no CORS preflight. A no-script post gets a 303 back to `/?idea=sent#ideas`, which the page's inline script turns into "Got it". Open the page with `?preview` to fake the round trip and see the sent state with no backend.
 
@@ -60,4 +68,4 @@ A group with no listed project is left out. The groups written take the colours 
 
 ## Not checked by a person
 
-Not checked by a person on a phone, in Safari or in Firefox. It was rendered in headless Chromium at 390 and 1280 px wide, in light and dark. Dark was rendered with the colour scheme pinned in a copy of the page, because the headless build ignored the preferred-scheme switch; the `light-dark()` tokens are the same ones.
+Not checked by a person on a phone, in Safari or in Firefox. It was rendered in headless Edge (Chromium) at 390 and 1280 px wide, in light and dark, and the sheets were driven over the DevTools protocol: opening from a click, from Enter and from `/#why` and `/#free`; closing with Escape (also twice fast), Close, the backdrop and Back; a drag out of the sheet; sheet to sheet; "Suggest a tool" and "Browse the web apps"; reduced motion. Dark and reduced motion were set with `Emulation.setEmulatedMedia`, which this build honours. Screenshots are in `docs/screenshots/pyc-996/`.

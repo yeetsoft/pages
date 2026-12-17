@@ -72,7 +72,7 @@ a { color: inherit; }
   color: var(--orange);
   filter: drop-shadow(var(--drop, 8px) var(--drop, 8px) 0 var(--ink));
 }
-.burst svg, .dot svg {
+.burst svg, .dot svg, .sticker svg {
   display: block; width: 100%; height: 100%; overflow: visible;
   fill: currentColor; stroke: var(--ink); stroke-width: 2.5px; stroke-linejoin: round;
 }
@@ -96,6 +96,7 @@ a { color: inherit; }
 .btn:hover { translate: -1px -1px; box-shadow: 5px 5px 0 var(--btn-slab, var(--ink)); }
 .btn:active { translate: 3px 3px; box-shadow: 1px 1px 0 var(--btn-slab, var(--ink)); }
 .btn:focus-visible { outline-color: var(--ink); border-radius: 12px; }
+.btn-soft { color: var(--ink); background: color-mix(in srgb, var(--sage) 30%, var(--paper)); }
 .link { font-weight: 600; text-decoration-thickness: 2px; text-underline-offset: .22em; }
 .link:hover { text-decoration-color: var(--orange); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; }
@@ -106,6 +107,11 @@ main { overflow-x: clip; }
 .top { display: flex; align-items: center; justify-content: space-between; padding-block: clamp(22px, 3.6vw, 44px); }
 .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.65rem; letter-spacing: -.035em; text-decoration: none; }
 .brand svg { width: 40px; height: 40px; }
+@media (max-width: 640px) {
+  .top { gap: 14px; }
+  .brand { flex: none; }
+  .top .btn { padding: .55em .85em .6em; font-size: .95rem; text-align: left; }
+}
 .hero h1 {
   margin-top: clamp(20px, 4.2vw, 56px);
   font-size: clamp(3.3rem, 10vw, 8rem); font-weight: 800; line-height: .9; letter-spacing: -.035em;
@@ -168,6 +174,7 @@ main { overflow-x: clip; }
 
 /* ───────── Free and clear web apps: the intro ───────── */
 .clear { position: relative; }
+.clear .actions { margin-top: clamp(26px, 3vw, 38px); }
 .clear-lede { max-width: 36rem; text-wrap: pretty; margin-top: clamp(16px, 2vw, 24px); font-size: clamp(1.2rem, 1.75vw, 1.45rem); line-height: 1.38; letter-spacing: -.01em; }
 .points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px clamp(24px, 4vw, 56px); margin-top: clamp(30px, 4vw, 52px); }
 .points li { display: grid; grid-template-columns: 30px 1fr; gap: 2px 14px; }
@@ -255,6 +262,59 @@ main { overflow-x: clip; }
 /* ───────── Footer ───────── */
 .foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; margin-top: clamp(40px, 5vw, 64px); padding-bottom: clamp(36px, 5vw, 64px); }
 .foot nav { display: flex; flex-wrap: wrap; gap: 10px 26px; }
+
+/* ───────── Sheets (why we work this way, how the web apps work) ─────────
+   A sheet over the dimmed page, with a visible Close / esc control.
+   Opening one still throws paint: orange floods out from where you clicked,
+   then settles into the dim backdrop as the sheet pops in. */
+dialog.sheet {
+  width: min(100% - 28px, 780px); max-width: none; max-height: none;
+  margin: auto; padding: 0; overflow: visible;
+  background: var(--paper); color: var(--ink);
+  border: 2px solid var(--ink); border-radius: 22px;
+  box-shadow: 10px 10px 0 var(--slab);
+}
+dialog.sheet:focus-visible { outline: none; }
+dialog.sheet::backdrop { background: rgb(20 19 15 / .66); }
+.sheet-scroll { max-height: calc(100dvh - 96px); overflow: auto; overscroll-behavior: contain; border-radius: 20px; }
+.sheet-bar { position: sticky; top: 0; z-index: 1; display: flex; justify-content: flex-end; padding: 14px 14px 0; pointer-events: none; }
+.close {
+  display: inline-flex; align-items: center; gap: 9px; padding: 7px 9px 7px 15px;
+  font: 700 .98rem/1.1 var(--display); color: var(--ink);
+  background: var(--surface); border: 2px solid var(--ink); border-radius: 999px;
+  cursor: pointer; pointer-events: auto;
+}
+.close:hover { background: color-mix(in srgb, var(--sage) 30%, var(--surface)); }
+.close kbd { padding: 3px 7px 4px; font: 600 .72rem/1 var(--mono); color: var(--muted); border: 1.5px solid currentColor; border-radius: 6px; }
+.close:focus-visible { border-radius: 999px; }
+@media (hover: none) { .close { padding-right: 15px; } .close kbd { display: none; } }
+.sticker { position: absolute; top: -40px; left: -36px; width: 100px; aspect-ratio: 1; color: var(--orange); rotate: -8deg; pointer-events: none; filter: drop-shadow(4px 4px 0 var(--ink)); }
+.sheet-body { padding: 0 clamp(22px, 6vw, 56px) clamp(30px, 5vw, 52px); }
+.sheet h2 { text-wrap: balance; font-size: clamp(2.1rem, 5vw, 3.3rem); font-weight: 800; line-height: .98; letter-spacing: -.03em; }
+.sheet-lede { margin-top: 16px; font-size: clamp(1.125rem, 1.6vw, 1.3rem); line-height: 1.4; letter-spacing: -.01em; }
+.tenets { display: grid; gap: clamp(22px, 2.8vw, 30px); margin-top: clamp(28px, 4vw, 42px); }
+.tenets li { display: grid; grid-template-columns: 30px 1fr; gap: 5px 14px; }
+.tenets .dot { grid-row: span 2; margin-top: 1px; }
+.tenets h3 { font-size: clamp(1.3rem, 2vw, 1.55rem); font-weight: 800; line-height: 1.15; letter-spacing: -.02em; }
+.tenets p { grid-column: 2; color: var(--muted); }
+.fine { margin-top: clamp(26px, 3.4vw, 38px); padding-left: 44px; font-size: .9375rem; color: var(--muted); }
+.sheet .actions { margin-top: clamp(28px, 4vw, 40px); padding-left: 44px; }
+@media (max-width: 640px) {
+  .sticker { top: -44px; left: -6px; width: 84px; }
+  .sheet-body { padding-top: 4px; }
+  .fine, .sheet .actions { padding-left: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog.sheet[open]:not(.instant) { animation: pop .36s cubic-bezier(.2, 1.35, .4, 1) .2s both; }
+  dialog.sheet[open]:not(.instant)::backdrop { animation: flood .5s cubic-bezier(.4, .1, .3, 1) both, settle .4s ease-out .26s both; }
+  dialog.sheet.closing[open] { animation: unpop .18s ease-in both; }
+  dialog.sheet.closing[open]::backdrop { animation: fade .22s ease-in both; }
+}
+@keyframes pop { from { opacity: 0; scale: .9; translate: 0 18px; } }
+@keyframes unpop { to { opacity: 0; scale: .96; } }
+@keyframes fade { to { opacity: 0; } }
+@keyframes settle { from { background: #FF5A1F; } }
+@keyframes flood { from { clip-path: circle(0 at var(--x, 50%) var(--y, 50%)); } to { clip-path: circle(150vmax at var(--x, 50%) var(--y, 50%)); } }
 </style>
 </head>
 <body>
@@ -277,6 +337,7 @@ main { overflow-x: clip; }
   <div class="wrap">
     <div class="top">
       <a class="brand" href="./" aria-label="YeetSoft home"><svg aria-hidden="true"><use href="#logo"/></svg>YeetSoft</a>
+      <a class="btn" href="#why">Why we work this way</a>
     </div>
     <h1>Yeet the<br>subscription.</h1>
     <p class="hero-lede">A software group for the people. We ship small, useful tools that are free or yours for one payment — never rented.</p>
@@ -325,6 +386,7 @@ main { overflow-x: clip; }
         <li><span class="dot dot-sage" aria-hidden="true"><svg><use href="#burst"/></svg></span><b>Nothing to sign up for</b><p>No account and no cookies. Open the page and it works.</p></li>
         <li><span class="dot dot-blue" aria-hidden="true"><svg><use href="#burst"/></svg></span><b>Your files stay with you</b><p>Each tool runs in your browser, on your own device. Nothing is sent to us.</p></li>
       </ul>
+      <div class="actions"><a class="btn btn-soft" href="#free">How these apps work</a></div>
     </div>
 
     <div class="featured">
@@ -456,9 +518,58 @@ main { overflow-x: clip; }
 <footer class="foot wrap">
   <span class="brand"><svg aria-hidden="true"><use href="#logo"/></svg>YeetSoft</span>
   <nav aria-label="More about YeetSoft">
+    <a class="link" href="#why">Why we work this way</a>
+    <a class="link" href="#free">How the web apps work</a>
     <a class="link" href="#ideas">Suggest a tool</a>
   </nav>
 </footer>
+
+<!-- ───────── Sheet: why we work this way ───────── -->
+<dialog class="sheet" id="why" aria-labelledby="why-title">
+  <div class="sticker" aria-hidden="true"><svg viewBox="0 0 160 160"><use href="#burst"/><g transform="translate(36 36) scale(0.7333)"><path d="M22 22 L46 58 L70 22 M46 58 L46 106" fill="none" stroke="#14120F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 22 L98 76 M70 22 L98 76" fill="none" stroke="#FAF7F2" stroke-width="3" stroke-linecap="round"/><circle cx="98" cy="76" r="12" fill="#FAF7F2" stroke="none"/></g></svg></div>
+  <div class="sheet-scroll">
+    <div class="sheet-bar"><button class="close" type="button" data-close>Close <kbd>esc</kbd></button></div>
+    <div class="sheet-body">
+      <h2 id="why-title">Small tools should be owned, not rented.</h2>
+      <p class="sheet-lede">YeetSoft is a software group for the people. This is the thinking behind what we make.</p>
+      <ul class="tenets">
+        <li><span class="dot" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Rent crept into everything</h3><p>Tools that do one small job, like merging two PDFs or resizing a photo, now come with a monthly fee and an account. The job hasn’t changed. Only the billing has.</p></li>
+        <li><span class="dot dot-sage" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>A small tool can be finished</h3><p>We build things that do one job and then get out of your way. No feed, no dashboard, and no reason to come back until you need it again.</p></li>
+        <li><span class="dot dot-blue" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Free, or bought once</h3><p>Most of what we ship costs nothing. When something is big enough to charge for, you pay one time and keep it. We don’t rent software.</p></li>
+        <li><span class="dot" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Your work is yours</h3><p>Our web apps run in your browser, so your files stay on your device. No cookies, no trackers, no ads, and no account asking for your email.</p></li>
+        <li><span class="dot dot-sage" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>You tell us what’s next</h3><p>The best ideas for small tools come from people who needed one yesterday. If there’s a tool you wish existed, tell us about it.</p></li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href="#ideas">Suggest a tool</a>
+        <a class="link" href="#apps">Browse the web apps</a>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<!-- ───────── Sheet: how the web apps work ───────── -->
+<dialog class="sheet" id="free" aria-labelledby="free-title">
+  <div class="sticker" aria-hidden="true"><svg viewBox="0 0 160 160"><use href="#burst"/><g transform="translate(36 36) scale(0.7333)"><path d="M22 22 L46 58 L70 22 M46 58 L46 106" fill="none" stroke="#14120F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 22 L98 76 M70 22 L98 76" fill="none" stroke="#FAF7F2" stroke-width="3" stroke-linecap="round"/><circle cx="98" cy="76" r="12" fill="#FAF7F2" stroke="none"/></g></svg></div>
+  <div class="sheet-scroll">
+    <div class="sheet-bar"><button class="close" type="button" data-close>Close <kbd>esc</kbd></button></div>
+    <div class="sheet-body">
+      <h2 id="free-title">Free, and yours.</h2>
+      <p class="sheet-lede">Every web app here follows the same rules. Here they are without the jargon.</p>
+      <ul class="tenets">
+        <li><span class="dot" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Is it really free?</h3><p>Yes. There is no trial that runs out, no paid plan, no upsell and no ads. We think small tools should be free or bought once, never rented.</p></li>
+        <li><span class="dot dot-sage" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Do I need an account?</h3><p>No. The apps don’t ask you to sign up and don’t set cookies. Open the page and start.</p></li>
+        <li><span class="dot dot-blue" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Where do my files go?</h3><p>Nowhere. Each app runs in your browser, which means your own phone or computer does the work. The PDF you sign or the photo you crop never leaves your device.</p></li>
+        <li><span class="dot" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Does it remember anything?</h3><p>Some apps keep things handy for next time, like a signature or your invoice details. Those are saved in your browser’s own storage, on your device, and you can clear them whenever you like.</p></li>
+        <li><span class="dot dot-sage" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Are you watching what I do?</h3><p>No. The apps carry no analytics and no trackers. What you type, open or make isn’t sent to us or to anyone else.</p></li>
+      </ul>
+      <p class="fine">The fine print: a few apps fetch a font, a code library or a model from a public host, such as a CDN or Hugging Face, and those requests carry nothing of yours. One sends a little: Homing’s “Show streets” asks OpenStreetMap for map tiles, which tells it roughly where you are, and only once you press it. Our host keeps no access log. It tallies requests in total, and a firewall counts each address’s requests for five minutes to stop floods, then forgets them. The suggestion box on this page is the one place that sends us what you type.</p>
+      <div class="actions">
+        <a class="btn" href="#all">Browse the web apps</a>
+        <a class="link" href="#why">Why we work this way</a>
+      </div>
+    </div>
+  </div>
+</dialog>
 
 <script>
 (function () {
@@ -519,6 +630,122 @@ main { overflow-x: clip; }
       button.disabled = false;
     });
   });
+})();
+</script>
+
+<script>
+(function () {
+  // The two sheets, #why and #free. With no <dialog> support, or no script,
+  // the links do nothing and the page reads as it is.
+  if (typeof HTMLDialogElement !== 'function' || !HTMLDialogElement.prototype.showModal) return;
+
+  var calm = matchMedia('(prefers-reduced-motion: reduce)');
+  var sheets = {};
+  [].forEach.call(document.querySelectorAll('dialog.sheet'), function (d) { sheets[d.id] = d; });
+  var pressed = null;   // where the last pointer press began
+  var leaving = null;   // the sheet a history.back() is already closing
+
+  function current() {
+    for (var id in sheets) if (sheets[id].open) return sheets[id];
+    return null;
+  }
+
+  // Our own history entry is the one whose state names the sheet. Replacing
+  // the address keeps that marker if it was there, so Escape still steps back
+  // from an entry we pushed and never from one the visitor arrived on.
+  function setHash(hash, push) {
+    var ours = (push || !!(history.state && history.state.sheet)) && !!sheets[hash];
+    try {
+      history[push ? 'pushState' : 'replaceState'](ours ? { sheet: hash } : null, '', hash ? '#' + hash : location.pathname + location.search);
+    } catch (e) {}
+  }
+
+  function open(id, from, opts) {
+    opts = opts || {};
+    var d = sheets[id];
+    if (!d || d.open) return;
+    d.style.setProperty('--x', from ? from.x + 'px' : '50%');
+    d.style.setProperty('--y', from ? from.y + 'px' : '50%');
+    d.classList.toggle('instant', !!opts.instant);
+    d.classList.remove('closing');
+    leaving = null;
+    d.showModal();
+    d.querySelector('.sheet-scroll').scrollTop = 0;
+    if (opts.push !== false) setHash(id, true);
+  }
+
+  function close(d, then) {
+    if (!d || !d.open) { if (then) then(); return; }
+    function done() { d.classList.remove('closing'); d.close(); if (then) then(); }
+    if (calm.matches) return done();
+    d.classList.add('closing');
+    setTimeout(done, 230);
+  }
+
+  // Leave a sheet: step back if we pushed a history entry, else just close.
+  function dismiss() {
+    var d = current();
+    if (!d || leaving === d) return;
+    if (history.state && history.state.sheet === d.id) { leaving = d; history.back(); }
+    else close(d, function () { setHash('', false); });
+  }
+
+  document.addEventListener('pointerdown', function (e) { pressed = e.target; });
+
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('[data-close]')) return dismiss();
+    var here = current();
+    if (here && e.target === here) {            // a click on the backdrop
+      var r = here.getBoundingClientRect();
+      var outside = e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+      // Only if the press began there too, so a text selection dragged out of the sheet stays open.
+      if (outside && pressed === here) dismiss();
+      return;
+    }
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.hash.slice(1);
+    if (!id) return;
+    var box = a.getBoundingClientRect();
+    // A click starts the flood where it landed; Enter has no position, so it starts mid-link.
+    var from = e.detail ? { x: e.clientX, y: e.clientY } : { x: box.left + box.width / 2, y: box.top + box.height / 2 };
+    if (sheets[id]) {
+      e.preventDefault();
+      if (here) close(here, function () { setHash(id, false); open(id, null, { push: false, instant: true }); });
+      else open(id, from);
+    } else if (here) {
+      // A link from inside a sheet to a section of the page.
+      e.preventDefault();
+      close(here, function () {
+        setHash(id, false);
+        var target = document.getElementById(id);
+        if (target) target.scrollIntoView();
+      });
+    }
+  });
+
+  Object.keys(sheets).forEach(function (id) {
+    var d = sheets[id];
+    d.addEventListener('cancel', function (e) { e.preventDefault(); dismiss(); });
+    // Chrome lets a second Escape close a sheet without a cancel. Tidy the address the way dismiss does.
+    d.addEventListener('close', function () {
+      d.classList.remove('closing');
+      if (leaving === d) leaving = null;
+      if (location.hash !== '#' + d.id) return;
+      if (history.state && history.state.sheet === d.id) history.back();
+      else setHash('', false);
+    });
+  });
+
+  // Back, forward and a page opened at /#why or /#free keep working.
+  function sync(instant) {
+    var id = location.hash.slice(1);
+    var here = current();
+    if (here && here.id !== id) close(here, function () { if (sheets[id]) open(id, null, { push: false, instant: true }); });
+    else if (!here && sheets[id]) open(id, null, { push: false, instant: instant });
+  }
+  addEventListener('popstate', function () { sync(false); });
+  sync(true);
 })();
 </script>
 
