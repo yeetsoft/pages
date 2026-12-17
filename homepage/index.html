@@ -7,6 +7,18 @@
 <meta name="description" content="A software group for the people. Small, useful tools that are free or yours for one payment — never rented.">
 <meta name="theme-color" content="#F8F5EF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#161511" media="(prefers-color-scheme: dark)">
+<script>
+  /* A pinned theme is applied before first paint. Nothing pinned, or any other
+     value, follows the system. */
+  try {
+    var t = localStorage.getItem('yeetsoft.theme');
+    if (t === 'light' || t === 'dark') {
+      document.documentElement.dataset.theme = t;
+      var m = document.querySelectorAll('meta[name="theme-color"]');
+      for (var i = 0; i < m.length; i++) m[i].content = t === 'dark' ? '#161511' : '#F8F5EF';
+    }
+  } catch (e) {}
+</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +48,10 @@
   --mono: "IBM Plex Mono", ui-monospace, monospace;
   --gutter: clamp(20px, 5.4vw, 78px);
 }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 @supports not (color: light-dark(#000, #fff)) {
+  .theme { display: none; }   /* one palette, so a button that does nothing is worse than none */
   :root {
     --paper: #F8F5EF;
     --surface: #FFFFFF;
@@ -107,6 +122,17 @@ main { overflow-x: clip; }
 .top { display: flex; align-items: center; justify-content: space-between; padding-block: clamp(22px, 3.6vw, 44px); }
 .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.65rem; letter-spacing: -.035em; text-decoration: none; }
 .brand svg { width: 40px; height: 40px; }
+.top-end { display: flex; align-items: center; gap: 14px; }
+.theme {
+  flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0;
+  color: var(--ink); background: var(--surface);
+  border: 2px solid var(--ink); border-radius: 50%; cursor: pointer;
+}
+.theme svg { width: 20px; height: 20px; }
+@media (prefers-reduced-motion: no-preference) {
+  .theme { transition: rotate .3s; }
+  .theme:hover { rotate: 180deg; }
+}
 @media (max-width: 640px) {
   .top { gap: 14px; }
   .brand { flex: none; }
@@ -337,7 +363,12 @@ dialog.sheet::backdrop { background: rgb(20 19 15 / .66); }
   <div class="wrap">
     <div class="top">
       <a class="brand" href="./" aria-label="YeetSoft home"><svg aria-hidden="true"><use href="#logo"/></svg>YeetSoft</a>
-      <a class="btn" href="#why">Why we work this way</a>
+      <div class="top-end">
+        <a class="btn" href="#why">Why we work this way</a>
+        <button class="theme" type="button" id="theme" aria-label="Switch to dark mode">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+        </button>
+      </div>
     </div>
     <h1>Yeet the<br>subscription.</h1>
     <p class="hero-lede">A software group for the people. We ship small, useful tools that are free or yours for one payment — never rented.</p>
@@ -630,6 +661,28 @@ dialog.sheet::backdrop { background: rgb(20 19 15 / .66); }
       button.disabled = false;
     });
   });
+})();
+</script>
+
+<script>
+(function () {
+  // The theme button: follows the system until a press pins a theme.
+  var btn = document.getElementById('theme');
+  if (!btn) return;
+  var root = document.documentElement;
+  var system = matchMedia('(prefers-color-scheme: dark)');
+  function isDark() { return (root.dataset.theme || (system.matches ? 'dark' : 'light')) === 'dark'; }
+  function label() { btn.setAttribute('aria-label', isDark() ? 'Switch to light mode' : 'Switch to dark mode'); }
+  btn.addEventListener('click', function () {
+    var next = isDark() ? 'light' : 'dark';
+    root.dataset.theme = next;
+    var m = document.querySelectorAll('meta[name="theme-color"]');
+    for (var i = 0; i < m.length; i++) m[i].content = next === 'dark' ? '#161511' : '#F8F5EF';
+    try { localStorage.setItem('yeetsoft.theme', next); } catch (e) {}
+    label();
+  });
+  if (system.addEventListener) system.addEventListener('change', label); else system.addListener(label);
+  label();
 })();
 </script>
 
