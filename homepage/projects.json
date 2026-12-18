@@ -296,6 +296,13 @@
       "url": "https://pages.yeetsoft.net/take/"
     },
     {
+      "folder": "trace",
+      "name": "Trace",
+      "blurb": "A logo picture in, a clean SVG out.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/trace/"
+    },
+    {
       "folder": "tuning-fork",
       "name": "Tuning Fork",
       "blurb": "Tuner, metronome and drone, nothing uploaded.",
