@@ -1,0 +1,327 @@
+{
+  "v": 1,
+  "pages": [
+    {
+      "folder": "aloud",
+      "name": "Aloud",
+      "blurb": "Any text read aloud in a natural voice. Nothing uploaded.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/aloud/"
+    },
+    {
+      "folder": "binary-clock",
+      "name": "Binary Clock",
+      "blurb": "Tells the time in binary, lit like old Edison bulbs.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/binary-clock/"
+    },
+    {
+      "folder": "binder",
+      "name": "Binder",
+      "blurb": "Merge, split, reorder and rotate PDFs. Nothing uploaded.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/binder/"
+    },
+    {
+      "folder": "capo",
+      "name": "Capo",
+      "blurb": "Chord charts from text, in any key, as PDF and Word.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/capo/"
+    },
+    {
+      "folder": "clip",
+      "name": "Clip",
+      "blurb": "Trim or shrink a video, or make a GIF. Nothing uploaded.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/clip/"
+    },
+    {
+      "folder": "clutch",
+      "name": "Clutch",
+      "blurb": "One egg puzzle a day, the same for everyone.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/clutch/"
+    },
+    {
+      "folder": "cutout",
+      "name": "Cutout",
+      "blurb": "Remove photo backgrounds in the browser, nothing uploaded.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/cutout/"
+    },
+    {
+      "folder": "egg-drop",
+      "name": "Egg Drop",
+      "blurb": "Build a contraption, drop an egg, keep it whole.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/egg-drop/"
+    },
+    {
+      "folder": "eggmarket",
+      "name": "Eggmarket",
+      "blurb": "Buy low, sell high, dodge the egg bust.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/eggmarket/"
+    },
+    {
+      "folder": "eggsponential",
+      "name": "Eggsponential",
+      "blurb": "An infinite egg clicker with very happy hens.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/eggsponential/"
+    },
+    {
+      "folder": "farmula1",
+      "name": "Farmula 1",
+      "blurb": "Pick a team, pick your tyres, race ten laps.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/farmula1/"
+    },
+    {
+      "folder": "favicon-kit",
+      "name": "Favicon Kit",
+      "blurb": "Every website icon from one image. Nothing uploaded.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/favicon-kit/"
+    },
+    {
+      "folder": "flatbed",
+      "name": "Flatbed",
+      "blurb": "Phone photos of paper to a straight, clean PDF scan.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/flatbed/"
+    },
+    {
+      "folder": "focus",
+      "name": "Focus",
+      "blurb": "Work and break timer with sound made on the page.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/focus/"
+    },
+    {
+      "folder": "forever-qr",
+      "name": "Forever QR",
+      "blurb": "QR codes that hold your link itself and never expire.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/forever-qr/"
+    },
+    {
+      "folder": "galley",
+      "name": "Galley",
+      "blurb": "Your manuscript as a print-ready paperback and an EPUB.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/galley/"
+    },
+    {
+      "folder": "homing",
+      "name": "Homing",
+      "blurb": "Hold up your phone and see where home is.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/homing/"
+    },
+    {
+      "folder": "hunt",
+      "name": "Hunt",
+      "blurb": "Treasure hunt cards that open with the last answer.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/hunt/"
+    },
+    {
+      "folder": "hush",
+      "name": "Hush",
+      "blurb": "Baby sound machine: one button, plays until you stop it.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/hush/"
+    },
+    {
+      "folder": "imprint",
+      "name": "Imprint",
+      "blurb": "Design a book cover, export the print-ready PDF.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/imprint/"
+    },
+    {
+      "folder": "invoice-forge",
+      "name": "Invoice Forge",
+      "blurb": "Invoices and a PDF, no account, no monthly fee.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/invoice-forge/"
+    },
+    {
+      "folder": "label-sheet",
+      "name": "Label Sheet",
+      "blurb": "Address labels from a CSV, as a PDF for standard sheets.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/label-sheet/"
+    },
+    {
+      "folder": "passport-photo",
+      "name": "Passport Photo",
+      "blurb": "Passport photos from your phone, six on one 4 × 6 print.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/passport-photo/"
+    },
+    {
+      "folder": "prompter",
+      "name": "Prompter",
+      "blurb": "A teleprompter that waits when you pause. Nothing recorded.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/prompter/"
+    },
+    {
+      "folder": "punchcard",
+      "name": "Punchcard",
+      "blurb": "Track time by client, then invoice it. No account.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/punchcard/"
+    },
+    {
+      "folder": "receipts",
+      "name": "Receipts",
+      "blurb": "Photograph receipts, get an expense report as PDF and CSV.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/receipts/"
+    },
+    {
+      "folder": "redacted",
+      "name": "REDACTED",
+      "blurb": "Redact a PDF for real. The text is gone, nothing uploaded.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/redacted/"
+    },
+    {
+      "folder": "redline",
+      "name": "Redline",
+      "blurb": "Mark up PDFs and images in the browser.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/redline/"
+    },
+    {
+      "folder": "relay",
+      "name": "Relay",
+      "blurb": "The drawing telephone game, on one phone or by link.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/relay/"
+    },
+    {
+      "folder": "rote",
+      "name": "Rote",
+      "blurb": "Flashcards that schedule themselves. No account, no fee.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/rote/"
+    },
+    {
+      "folder": "sampler",
+      "name": "Sampler",
+      "blurb": "A photo into a cross-stitch pattern in DMC threads.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/sampler/"
+    },
+    {
+      "folder": "seating",
+      "name": "Seating",
+      "blurb": "Seating charts with rules, auto-seat and place cards.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/seating/"
+    },
+    {
+      "folder": "settle",
+      "name": "Settle",
+      "blurb": "Split group costs and see who owes whom. No accounts.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/settle/"
+    },
+    {
+      "folder": "shrinkwrap",
+      "name": "Shrinkwrap",
+      "blurb": "Resize and compress images in the browser, nothing uploaded.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/shrinkwrap/"
+    },
+    {
+      "folder": "signet",
+      "name": "Signet",
+      "blurb": "Sign and date a PDF in the browser, nothing uploaded.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/signet/"
+    },
+    {
+      "folder": "splice",
+      "name": "Splice",
+      "blurb": "Trim, fade, join and export audio clips, nothing uploaded.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/splice/"
+    },
+    {
+      "folder": "stillness",
+      "name": "Stillness",
+      "blurb": "Zen music, meditations, sleep and a gentle wake-up.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/stillness/"
+    },
+    {
+      "folder": "subtext",
+      "name": "Subtext",
+      "blurb": "Word-by-word captions for short videos. Nothing uploaded.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/subtext/"
+    },
+    {
+      "folder": "tada",
+      "name": "Ta-da",
+      "blurb": "Kids snap their chores; photos clear in an hour.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/tada/"
+    },
+    {
+      "folder": "take",
+      "name": "Take",
+      "blurb": "Record your screen and webcam. No account, no time cap.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/take/"
+    },
+    {
+      "folder": "tuning-fork",
+      "name": "Tuning Fork",
+      "blurb": "Tuner, metronome and drone, nothing uploaded.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/tuning-fork/"
+    },
+    {
+      "folder": "unplug",
+      "name": "Unplug",
+      "blurb": "Find every subscription in a statement. No bank login.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/unplug/"
+    },
+    {
+      "folder": "verbatim",
+      "name": "Verbatim",
+      "blurb": "Transcribe recordings in your browser. Nothing uploaded.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/verbatim/"
+    },
+    {
+      "folder": "vita",
+      "name": "Vita",
+      "blurb": "Write a résumé, download the PDF. Free, no account.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/vita/"
+    },
+    {
+      "folder": "warp",
+      "name": "IsoKeys",
+      "blurb": "One audio sample in, a playable instrument out.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/warp/"
+    },
+    {
+      "folder": "woodshed",
+      "name": "Woodshed",
+      "blurb": "Slow it down, loop it, change its key. Nothing uploaded.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/woodshed/"
+    }
+  ]
+}

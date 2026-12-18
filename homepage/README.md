@@ -18,6 +18,7 @@ The page follows the system's light or dark setting. Every colour is a `light-da
 
 - `index.html`: the whole page: markup, styles, the two sheets, their script, the wordmark and the product marks in one file. Fonts load from Google Fonts. The only other request is the ideas form's POST, sent only when someone submits it. No build step.
 - `favicon.svg`: the icon.
+- `projects.json`: the shipped pages as JSON, `{ v: 1, pages: [{ folder, name, blurb, group, url }] }`, one entry for every project "All the web apps" lists, sorted by folder. Generated, never edited by hand; served at `https://www.yeetsoft.net/projects.json` and read by the ideas screen.
 - `marks/`: one SVG per featured tool (`<folder>.svg`), shown on its card in Featured. Added by hand; the generator only checks the file is there.
 
 Anything else in this folder is not part of the page.
@@ -46,7 +47,7 @@ The ideas band is live and posts to the intake at `https://www.yeetsoft.net/idea
 
 ### The generated regions
 
-`.github/scripts/projects.js` writes two regions of `index.html` from every `projects/<name>/yeetsoft.json`. Running it and committing the result is how a project joins or leaves; there is no provisional or upcoming state, a project is listed exactly when it is live.
+`.github/scripts/projects.js` writes two regions of `index.html` from every `projects/<name>/yeetsoft.json`, and `projects.json` beside it (the same listed projects, as JSON); `--check` fails when either is stale or the file is missing. Running it and committing the result is how a project joins or leaves; there is no provisional or upcoming state, a project is listed exactly when it is live.
 
 - `<!-- featured:start -->`/`<!-- featured:end -->`, inside the Featured list: a card per `featured: true` project, with its mark, name and blurb. The script refuses a `featured: true` manifest that isn't listed, or whose `marks/<folder>.svg` doesn't exist, so a card never ships with an empty tile. A featured project is in "All the web apps" as well; Featured is a spotlight, not a move.
 - `<!-- projects:start -->`/`<!-- projects:end -->`, inside "All the web apps": one section for each group that has a listed project.
