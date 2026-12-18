@@ -343,6 +343,13 @@
       "blurb": "Slow it down, loop it, change its key. Nothing uploaded.",
       "group": "sound",
       "url": "https://pages.yeetsoft.net/woodshed/"
+    },
+    {
+      "folder": "zenith",
+      "name": "Zenith",
+      "blurb": "The night sky through your phone.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/zenith/"
     }
   ]
 }
