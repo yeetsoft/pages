@@ -9,6 +9,13 @@
       "url": "https://pages.yeetsoft.net/aloud/"
     },
     {
+      "folder": "backbeat",
+      "name": "Backbeat",
+      "blurb": "Make a beat and send it as a link.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/backbeat/"
+    },
+    {
       "folder": "binary-clock",
       "name": "Binary Clock",
       "blurb": "Tells the time in binary, lit like old Edison bulbs.",
