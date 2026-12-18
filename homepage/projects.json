@@ -30,6 +30,13 @@
       "url": "https://pages.yeetsoft.net/binder/"
     },
     {
+      "folder": "booth",
+      "name": "Booth",
+      "blurb": "Studio sound for a voice recording, made on your device.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/booth/"
+    },
+    {
       "folder": "capo",
       "name": "Capo",
       "blurb": "Chord charts from text, in any key, as PDF and Word.",
