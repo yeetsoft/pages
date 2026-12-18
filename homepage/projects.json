@@ -170,6 +170,13 @@
       "url": "https://pages.yeetsoft.net/label-sheet/"
     },
     {
+      "folder": "longhand",
+      "name": "Longhand",
+      "blurb": "Your handwriting as a font you can type in.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/longhand/"
+    },
+    {
       "folder": "passport-photo",
       "name": "Passport Photo",
       "blurb": "Passport photos from your phone, six on one 4 × 6 print.",
