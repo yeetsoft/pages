@@ -317,6 +317,13 @@
       "url": "https://pages.yeetsoft.net/subtext/"
     },
     {
+      "folder": "sums",
+      "name": "Sums",
+      "blurb": "A calculator you write in, with units, money and names.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/sums/"
+    },
+    {
       "folder": "tada",
       "name": "Ta-da",
       "blurb": "Kids snap their chores; photos clear in an hour.",
