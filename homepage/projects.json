@@ -198,6 +198,13 @@
       "url": "https://pages.yeetsoft.net/label-sheet/"
     },
     {
+      "folder": "landing",
+      "name": "Landing",
+      "blurb": "Day-by-day light and sleep times around a long flight.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/landing/"
+    },
+    {
       "folder": "longhand",
       "name": "Longhand",
       "blurb": "Your handwriting as a font you can type in.",
