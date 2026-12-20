@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs><clipPath id="graphle-screen"><rect x="6" y="6" width="88" height="88" rx="10"/></clipPath></defs>
+  <rect width="100" height="100" fill="#121E1A"/>
+  <rect x="6" y="6" width="88" height="88" rx="10" fill="#040A08" stroke="#2C473C"/>
+  <g clip-path="url(#graphle-screen)" fill="none" stroke-linecap="round">
+    <path d="M22 6V94M36 6V94M64 6V94M78 6V94M6 22H94M6 36H94M6 64H94M6 78H94" stroke="#1D3D31" stroke-width="0.9"/>
+    <path d="M6 50H94M50 6V94" stroke="#3F836A" stroke-width="1.5"/>
+    <path d="M22.9 -2.4Q50 102.4 77.1 -2.4" stroke="#5AD4FF" stroke-width="3"/>
+    <path d="M24.9 -2.4Q57.7 151.4 90.5 -2.4" stroke="#5CFFA8" stroke-width="12" stroke-opacity="0.1"/>
+    <path d="M24.9 -2.4Q57.7 151.4 90.5 -2.4" stroke="#5CFFA8" stroke-width="8" stroke-opacity="0.16"/>
+    <path d="M24.9 -2.4Q57.7 151.4 90.5 -2.4" stroke="#5CFFA8" stroke-width="4.4"/>
+  </g>
+  <circle cx="57.7" cy="74.5" r="7.4" fill="none" stroke="#FFC55A" stroke-width="2.2"/>
+</svg>

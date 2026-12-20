@@ -135,6 +135,13 @@
       "url": "https://pages.yeetsoft.net/galley/"
     },
     {
+      "folder": "graphle",
+      "name": "Graphle",
+      "blurb": "One graph a day. Guess the equation that draws it.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/graphle/"
+    },
+    {
       "folder": "homing",
       "name": "Homing",
       "blurb": "Hold up your phone and see where home is.",
