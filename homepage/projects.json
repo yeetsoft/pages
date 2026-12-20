@@ -44,6 +44,13 @@
       "url": "https://pages.yeetsoft.net/capo/"
     },
     {
+      "folder": "chapbook",
+      "name": "Chapbook",
+      "blurb": "Any PDF as a booklet or zine to fold. Nothing uploaded.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/chapbook/"
+    },
+    {
       "folder": "clip",
       "name": "Clip",
       "blurb": "Trim or shrink a video, or make a GIF. Nothing uploaded.",
