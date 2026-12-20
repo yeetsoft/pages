@@ -121,6 +121,13 @@
       "url": "https://pages.yeetsoft.net/focus/"
     },
     {
+      "folder": "footprints",
+      "name": "Footprints",
+      "blurb": "Colour in a world map with everywhere you have been.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/footprints/"
+    },
+    {
       "folder": "forever-qr",
       "name": "Forever QR",
       "blurb": "QR codes that hold your link itself and never expire.",
