@@ -303,6 +303,13 @@
       "url": "https://pages.yeetsoft.net/prompter/"
     },
     {
+      "folder": "pulse",
+      "name": "Pulse",
+      "blurb": "Hear, see and feel your own heartbeat.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/pulse/"
+    },
+    {
       "folder": "punchcard",
       "name": "Punchcard",
       "blurb": "Track time by client, then invoice it. No account.",
