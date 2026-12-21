@@ -359,6 +359,13 @@
       "url": "https://pages.yeetsoft.net/relay/"
     },
     {
+      "folder": "retort",
+      "name": "Retort",
+      "blurb": "Find a GIF from any app with one shortcut. Mac and Windows.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/retort/"
+    },
+    {
       "folder": "rote",
       "name": "Rote",
       "blurb": "Flashcards that schedule themselves. No account, no fee.",
