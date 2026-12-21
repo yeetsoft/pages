@@ -366,6 +366,13 @@
       "url": "https://pages.yeetsoft.net/splice/"
     },
     {
+      "folder": "steward",
+      "name": "Steward",
+      "blurb": "Home upkeep, on the calendar you already use.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/steward/"
+    },
+    {
       "folder": "stillness",
       "name": "Stillness",
       "blurb": "Zen music, meditations, sleep and a gentle wake-up.",
