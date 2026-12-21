@@ -380,6 +380,13 @@
       "url": "https://pages.yeetsoft.net/trace/"
     },
     {
+      "folder": "truss",
+      "name": "Truss",
+      "blurb": "Build a bridge, roll a cart across, keep it up.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/truss/"
+    },
+    {
       "folder": "tuning-fork",
       "name": "Tuning Fork",
       "blurb": "Tuner, metronome and drone, nothing uploaded.",
