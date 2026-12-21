@@ -485,6 +485,13 @@
       "url": "https://pages.yeetsoft.net/warp/"
     },
     {
+      "folder": "weigh",
+      "name": "Weigh",
+      "blurb": "Lay out a hard choice and see what it turns on.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/weigh/"
+    },
+    {
       "folder": "woodshed",
       "name": "Woodshed",
       "blurb": "Slow it down, loop it, change its key. Nothing uploaded.",
