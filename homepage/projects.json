@@ -226,6 +226,13 @@
       "url": "https://pages.yeetsoft.net/invoice-forge/"
     },
     {
+      "folder": "keel",
+      "name": "Keel",
+      "blurb": "Sort 83 value cards down to the five that matter most.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/keel/"
+    },
+    {
       "folder": "kerf",
       "name": "Kerf",
       "blurb": "Cut lists for boards and plywood with the least waste.",
