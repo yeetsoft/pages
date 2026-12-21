@@ -436,6 +436,13 @@
       "url": "https://pages.yeetsoft.net/take/"
     },
     {
+      "folder": "tinge",
+      "name": "Tinge",
+      "blurb": "Do your letters have colours? A test, then a toy.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/tinge/"
+    },
+    {
       "folder": "trace",
       "name": "Trace",
       "blurb": "A logo picture in, a clean SVG out.",
