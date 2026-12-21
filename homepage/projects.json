@@ -86,6 +86,13 @@
       "url": "https://pages.yeetsoft.net/cutout/"
     },
     {
+      "folder": "echo-chamber",
+      "name": "Echo Chamber",
+      "blurb": "Draw a room. Clap. Hear it answer.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/echo-chamber/"
+    },
+    {
       "folder": "egg-drop",
       "name": "Egg Drop",
       "blurb": "Build a contraption, drop an egg, keep it whole.",
