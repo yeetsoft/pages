@@ -177,6 +177,13 @@
       "url": "https://pages.yeetsoft.net/graphle/"
     },
     {
+      "folder": "hindsight",
+      "name": "Hindsight",
+      "blurb": "A private journal that hands back what you wrote before.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/hindsight/"
+    },
+    {
       "folder": "homing",
       "name": "Homing",
       "blurb": "Hold up your phone and see where home is.",
