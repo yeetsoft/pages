@@ -240,6 +240,13 @@
       "url": "https://pages.yeetsoft.net/passport-photo/"
     },
     {
+      "folder": "pendulum",
+      "name": "Pendulum",
+      "blurb": "Swinging weights that play a melody and meet again.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/pendulum/"
+    },
+    {
       "folder": "prompter",
       "name": "Prompter",
       "blurb": "A teleprompter that waits when you pause. Nothing recorded.",
