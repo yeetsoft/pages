@@ -37,6 +37,13 @@
       "url": "https://pages.yeetsoft.net/booth/"
     },
     {
+      "folder": "by-ear",
+      "name": "By Ear",
+      "blurb": "A recording or a hum into notes, MIDI and sheet music.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/by-ear/"
+    },
+    {
       "folder": "capo",
       "name": "Capo",
       "blurb": "Chord charts from text, in any key, as PDF and Word.",
