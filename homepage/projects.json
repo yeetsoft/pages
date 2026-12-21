@@ -156,6 +156,13 @@
       "url": "https://pages.yeetsoft.net/galley/"
     },
     {
+      "folder": "gamut",
+      "name": "Gamut",
+      "blurb": "Even colour scales, with every pair checked for contrast.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/gamut/"
+    },
+    {
       "folder": "graphle",
       "name": "Graphle",
       "blurb": "One graph a day. Guess the equation that draws it.",
