@@ -457,6 +457,13 @@
       "url": "https://pages.yeetsoft.net/tuning-fork/"
     },
     {
+      "folder": "underscore",
+      "name": "Underscore",
+      "blurb": "Move three shapes, then change what the music says.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/underscore/"
+    },
+    {
       "folder": "unison",
       "name": "Unison",
       "blurb": "Fireflies that blink alone, then fall into step.",
