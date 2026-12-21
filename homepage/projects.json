@@ -324,6 +324,13 @@
       "url": "https://pages.yeetsoft.net/signet/"
     },
     {
+      "folder": "singing-sand",
+      "name": "Singing Sand",
+      "blurb": "Sing a note and watch sand gather into its shape.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/singing-sand/"
+    },
+    {
       "folder": "snowball",
       "name": "Snowball",
       "blurb": "List your debts, see when you'll be free. Sells nothing.",
