@@ -44,6 +44,13 @@
       "url": "https://pages.yeetsoft.net/capo/"
     },
     {
+      "folder": "chance",
+      "name": "Chance",
+      "blurb": "Is the difference real, or just luck? Shuffle it and see.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/chance/"
+    },
+    {
       "folder": "chapbook",
       "name": "Chapbook",
       "blurb": "Any PDF as a booklet or zine to fold. Nothing uploaded.",
