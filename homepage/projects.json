@@ -30,6 +30,13 @@
       "url": "https://pages.yeetsoft.net/binder/"
     },
     {
+      "folder": "blueline",
+      "name": "Blueline",
+      "blurb": "Check spelling and grammar on your device. Nothing uploaded.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/blueline/"
+    },
+    {
       "folder": "booth",
       "name": "Booth",
       "blurb": "Studio sound for a voice recording, made on your device.",
