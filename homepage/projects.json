@@ -324,6 +324,13 @@
       "url": "https://pages.yeetsoft.net/punchcard/"
     },
     {
+      "folder": "rattle",
+      "name": "Rattle",
+      "blurb": "Tilt your phone, and hear and feel what is inside.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/rattle/"
+    },
+    {
       "folder": "receipts",
       "name": "Receipts",
       "blurb": "Photograph receipts, get an expense report as PDF and CSV.",
