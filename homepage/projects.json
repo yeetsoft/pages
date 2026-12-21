@@ -289,6 +289,13 @@
       "url": "https://pages.yeetsoft.net/pendulum/"
     },
     {
+      "folder": "prism",
+      "name": "Prism",
+      "blurb": "Hear the colour of anything.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/prism/"
+    },
+    {
       "folder": "prompter",
       "name": "Prompter",
       "blurb": "A teleprompter that waits when you pause. Nothing recorded.",
