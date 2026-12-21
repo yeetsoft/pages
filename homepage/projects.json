@@ -100,6 +100,13 @@
       "url": "https://pages.yeetsoft.net/cutout/"
     },
     {
+      "folder": "drawn-sound",
+      "name": "Drawn Sound",
+      "blurb": "Paint a picture and hear it play.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/drawn-sound/"
+    },
+    {
       "folder": "echo-chamber",
       "name": "Echo Chamber",
       "blurb": "Draw a room. Clap. Hear it answer.",
