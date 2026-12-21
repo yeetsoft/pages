@@ -422,6 +422,13 @@
       "url": "https://pages.yeetsoft.net/tuning-fork/"
     },
     {
+      "folder": "unison",
+      "name": "Unison",
+      "blurb": "Fireflies that blink alone, then fall into step.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/unison/"
+    },
+    {
       "folder": "unplug",
       "name": "Unplug",
       "blurb": "Find every subscription in a statement. No bank login.",
