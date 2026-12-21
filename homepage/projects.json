@@ -247,6 +247,13 @@
       "url": "https://pages.yeetsoft.net/landing/"
     },
     {
+      "folder": "lark",
+      "name": "Lark",
+      "blurb": "Set your group a Lark to record and send back.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/lark/"
+    },
+    {
       "folder": "longhand",
       "name": "Longhand",
       "blurb": "Your handwriting as a font you can type in.",
