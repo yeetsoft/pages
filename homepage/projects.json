@@ -86,6 +86,13 @@
       "url": "https://pages.yeetsoft.net/clutch/"
     },
     {
+      "folder": "crosstalk",
+      "name": "Crosstalk",
+      "blurb": "Illusions where one sense fools another.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/crosstalk/"
+    },
+    {
       "folder": "cutout",
       "name": "Cutout",
       "blurb": "Remove photo backgrounds in the browser, nothing uploaded.",
