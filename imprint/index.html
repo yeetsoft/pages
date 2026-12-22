@@ -1145,6 +1145,32 @@
           reader.onload = () => {
             const img = new Image();
             img.onload = () => {
+              // A picture the shape of the whole cover (within 1 %, bleed
+              // included) fills it from the top-left corner, under everything.
+              const whole =
+                Math.abs(
+                  img.naturalWidth / img.naturalHeight / (PT_W / PT_H) - 1,
+                ) <= 0.01;
+              let el;
+              if (whole) {
+                el = {
+                  id: ++uid,
+                  type: "image",
+                  src: reader.result,
+                  _img: img,
+                  x: 0,
+                  y: 0,
+                  w: PT_W,
+                  h: PT_H,
+                  rot: 0,
+                  opacity: 1,
+                };
+                elements.unshift(el);
+                buildNode(el);
+                elements.forEach(syncNode); // older elements move up a layer
+                select(el.id);
+                return;
+              }
               const fb = frontBox();
               const maxW = fb.maxW,
                 maxH = fb.maxH;
@@ -1157,7 +1183,7 @@
                 h = img.naturalHeight * k;
               const cx = dropPt ? dropPt.x : fb.cx; // default: centre of front cover
               const cy = dropPt ? dropPt.y : fb.cy;
-              const el = {
+              el = {
                 id: ++uid,
                 type: "image",
                 src: reader.result,
