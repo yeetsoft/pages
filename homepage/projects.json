@@ -611,6 +611,13 @@
       "url": "https://pages.yeetsoft.net/unplug/"
     },
     {
+      "folder": "veil",
+      "name": "Veil",
+      "blurb": "Cover the faces in photos before you share them.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/veil/"
+    },
+    {
       "folder": "verbatim",
       "name": "Verbatim",
       "blurb": "Transcribe recordings in your browser. Nothing uploaded.",
