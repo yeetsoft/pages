@@ -44,6 +44,13 @@
       "url": "https://pages.yeetsoft.net/booth/"
     },
     {
+      "folder": "bulb",
+      "name": "Bulb",
+      "blurb": "Long exposures from a phone's camera or a video.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/bulb/"
+    },
+    {
       "folder": "by-ear",
       "name": "By Ear",
       "blurb": "A recording or a hum into notes, MIDI and sheet music.",
