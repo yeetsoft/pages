@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="motifGlaze" x1="0" y1="0" x2="1" y2="0.7">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.06"/>
+    </linearGradient>
+    <path id="motifComma" d="M39.52 10.35Q41.08 10.82 42.71 12.02Q44.34 13.21 44.72 15.02Q45.1 16.82 44.42 18.35Q43.74 19.87 42.4 21.2Q41.07 22.52 38.99 23.28Q36.9 24.04 34.5 24.25Q32.11 24.46 29.98 23.91Q27.85 23.36 29.72 23.01Q31.58 22.65 32.92 21.87Q34.26 21.08 33.82 20.23Q33.37 19.38 32.53 17.86Q31.69 16.33 32.02 14.61Q32.35 12.89 33.62 11.69Q34.89 10.48 36.42 10.18Q37.95 9.88 39.52 10.35Z" fill="#1D43A6"/>
+  </defs>
+  <rect width="100" height="100" fill="#FFFFFF"/>
+  <rect width="100" height="100" fill="url(#motifGlaze)"/>
+  <use href="#motifComma"/><use href="#motifComma" transform="matrix(-1 0 0 -1 100 100)"/><use href="#motifComma" transform="matrix(0 1 -1 0 100 0)"/><use href="#motifComma" transform="matrix(0 -1 1 0 0 100)"/><use href="#motifComma" transform="matrix(-1 0 0 1 100 0)"/><use href="#motifComma" transform="matrix(1 0 0 -1 0 100)"/><use href="#motifComma" transform="matrix(0 1 1 0 0 0)"/><use href="#motifComma" transform="matrix(0 -1 -1 0 100 100)"/>
+</svg>
