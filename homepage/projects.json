@@ -415,6 +415,13 @@
       "url": "https://pages.yeetsoft.net/relay/"
     },
     {
+      "folder": "relief",
+      "name": "Relief",
+      "blurb": "The depth in one photo, made to lean.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/relief/"
+    },
+    {
       "folder": "retort",
       "name": "Retort",
       "blurb": "Find a GIF from any app with one shortcut. Mac and Windows.",
