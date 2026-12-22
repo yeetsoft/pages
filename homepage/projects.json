@@ -107,6 +107,13 @@
       "url": "https://pages.yeetsoft.net/drawn-sound/"
     },
     {
+      "folder": "dye-lot",
+      "name": "Dye Lot",
+      "blurb": "Five colours a day. Look, then mix each one from memory.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/dye-lot/"
+    },
+    {
       "folder": "echo-chamber",
       "name": "Echo Chamber",
       "blurb": "Draw a room. Clap. Hear it answer.",
