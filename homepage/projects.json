@@ -604,6 +604,13 @@
       "url": "https://pages.yeetsoft.net/vita/"
     },
     {
+      "folder": "vowel",
+      "name": "Vowel",
+      "blurb": "Hum any vowel from a map of the mouth, then find yours.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/vowel/"
+    },
+    {
       "folder": "warp",
       "name": "IsoKeys",
       "blurb": "One audio sample in, a playable instrument out.",
