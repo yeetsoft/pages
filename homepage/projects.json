@@ -632,6 +632,13 @@
       "url": "https://pages.yeetsoft.net/warp/"
     },
     {
+      "folder": "wash",
+      "name": "Wash",
+      "blurb": "One picture's colours on another.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/wash/"
+    },
+    {
       "folder": "weigh",
       "name": "Weigh",
       "blurb": "Lay out a hard choice and see what it turns on.",
