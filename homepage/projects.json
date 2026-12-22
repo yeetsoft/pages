@@ -562,6 +562,13 @@
       "url": "https://pages.yeetsoft.net/weigh/"
     },
     {
+      "folder": "winnow",
+      "name": "Winnow",
+      "blurb": "Everything on your mind, sorted into themes on this device.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/winnow/"
+    },
+    {
       "folder": "woodshed",
       "name": "Woodshed",
       "blurb": "Slow it down, loop it, change its key. Nothing uploaded.",
