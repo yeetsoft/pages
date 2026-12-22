@@ -443,6 +443,13 @@
       "url": "https://pages.yeetsoft.net/seating/"
     },
     {
+      "folder": "setter",
+      "name": "Setter",
+      "blurb": "Lay out tiles on a floor or wall and see every cut.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/setter/"
+    },
+    {
       "folder": "settle",
       "name": "Settle",
       "blurb": "Split group costs and see who owes whom. No accounts.",
