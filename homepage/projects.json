@@ -205,6 +205,13 @@
       "url": "https://pages.yeetsoft.net/graphle/"
     },
     {
+      "folder": "harmonograph",
+      "name": "Harmonograph",
+      "blurb": "Two notes draw a figure.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/harmonograph/"
+    },
+    {
       "folder": "hemiola",
       "name": "Hemiola",
       "blurb": "Two rhythms at once, to hear, feel and tap.",
