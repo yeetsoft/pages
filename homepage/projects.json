@@ -205,6 +205,13 @@
       "url": "https://pages.yeetsoft.net/graphle/"
     },
     {
+      "folder": "gridline",
+      "name": "Gridline",
+      "blurb": "A clean chart from a pasted table, as SVG or PNG.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/gridline/"
+    },
+    {
       "folder": "harmonograph",
       "name": "Harmonograph",
       "blurb": "Two notes draw a figure.",
