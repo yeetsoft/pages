@@ -317,6 +317,13 @@
       "url": "https://pages.yeetsoft.net/lark/"
     },
     {
+      "folder": "linkage",
+      "name": "Linkage",
+      "blurb": "Pin bars together, turn the crank, watch the pen draw.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/linkage/"
+    },
+    {
       "folder": "longhand",
       "name": "Longhand",
       "blurb": "Your handwriting as a font you can type in.",
