@@ -464,6 +464,13 @@
       "url": "https://pages.yeetsoft.net/redline/"
     },
     {
+      "folder": "rehearse",
+      "name": "Rehearse",
+      "blurb": "A practice talk's pace, pauses and words. Nothing uploaded.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/rehearse/"
+    },
+    {
       "folder": "relay",
       "name": "Relay",
       "blurb": "The drawing telephone game, on one phone or by link.",
