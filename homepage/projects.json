@@ -737,6 +737,13 @@
       "url": "https://pages.yeetsoft.net/wash/"
     },
     {
+      "folder": "watershed",
+      "name": "Watershed",
+      "blurb": "See where a year's money went. No bank login.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/watershed/"
+    },
+    {
       "folder": "weigh",
       "name": "Weigh",
       "blurb": "Lay out a hard choice and see what it turns on.",
