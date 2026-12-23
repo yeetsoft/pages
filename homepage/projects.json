@@ -16,6 +16,13 @@
       "url": "https://pages.yeetsoft.net/backbeat/"
     },
     {
+      "folder": "best-fit",
+      "name": "Best Fit",
+      "blurb": "Is the trend real? The line through your points, in words.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/best-fit/"
+    },
+    {
       "folder": "binary-clock",
       "name": "Binary Clock",
       "blurb": "Tells the time in binary, lit like old Edison bulbs.",
