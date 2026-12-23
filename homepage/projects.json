@@ -632,6 +632,13 @@
       "url": "https://pages.yeetsoft.net/tip-screen/"
     },
     {
+      "folder": "topcoat",
+      "name": "Topcoat",
+      "blurb": "See a paint colour on your own wall before you buy the tin.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/topcoat/"
+    },
+    {
       "folder": "trace",
       "name": "Trace",
       "blurb": "A logo picture in, a clean SVG out.",
