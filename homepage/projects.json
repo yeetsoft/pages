@@ -184,6 +184,13 @@
       "url": "https://pages.yeetsoft.net/enhance/"
     },
     {
+      "folder": "epicycle",
+      "name": "Epicycle",
+      "blurb": "Any drawing rebuilt from turning circles, then heard.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/epicycle/"
+    },
+    {
       "folder": "farmula1",
       "name": "Farmula 1",
       "blurb": "Pick a team, pick your tyres, race ten laps.",
