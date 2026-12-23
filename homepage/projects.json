@@ -597,6 +597,13 @@
       "url": "https://pages.yeetsoft.net/tinge/"
     },
     {
+      "folder": "tip-screen",
+      "name": "Tip Screen",
+      "blurb": "Ask for a tip for saying hello. The payment link is real.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/tip-screen/"
+    },
+    {
       "folder": "trace",
       "name": "Trace",
       "blurb": "A logo picture in, a clean SVG out.",
