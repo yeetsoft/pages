@@ -618,6 +618,13 @@
       "url": "https://pages.yeetsoft.net/sums/"
     },
     {
+      "folder": "suntrap",
+      "name": "Suntrap",
+      "blurb": "Colour a garden plan by hours of sun, any day of the year.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/suntrap/"
+    },
+    {
       "folder": "tada",
       "name": "Ta-da",
       "blurb": "Kids snap their chores; photos clear in an hour.",
