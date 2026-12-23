@@ -576,6 +576,13 @@
       "url": "https://pages.yeetsoft.net/take/"
     },
     {
+      "folder": "tell",
+      "name": "Tell",
+      "blurb": "Press Left or Right at random. It guesses you anyway.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/tell/"
+    },
+    {
       "folder": "tinge",
       "name": "Tinge",
       "blurb": "Do your letters have colours? A test, then a toy.",
