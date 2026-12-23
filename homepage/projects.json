@@ -513,6 +513,13 @@
       "url": "https://pages.yeetsoft.net/snowball/"
     },
     {
+      "folder": "sounding",
+      "name": "Sounding",
+      "blurb": "Find your way out of a dark room by its echoes.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/sounding/"
+    },
+    {
       "folder": "splice",
       "name": "Splice",
       "blurb": "Trim, fade, join and export audio clips, nothing uploaded.",
