@@ -492,6 +492,13 @@
       "url": "https://pages.yeetsoft.net/rote/"
     },
     {
+      "folder": "rummage",
+      "name": "Rummage",
+      "blurb": "Find a photo in a folder by describing it, on this device.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/rummage/"
+    },
+    {
       "folder": "sag",
       "name": "Sag",
       "blurb": "See how far a shelf will bow, and what would stop it.",
