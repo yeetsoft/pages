@@ -114,6 +114,13 @@
       "url": "https://pages.yeetsoft.net/cutout/"
     },
     {
+      "folder": "dew-point",
+      "name": "Dew Point",
+      "blurb": "Will airing the room dry it, and where will water settle?",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/dew-point/"
+    },
+    {
       "folder": "drawn-sound",
       "name": "Drawn Sound",
       "blurb": "Paint a picture and hear it play.",
