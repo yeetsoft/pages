@@ -380,6 +380,13 @@
       "url": "https://pages.yeetsoft.net/pendulum/"
     },
     {
+      "folder": "pigment",
+      "name": "Pigment",
+      "blurb": "Mix colours the way paint does, on a tray.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/pigment/"
+    },
+    {
       "folder": "prism",
       "name": "Prism",
       "blurb": "Hear the colour of anything.",
