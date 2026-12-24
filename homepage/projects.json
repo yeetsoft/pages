@@ -366,6 +366,13 @@
       "url": "https://pages.yeetsoft.net/landing/"
     },
     {
+      "folder": "lantern",
+      "name": "Lantern",
+      "blurb": "Slides from a typed outline, to present or save as a PDF.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/lantern/"
+    },
+    {
       "folder": "lark",
       "name": "Lark",
       "blurb": "Set your group a Lark to record and send back.",
