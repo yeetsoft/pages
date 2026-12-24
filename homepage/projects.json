@@ -191,6 +191,13 @@
       "url": "https://pages.yeetsoft.net/epicycle/"
     },
     {
+      "folder": "ether",
+      "name": "Ether",
+      "blurb": "Play the air: one hand for the note, one for loudness.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/ether/"
+    },
+    {
       "folder": "farmula1",
       "name": "Farmula 1",
       "blurb": "Pick a team, pick your tyres, race ten laps.",
