@@ -16,6 +16,13 @@
       "url": "https://pages.yeetsoft.net/backbeat/"
     },
     {
+      "folder": "ballpark",
+      "name": "Ballpark",
+      "blurb": "Sums with unsure numbers, and which guess matters most.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/ballpark/"
+    },
+    {
       "folder": "best-fit",
       "name": "Best Fit",
       "blurb": "Is the trend real? The line through your points, in words.",
