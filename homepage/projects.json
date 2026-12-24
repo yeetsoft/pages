@@ -233,6 +233,13 @@
       "url": "https://pages.yeetsoft.net/footprints/"
     },
     {
+      "folder": "forage",
+      "name": "Forage",
+      "blurb": "A slime mould with no brain draws a railway.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/forage/"
+    },
+    {
       "folder": "forever-qr",
       "name": "Forever QR",
       "blurb": "QR codes that hold your link itself and never expire.",
