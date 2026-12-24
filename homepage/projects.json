@@ -842,6 +842,13 @@
       "url": "https://pages.yeetsoft.net/woodshed/"
     },
     {
+      "folder": "yardstick",
+      "name": "Yardstick",
+      "blurb": "Measure a wall from one photo with a sheet of paper in it.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/yardstick/"
+    },
+    {
       "folder": "zenith",
       "name": "Zenith",
       "blurb": "The night sky through your phone.",
