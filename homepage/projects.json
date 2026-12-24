@@ -415,6 +415,13 @@
       "url": "https://pages.yeetsoft.net/linkage/"
     },
     {
+      "folder": "load",
+      "name": "Load",
+      "blurb": "See if it all fits in the van, and how to load it.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/load/"
+    },
+    {
       "folder": "longhand",
       "name": "Longhand",
       "blurb": "Your handwriting as a font you can type in.",
