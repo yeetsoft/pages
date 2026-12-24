@@ -380,6 +380,13 @@
       "url": "https://pages.yeetsoft.net/lark/"
     },
     {
+      "folder": "legible",
+      "name": "Legible",
+      "blurb": "Make a scanned PDF searchable. Nothing uploaded.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/legible/"
+    },
+    {
       "folder": "linchpin",
       "name": "Linchpin",
       "blurb": "Project plans from a typed list, with the odds of finishing.",
