@@ -142,6 +142,13 @@
       "url": "https://pages.yeetsoft.net/drawn-sound/"
     },
     {
+      "folder": "drop",
+      "name": "Drop",
+      "blurb": "Rolls of wallpaper to buy, with the pattern matched.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/drop/"
+    },
+    {
       "folder": "dye-lot",
       "name": "Dye Lot",
       "blurb": "Five colours a day. Look, then mix each one from memory.",
