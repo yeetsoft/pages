@@ -814,6 +814,13 @@
       "url": "https://pages.yeetsoft.net/weigh/"
     },
     {
+      "folder": "window-seat",
+      "name": "Window Seat",
+      "blurb": "Which side of the plane gets the sunset.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/window-seat/"
+    },
+    {
       "folder": "winnow",
       "name": "Winnow",
       "blurb": "Everything on your mind, sorted into themes on this device.",
