@@ -72,6 +72,13 @@
       "url": "https://pages.yeetsoft.net/by-ear/"
     },
     {
+      "folder": "by-numbers",
+      "name": "By Numbers",
+      "blurb": "A photo to paint by numbers, with the mix for each colour.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/by-numbers/"
+    },
+    {
       "folder": "capo",
       "name": "Capo",
       "blurb": "Chord charts from text, in any key, as PDF and Word.",
