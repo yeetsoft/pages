@@ -681,6 +681,13 @@
       "url": "https://pages.yeetsoft.net/rote/"
     },
     {
+      "folder": "round",
+      "name": "Round",
+      "blurb": "Sing a line once and hear yourself as a choir of four.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/round/"
+    },
+    {
       "folder": "route-card",
       "name": "Route Card",
       "blurb": "Hill walk times from a route file, and when to turn back.",
