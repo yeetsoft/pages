@@ -100,6 +100,13 @@
       "url": "https://pages.yeetsoft.net/chapbook/"
     },
     {
+      "folder": "chime",
+      "name": "Chime",
+      "blurb": "Wind chimes cut to a chord, each tube checked by ear.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/chime/"
+    },
+    {
       "folder": "clip",
       "name": "Clip",
       "blurb": "Trim or shrink a video, or make a GIF. Nothing uploaded.",
