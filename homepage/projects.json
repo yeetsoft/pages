@@ -450,6 +450,13 @@
       "url": "https://pages.yeetsoft.net/murmuration/"
     },
     {
+      "folder": "music-box",
+      "name": "Music Box",
+      "blurb": "Punch a tune for a paper-strip music box and hear it first.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/music-box/"
+    },
+    {
       "folder": "night-of",
       "name": "Night Of",
       "blurb": "The sky over any place on any night, drawn as a print.",
