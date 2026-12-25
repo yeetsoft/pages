@@ -653,6 +653,13 @@
       "url": "https://pages.yeetsoft.net/relief/"
     },
     {
+      "folder": "replay",
+      "name": "Replay",
+      "blurb": "A swing or jump, slowed down and measured. Nothing uploaded.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/replay/"
+    },
+    {
       "folder": "retort",
       "name": "Retort",
       "blurb": "Find a GIF from any app with one shortcut. Mac and Windows.",
