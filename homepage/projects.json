@@ -709,6 +709,13 @@
       "url": "https://pages.yeetsoft.net/splice/"
     },
     {
+      "folder": "spoken-for",
+      "name": "Spoken For",
+      "blurb": "Lay out your week's 168 hours and see if one more thing fits",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/spoken-for/"
+    },
+    {
       "folder": "steward",
       "name": "Steward",
       "blurb": "Home upkeep, on the calendar you already use.",
