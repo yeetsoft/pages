@@ -226,6 +226,13 @@
       "url": "https://pages.yeetsoft.net/ether/"
     },
     {
+      "folder": "fair-share",
+      "name": "Fair Share",
+      "blurb": "Split the rent so nobody would rather swap rooms.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/fair-share/"
+    },
+    {
       "folder": "farmula1",
       "name": "Farmula 1",
       "blurb": "Pick a team, pick your tyres, race ten laps.",
