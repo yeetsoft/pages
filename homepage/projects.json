@@ -345,6 +345,13 @@
       "url": "https://pages.yeetsoft.net/homing/"
     },
     {
+      "folder": "hue-and-cry",
+      "name": "Hue and Cry",
+      "blurb": "Sing, and your voice paints: the note is the colour.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/hue-and-cry/"
+    },
+    {
       "folder": "hunt",
       "name": "Hunt",
       "blurb": "Treasure hunt cards that open with the last answer.",
