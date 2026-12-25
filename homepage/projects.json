@@ -44,6 +44,13 @@
       "url": "https://pages.yeetsoft.net/binder/"
     },
     {
+      "folder": "blind-spot",
+      "name": "Blind Spot",
+      "blurb": "Map the hole in each eye, then four more gaps in sight.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/blind-spot/"
+    },
+    {
       "folder": "blueline",
       "name": "Blueline",
       "blurb": "Check spelling and grammar on your device. Nothing uploaded.",
