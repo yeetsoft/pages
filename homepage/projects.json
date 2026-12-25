@@ -324,6 +324,13 @@
       "url": "https://pages.yeetsoft.net/forever-qr/"
     },
     {
+      "folder": "from-here",
+      "name": "From Here",
+      "blurb": "The whole world, drawn around your own town.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/from-here/"
+    },
+    {
       "folder": "galley",
       "name": "Galley",
       "blurb": "Your manuscript as a print-ready paperback and an EPUB.",
