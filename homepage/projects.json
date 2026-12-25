@@ -800,6 +800,13 @@
       "url": "https://pages.yeetsoft.net/spoken-for/"
     },
     {
+      "folder": "spots",
+      "name": "Spots",
+      "blurb": "Grow a leopard's spots from two chemicals, and steer them.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/spots/"
+    },
+    {
       "folder": "steady",
       "name": "Steady",
       "blurb": "Is the latest number a real change, or just noise?",
