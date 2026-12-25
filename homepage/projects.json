@@ -660,6 +660,13 @@
       "url": "https://pages.yeetsoft.net/signet/"
     },
     {
+      "folder": "singalong",
+      "name": "Singalong",
+      "blurb": "Your own songs with the singer out and the words in time.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/singalong/"
+    },
+    {
       "folder": "singing-sand",
       "name": "Singing Sand",
       "blurb": "Sing a note and watch sand gather into its shape.",
