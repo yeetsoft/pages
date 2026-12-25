@@ -730,6 +730,13 @@
       "url": "https://pages.yeetsoft.net/spoken-for/"
     },
     {
+      "folder": "steady",
+      "name": "Steady",
+      "blurb": "Is the latest number a real change, or just noise?",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/steady/"
+    },
+    {
       "folder": "steward",
       "name": "Steward",
       "blurb": "Home upkeep, on the calendar you already use.",
