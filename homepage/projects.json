@@ -254,6 +254,13 @@
       "url": "https://pages.yeetsoft.net/fledge/"
     },
     {
+      "folder": "flipbook",
+      "name": "Flipbook",
+      "blurb": "A few seconds of video as a little book to print and flick.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/flipbook/"
+    },
+    {
       "folder": "focus",
       "name": "Focus",
       "blurb": "Work and break timer with sound made on the page.",
