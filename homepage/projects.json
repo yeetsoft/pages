@@ -233,6 +233,13 @@
       "url": "https://pages.yeetsoft.net/enhance/"
     },
     {
+      "folder": "enough",
+      "name": "Enough",
+      "blurb": "How many to ask before a result can be trusted.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/enough/"
+    },
+    {
       "folder": "epicycle",
       "name": "Epicycle",
       "blurb": "Any drawing rebuilt from turning circles, then heard.",
