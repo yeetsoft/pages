@@ -541,6 +541,13 @@
       "url": "https://pages.yeetsoft.net/night-of/"
     },
     {
+      "folder": "own-voice",
+      "name": "Own Voice",
+      "blurb": "Tune your recorded voice to the one you hear inside.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/own-voice/"
+    },
+    {
       "folder": "page-turn",
       "name": "Page Turn",
       "blurb": "Sheet music that turns the page when you nod.",
