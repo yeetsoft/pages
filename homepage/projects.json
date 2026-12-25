@@ -849,6 +849,13 @@
       "url": "https://pages.yeetsoft.net/suntrap/"
     },
     {
+      "folder": "swatch",
+      "name": "Swatch",
+      "blurb": "A thing's colour from a photo, using white paper in it.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/swatch/"
+    },
+    {
       "folder": "swell",
       "name": "Swell",
       "blurb": "Your own breath as the sea.",
