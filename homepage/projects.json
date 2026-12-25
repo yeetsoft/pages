@@ -401,6 +401,13 @@
       "url": "https://pages.yeetsoft.net/imprint/"
     },
     {
+      "folder": "in-case",
+      "name": "In Case",
+      "blurb": "Where everything is, written down for your family.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/in-case/"
+    },
+    {
       "folder": "invoice-forge",
       "name": "Invoice Forge",
       "blurb": "Invoices and a PDF, no account, no monthly fee.",
