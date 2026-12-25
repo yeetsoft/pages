@@ -478,6 +478,13 @@
       "url": "https://pages.yeetsoft.net/pendulum/"
     },
     {
+      "folder": "peppercorn",
+      "name": "Peppercorn",
+      "blurb": "The solar system at true scale, along your own street.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/peppercorn/"
+    },
+    {
       "folder": "pigment",
       "name": "Pigment",
       "blurb": "Mix colours the way paint does, on a tray.",
