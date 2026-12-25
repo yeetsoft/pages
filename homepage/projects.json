@@ -639,6 +639,13 @@
       "url": "https://pages.yeetsoft.net/seating/"
     },
     {
+      "folder": "second-draft",
+      "name": "Second Draft",
+      "blurb": "Two versions compared word by word. Nothing uploaded.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/second-draft/"
+    },
+    {
       "folder": "setter",
       "name": "Setter",
       "blurb": "Lay out tiles on a floor or wall and see every cut.",
