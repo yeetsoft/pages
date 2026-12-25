@@ -534,6 +534,13 @@
       "url": "https://pages.yeetsoft.net/peppercorn/"
     },
     {
+      "folder": "phrasebook",
+      "name": "Phrasebook",
+      "blurb": "Talk across a language with no signal. Nothing uploaded.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/phrasebook/"
+    },
+    {
       "folder": "pigment",
       "name": "Pigment",
       "blurb": "Mix colours the way paint does, on a tray.",
