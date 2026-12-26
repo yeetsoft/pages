@@ -835,6 +835,13 @@
       "url": "https://pages.yeetsoft.net/spots/"
     },
     {
+      "folder": "stare",
+      "name": "Stare",
+      "blurb": "A 3D picture hidden in a pattern, from your photo or words.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/stare/"
+    },
+    {
       "folder": "steady",
       "name": "Steady",
       "blurb": "Is the latest number a real change, or just noise?",
