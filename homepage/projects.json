@@ -366,6 +366,13 @@
       "url": "https://pages.yeetsoft.net/harmonograph/"
     },
     {
+      "folder": "heat-loss",
+      "name": "Heat Loss",
+      "blurb": "How much heat a room loses, where it goes, and what to fix.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/heat-loss/"
+    },
+    {
       "folder": "hemiola",
       "name": "Hemiola",
       "blurb": "Two rhythms at once, to hear, feel and tap.",
