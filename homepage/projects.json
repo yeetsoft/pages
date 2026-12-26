@@ -688,6 +688,13 @@
       "url": "https://pages.yeetsoft.net/retort/"
     },
     {
+      "folder": "ripple",
+      "name": "Ripple",
+      "blurb": "Tap to make waves, and watch them bend, cross and cancel.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/ripple/"
+    },
+    {
       "folder": "rote",
       "name": "Rote",
       "blurb": "Flashcards that schedule themselves. No account, no fee.",
