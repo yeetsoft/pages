@@ -709,6 +709,13 @@
       "url": "https://pages.yeetsoft.net/route-card/"
     },
     {
+      "folder": "rule-of-thumb",
+      "name": "Rule of Thumb",
+      "blurb": "Prices abroad in your head, and a card for your wallet.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/rule-of-thumb/"
+    },
+    {
       "folder": "rummage",
       "name": "Rummage",
       "blurb": "Find a photo in a folder by describing it, on this device.",
