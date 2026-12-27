@@ -821,6 +821,13 @@
       "url": "https://pages.yeetsoft.net/sixth-sense/"
     },
     {
+      "folder": "slipstream",
+      "name": "Slipstream",
+      "blurb": "Draw a shape and watch the air go round it.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/slipstream/"
+    },
+    {
       "folder": "snowball",
       "name": "Snowball",
       "blurb": "List your debts, see when you'll be free. Sells nothing.",
