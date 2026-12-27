@@ -282,6 +282,13 @@
       "url": "https://pages.yeetsoft.net/favicon-kit/"
     },
     {
+      "folder": "five-stars",
+      "name": "Five Stars",
+      "blurb": "Which rating to trust: 4.8 from 12, or 4.6 from 900?",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/five-stars/"
+    },
+    {
       "folder": "flatbed",
       "name": "Flatbed",
       "blurb": "Phone photos of paper to a straight, clean PDF scan.",
