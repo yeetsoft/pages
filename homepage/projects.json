@@ -2,6 +2,13 @@
   "v": 1,
   "pages": [
     {
+      "folder": "across",
+      "name": "Across",
+      "blurb": "A crossword from your own words, to print or send.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/across/"
+    },
+    {
       "folder": "aloud",
       "name": "Aloud",
       "blurb": "Any text read aloud in a natural voice. Nothing uploaded.",
