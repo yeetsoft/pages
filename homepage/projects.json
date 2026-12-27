@@ -527,6 +527,13 @@
       "url": "https://pages.yeetsoft.net/longhand/"
     },
     {
+      "folder": "lumen",
+      "name": "Lumen",
+      "blurb": "How bright each corner will be, before you fit the lights.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/lumen/"
+    },
+    {
       "folder": "mitre",
       "name": "Mitre",
       "blurb": "Saw settings for any corner, and how to hold each piece.",
