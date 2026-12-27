@@ -331,6 +331,13 @@
       "url": "https://pages.yeetsoft.net/from-here/"
     },
     {
+      "folder": "fulcrum",
+      "name": "Fulcrum",
+      "blurb": "Design a hanging mobile and see where every thread goes.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/fulcrum/"
+    },
+    {
       "folder": "galley",
       "name": "Galley",
       "blurb": "Your manuscript as a print-ready paperback and an EPUB.",
