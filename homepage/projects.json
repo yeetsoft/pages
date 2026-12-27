@@ -366,6 +366,13 @@
       "url": "https://pages.yeetsoft.net/gamut/"
     },
     {
+      "folder": "gnomon",
+      "name": "Gnomon",
+      "blurb": "A sundial worked out for your own place, to print or chalk.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/gnomon/"
+    },
+    {
       "folder": "graphle",
       "name": "Graphle",
       "blurb": "One graph a day. Guess the equation that draws it.",
