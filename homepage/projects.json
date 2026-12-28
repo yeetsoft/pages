@@ -198,6 +198,13 @@
       "url": "https://pages.yeetsoft.net/dew-point/"
     },
     {
+      "folder": "dish-up",
+      "name": "Dish Up",
+      "blurb": "A big meal timed backwards, so every dish is ready at once.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/dish-up/"
+    },
+    {
       "folder": "drawn-sound",
       "name": "Drawn Sound",
       "blurb": "Paint a picture and hear it play.",
