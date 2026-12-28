@@ -86,6 +86,13 @@
       "url": "https://pages.yeetsoft.net/booth/"
     },
     {
+      "folder": "broadsheet",
+      "name": "Broadsheet",
+      "blurb": "Any picture or PDF as a big poster, on ordinary sheets.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/broadsheet/"
+    },
+    {
       "folder": "bulb",
       "name": "Bulb",
       "blurb": "Long exposures from a phone's camera or a video.",
