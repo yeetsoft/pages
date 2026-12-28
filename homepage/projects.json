@@ -821,6 +821,13 @@
       "url": "https://pages.yeetsoft.net/ripple/"
     },
     {
+      "folder": "rota",
+      "name": "Rota",
+      "blurb": "Share out a group's jobs fairly, with a count by each name.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/rota/"
+    },
+    {
       "folder": "rote",
       "name": "Rote",
       "blurb": "Flashcards that schedule themselves. No account, no fee.",
