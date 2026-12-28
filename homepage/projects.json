@@ -16,6 +16,13 @@
       "url": "https://pages.yeetsoft.net/aloud/"
     },
     {
+      "folder": "as-others-see",
+      "name": "As Others See",
+      "blurb": "Your face the right way round, as everyone sees it.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/as-others-see/"
+    },
+    {
       "folder": "backbeat",
       "name": "Backbeat",
       "blurb": "Make a beat and send it as a link.",
