@@ -478,6 +478,13 @@
       "url": "https://pages.yeetsoft.net/kerf/"
     },
     {
+      "folder": "kindred",
+      "name": "Kindred",
+      "blurb": "Your family tree as a chart to print large and hang.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/kindred/"
+    },
+    {
       "folder": "label-sheet",
       "name": "Label Sheet",
       "blurb": "Address labels from a CSV, as a PDF for standard sheets.",
