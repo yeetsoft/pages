@@ -653,6 +653,13 @@
       "url": "https://pages.yeetsoft.net/pivot/"
     },
     {
+      "folder": "pop-up",
+      "name": "Pop-Up",
+      "blurb": "A card that stands up when it opens, cut from one sheet.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/pop-up/"
+    },
+    {
       "folder": "prism",
       "name": "Prism",
       "blurb": "Hear the colour of anything.",
