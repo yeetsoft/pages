@@ -107,6 +107,13 @@
       "url": "https://pages.yeetsoft.net/by-numbers/"
     },
     {
+      "folder": "cam",
+      "name": "Cam",
+      "blurb": "Draw how a toy moves, and get the wheels to cut for it.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/cam/"
+    },
+    {
       "folder": "capo",
       "name": "Capo",
       "blurb": "Chord charts from text, in any key, as PDF and Word.",
