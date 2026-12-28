@@ -611,6 +611,13 @@
       "url": "https://pages.yeetsoft.net/music-box/"
     },
     {
+      "folder": "next-word",
+      "name": "Next Word",
+      "blurb": "A tiny writing machine that shows how it picks each word.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/next-word/"
+    },
+    {
       "folder": "night-of",
       "name": "Night Of",
       "blurb": "The sky over any place on any night, drawn as a print.",
