@@ -142,6 +142,13 @@
       "url": "https://pages.yeetsoft.net/clutch/"
     },
     {
+      "folder": "contour",
+      "name": "Contour",
+      "blurb": "Draw a map's lines and see the hill they make.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/contour/"
+    },
+    {
       "folder": "contrail",
       "name": "Contrail",
       "blurb": "Your trip as a moving line on a globe.",
