@@ -555,6 +555,13 @@
       "url": "https://pages.yeetsoft.net/load/"
     },
     {
+      "folder": "long-odds",
+      "name": "Long Odds",
+      "blurb": "Six bets on chance your gut gets wrong. Play, then see why.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/long-odds/"
+    },
+    {
       "folder": "longhand",
       "name": "Longhand",
       "blurb": "Your handwriting as a font you can type in.",
