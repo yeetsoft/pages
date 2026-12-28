@@ -611,6 +611,13 @@
       "url": "https://pages.yeetsoft.net/own-voice/"
     },
     {
+      "folder": "oxbow",
+      "name": "Oxbow",
+      "blurb": "Grow a river and watch it refuse to run straight.",
+      "group": "games",
+      "url": "https://pages.yeetsoft.net/oxbow/"
+    },
+    {
       "folder": "page-turn",
       "name": "Page Turn",
       "blurb": "Sheet music that turns the page when you nod.",
