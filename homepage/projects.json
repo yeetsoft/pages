@@ -1073,6 +1073,13 @@
       "url": "https://pages.yeetsoft.net/twelve/"
     },
     {
+      "folder": "twill",
+      "name": "Twill",
+      "blurb": "Set the colours and the weave, and see the cloth they make.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/twill/"
+    },
+    {
       "folder": "underscore",
       "name": "Underscore",
       "blurb": "Move three shapes, then change what the music says.",
