@@ -639,6 +639,13 @@
       "url": "https://pages.yeetsoft.net/music-box/"
     },
     {
+      "folder": "negative",
+      "name": "Negative",
+      "blurb": "Old film negatives back into photos, with a phone.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/negative/"
+    },
+    {
       "folder": "next-word",
       "name": "Next Word",
       "blurb": "A tiny writing machine that shows how it picks each word.",
