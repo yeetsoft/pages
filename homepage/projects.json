@@ -660,6 +660,13 @@
       "url": "https://pages.yeetsoft.net/night-of/"
     },
     {
+      "folder": "off-book",
+      "name": "Off Book",
+      "blurb": "Learn your lines by heart. Nothing uploaded.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/off-book/"
+    },
+    {
       "folder": "own-voice",
       "name": "Own Voice",
       "blurb": "Tune your recorded voice to the one you hear inside.",
