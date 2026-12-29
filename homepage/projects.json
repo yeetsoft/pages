@@ -1122,6 +1122,13 @@
       "url": "https://pages.yeetsoft.net/tell/"
     },
     {
+      "folder": "this-day",
+      "name": "This Day",
+      "blurb": "Today's date in every year of your photos. Nothing uploaded.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/this-day/"
+    },
+    {
       "folder": "tinge",
       "name": "Tinge",
       "blurb": "Do your letters have colours? A test, then a toy.",
