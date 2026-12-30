@@ -933,6 +933,13 @@
       "url": "https://pages.yeetsoft.net/shrinkwrap/"
     },
     {
+      "folder": "sidelong",
+      "name": "Sidelong",
+      "blurb": "A picture stretched to stand up from one spot.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/sidelong/"
+    },
+    {
       "folder": "signet",
       "name": "Signet",
       "blurb": "Sign and date a PDF in the browser, nothing uploaded.",
