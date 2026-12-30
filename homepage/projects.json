@@ -1038,6 +1038,13 @@
       "url": "https://pages.yeetsoft.net/steady/"
     },
     {
+      "folder": "stencil",
+      "name": "Stencil",
+      "blurb": "Words or a picture as a stencil that holds together.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/stencil/"
+    },
+    {
       "folder": "stepping-stones",
       "name": "Stepping Stones",
       "blurb": "A daily crossing from word to word, each near the last.",
