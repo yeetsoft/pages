@@ -7689,7 +7689,7 @@
       "name": "Lens",
       "blurb": "Set out lenses and mirrors, and see where light meets.",
       "group": "games",
-      "listed": false,
+      "listed": true,
       "takes": [
         {
           "kind": "lens.bench",
