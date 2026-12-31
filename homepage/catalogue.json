@@ -66,6 +66,12 @@
           ]
         },
         {
+          "folder": "invoice-forge",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "label-sheet",
           "by": [
             "file"
@@ -79,6 +85,12 @@
         },
         {
           "folder": "legible",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "linchpin",
           "by": [
             "file"
           ]
@@ -102,6 +114,12 @@
           ]
         },
         {
+          "folder": "receipts",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "redacted",
           "by": [
             "file"
@@ -109,6 +127,12 @@
         },
         {
           "folder": "redline",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "rule-of-thumb",
           "by": [
             "file"
           ]
@@ -207,6 +231,12 @@
           ]
         },
         {
+          "folder": "receipts",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "redacted",
           "by": [
             "file"
@@ -254,7 +284,19 @@
       ],
       "gives": [
         {
+          "folder": "best-fit",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "bulb",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "chance",
           "by": [
             "file"
           ]
@@ -291,6 +333,12 @@
         },
         {
           "folder": "enhance",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "enough",
           "by": [
             "file"
           ]
@@ -347,6 +395,12 @@
         },
         {
           "folder": "likewise",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "linchpin",
           "by": [
             "file"
           ]
@@ -418,6 +472,12 @@
           ]
         },
         {
+          "folder": "steady",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "strung",
           "by": [
             "file"
@@ -449,6 +509,12 @@
         },
         {
           "folder": "wash",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "watershed",
           "by": [
             "file"
           ]
@@ -556,6 +622,12 @@
           ]
         },
         {
+          "folder": "invoice-forge",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "lantern",
           "by": [
             "file"
@@ -606,6 +678,13 @@
           "folder": "prism",
           "by": [
             "file"
+          ]
+        },
+        {
+          "folder": "receipts",
+          "by": [
+            "file",
+            "device"
           ]
         },
         {
@@ -705,6 +784,12 @@
       ],
       "gives": [
         {
+          "folder": "best-fit",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "favicon-kit",
           "by": [
             "file"
@@ -735,6 +820,12 @@
           ]
         },
         {
+          "folder": "linchpin",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "motif",
           "by": [
             "file"
@@ -747,7 +838,19 @@
           ]
         },
         {
+          "folder": "steady",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "trace",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "watershed",
           "by": [
             "file"
           ]
@@ -908,6 +1011,12 @@
         },
         {
           "folder": "own-voice",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "phrasebook",
           "by": [
             "device"
           ]
@@ -1159,9 +1268,33 @@
       ],
       "gives": [
         {
+          "folder": "ballpark",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "best-fit",
+          "by": [
+            "paste"
+          ]
+        },
+        {
           "folder": "blueline",
           "by": [
             "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "chance",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "enough",
+          "by": [
             "paste"
           ]
         },
@@ -1190,7 +1323,19 @@
           ]
         },
         {
+          "folder": "linchpin",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "sampler",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "steady",
           "by": [
             "paste"
           ]
@@ -1199,6 +1344,12 @@
           "folder": "strung",
           "by": [
             "file"
+          ]
+        },
+        {
+          "folder": "sums",
+          "by": [
+            "paste"
           ]
         },
         {
@@ -1221,6 +1372,18 @@
           "by": [
             "file",
             "paste"
+          ]
+        },
+        {
+          "folder": "ballpark",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "best-fit",
+          "by": [
+            "file"
           ]
         },
         {
@@ -1282,6 +1445,13 @@
           ]
         },
         {
+          "folder": "linchpin",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
           "folder": "off-book",
           "by": [
             "paste"
@@ -1305,6 +1475,31 @@
           "folder": "singalong",
           "by": [
             "paste"
+          ]
+        },
+        {
+          "folder": "steady",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "sums",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "unplug",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "watershed",
+          "by": [
+            "file"
           ]
         }
       ]
@@ -1370,8 +1565,58 @@
         ".csv",
         ".tsv"
       ],
-      "gives": [],
+      "gives": [
+        {
+          "folder": "punchcard",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "receipts",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "settle",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "unplug",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "watershed",
+          "by": [
+            "file"
+          ]
+        }
+      ],
       "takes": [
+        {
+          "folder": "best-fit",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "chance",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "enough",
+          "by": [
+            "paste"
+          ]
+        },
         {
           "folder": "gridline",
           "by": [
@@ -1384,6 +1629,25 @@
           "by": [
             "file",
             "paste"
+          ]
+        },
+        {
+          "folder": "steady",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "unplug",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "watershed",
+          "by": [
+            "file"
           ]
         }
       ]
@@ -1529,7 +1793,20 @@
       "ends": [
         ".ics"
       ],
-      "gives": [],
+      "gives": [
+        {
+          "folder": "landing",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "linchpin",
+          "by": [
+            "file"
+          ]
+        }
+      ],
       "takes": [
         {
           "folder": "twelve",
@@ -1634,7 +1911,14 @@
         ".gpx"
       ],
       "gives": [],
-      "takes": []
+      "takes": [
+        {
+          "folder": "route-card",
+          "by": [
+            "file"
+          ]
+        }
+      ]
     },
     {
       "kind": "icon",
@@ -1855,6 +2139,28 @@
       ]
     },
     {
+      "kind": "ballpark.sheet",
+      "owner": "ballpark",
+      "v": 1,
+      "prefix": "b1",
+      "writers": [
+        {
+          "folder": "ballpark",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "ballpark",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "capo.chart",
       "owner": "capo",
       "v": 1,
@@ -2011,6 +2317,94 @@
       ]
     },
     {
+      "kind": "fair-share.answer",
+      "owner": "fair-share",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "fair-share",
+          "by": [
+            "paste"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "fair-share",
+          "by": [
+            "paste"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "fair-share.house",
+      "owner": "fair-share",
+      "v": 1,
+      "prefix": "a1.",
+      "writers": [
+        {
+          "folder": "fair-share",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "fair-share",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "fair-share.split",
+      "owner": "fair-share",
+      "v": 1,
+      "prefix": "s1.",
+      "writers": [
+        {
+          "folder": "fair-share",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "fair-share",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "five-stars.comparison",
+      "owner": "five-stars",
+      "v": 1,
+      "prefix": "1.",
+      "writers": [
+        {
+          "folder": "five-stars",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "five-stars",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "galley.book",
       "owner": "galley",
       "v": 1,
@@ -2149,6 +2543,34 @@
       ]
     },
     {
+      "kind": "invoice-forge.invoice",
+      "owner": "invoice-forge",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "invoice-forge",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "punchcard",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "invoice-forge",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "likewise.world",
       "owner": "likewise",
       "v": 1,
@@ -2164,6 +2586,28 @@
       "readers": [
         {
           "folder": "likewise",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "linchpin.plan",
+      "owner": "linchpin",
+      "v": 1,
+      "prefix": "l1.",
+      "writers": [
+        {
+          "folder": "linchpin",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "linchpin",
           "by": [
             "link"
           ]
@@ -2276,6 +2720,50 @@
       ]
     },
     {
+      "kind": "plan-b.trip",
+      "owner": "plan-b",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "plan-b",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "plan-b",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "punchcard.timesheet",
+      "owner": "punchcard",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "punchcard",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "punchcard",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "round.round",
       "owner": "round",
       "v": 1,
@@ -2320,6 +2808,30 @@
       ]
     },
     {
+      "kind": "settle.group",
+      "owner": "settle",
+      "v": 1,
+      "prefix": "s1",
+      "writers": [
+        {
+          "folder": "settle",
+          "by": [
+            "link",
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "settle",
+          "by": [
+            "link",
+            "file"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "sixfold.crystal",
       "owner": "sixfold",
       "v": 1,
@@ -2335,6 +2847,50 @@
       "readers": [
         {
           "folder": "sixfold",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "snowball.plan",
+      "owner": "snowball",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "snowball",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "snowball",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "spoken-for.week",
+      "owner": "spoken-for",
+      "v": 1,
+      "prefix": "s1.",
+      "writers": [
+        {
+          "folder": "spoken-for",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "spoken-for",
           "by": [
             "link"
           ]
@@ -2364,6 +2920,28 @@
       ]
     },
     {
+      "kind": "steady.run",
+      "owner": "steady",
+      "v": 1,
+      "prefix": "st1.",
+      "writers": [
+        {
+          "folder": "steady",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "steady",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "strung.board",
       "owner": "strung",
       "v": 1,
@@ -2381,6 +2959,30 @@
           "folder": "strung",
           "by": [
             "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sums.sheet",
+      "owner": "sums",
+      "v": 1,
+      "prefix": "s1",
+      "writers": [
+        {
+          "folder": "sums",
+          "by": [
+            "link",
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "sums",
+          "by": [
+            "link",
+            "file"
           ]
         }
       ]
@@ -2425,6 +3027,28 @@
           "folder": "vita",
           "by": [
             "file"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "window-seat.journey",
+      "owner": "window-seat",
+      "v": 1,
+      "prefix": "w1.",
+      "writers": [
+        {
+          "folder": "window-seat",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "window-seat",
+          "by": [
+            "link"
           ]
         }
       ]
@@ -2529,6 +3153,96 @@
             "file"
           ],
           "note": "The beat's notes"
+        }
+      ]
+    },
+    {
+      "folder": "ballpark",
+      "name": "Ballpark",
+      "blurb": "Sums with unsure numbers, and which guess matters most.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "ballpark.sheet",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "b1",
+          "note": "A sheet of sums with its ranges"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "Lines of sums"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "ballpark.sheet",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "b1",
+          "note": "The sheet, to send"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The sheet with its answers, copied"
+        }
+      ]
+    },
+    {
+      "folder": "best-fit",
+      "name": "Best Fit",
+      "blurb": "Is the trend real? The line through your points, in words.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "table",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Points, as a CSV or rows pasted from a spreadsheet"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file"
+          ],
+          "note": "The same rows in a .txt file"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The answer in words, copied"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The chart"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The chart as a PNG"
         }
       ]
     },
@@ -2837,6 +3551,38 @@
             "file"
           ],
           "note": "The chart, to edit in Word"
+        }
+      ]
+    },
+    {
+      "folder": "chance",
+      "name": "Chance",
+      "blurb": "Is the difference real, or just luck? Shuffle it and see.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "table",
+          "by": [
+            "paste"
+          ],
+          "note": "Two groups' numbers, or two columns from a spreadsheet"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The answer in words, copied"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The answer as a picture"
         }
       ]
     },
@@ -3249,6 +3995,38 @@
       ]
     },
     {
+      "folder": "enough",
+      "name": "Enough",
+      "blurb": "How many to ask before a result can be trusted.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "table",
+          "by": [
+            "paste"
+          ],
+          "note": "Numbers measured before"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The answer in words, copied"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The answer as a picture"
+        }
+      ]
+    },
+    {
       "folder": "epicycle",
       "name": "Epicycle",
       "blurb": "Any drawing rebuilt from turning circles, then heard.",
@@ -3289,6 +4067,69 @@
             "file"
           ],
           "note": "The drawing, as a film"
+        }
+      ]
+    },
+    {
+      "folder": "fair-share",
+      "name": "Fair Share",
+      "blurb": "Split the rent so nobody would rather swap rooms.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "fair-share.house",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "a1.",
+          "note": "The rooms and rent, for a housemate to answer"
+        },
+        {
+          "kind": "fair-share.split",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "A finished split"
+        },
+        {
+          "kind": "fair-share.answer",
+          "by": [
+            "paste"
+          ],
+          "v": 1,
+          "note": "A housemate's answer code"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "fair-share.house",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "a1.",
+          "note": "The rooms and rent, to send to housemates"
+        },
+        {
+          "kind": "fair-share.split",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "The finished split, to send or keep"
+        },
+        {
+          "kind": "fair-share.answer",
+          "by": [
+            "paste"
+          ],
+          "v": 1,
+          "note": "A housemate's answer code, to send back"
         }
       ]
     },
@@ -3359,6 +4200,35 @@
             "file"
           ],
           "note": "Every icon file"
+        }
+      ]
+    },
+    {
+      "folder": "five-stars",
+      "name": "Five Stars",
+      "blurb": "Which rating to trust: 4.8 from 12, or 4.6 from 900?",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "five-stars.comparison",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1.",
+          "note": "Ratings and how many gave them"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "five-stars.comparison",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1.",
+          "note": "The comparison, to send"
         }
       ]
     },
@@ -3451,6 +4321,15 @@
           "note": "The pages to print and cut"
         }
       ]
+    },
+    {
+      "folder": "focus",
+      "name": "Focus",
+      "blurb": "Work and break timer with sound made on the page.",
+      "group": "money",
+      "listed": true,
+      "takes": [],
+      "gives": []
     },
     {
       "folder": "forever-qr",
@@ -3841,6 +4720,47 @@
       ]
     },
     {
+      "folder": "invoice-forge",
+      "name": "Invoice Forge",
+      "blurb": "Invoices and a PDF, no account, no monthly fee.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "invoice-forge.invoice",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A saved invoice, as JSON"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A logo"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "invoice-forge.invoice",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "The invoice, as JSON to open again"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The invoice"
+        }
+      ]
+    },
+    {
       "folder": "label-sheet",
       "name": "Label Sheet",
       "blurb": "Address labels from a CSV, as a PDF for standard sheets.",
@@ -3870,6 +4790,23 @@
             "file"
           ],
           "note": "Sheets of labels, or an alignment test sheet"
+        }
+      ]
+    },
+    {
+      "folder": "landing",
+      "name": "Landing",
+      "blurb": "Day-by-day light and sleep times around a long flight.",
+      "group": "money",
+      "listed": true,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "calendar",
+          "by": [
+            "file"
+          ],
+          "note": "The trip's light and sleep times"
         }
       ]
     },
@@ -3990,6 +4927,78 @@
             "file"
           ],
           "note": "A tile as a PNG, or its growing as a GIF"
+        }
+      ]
+    },
+    {
+      "folder": "linchpin",
+      "name": "Linchpin",
+      "blurb": "Project plans from a typed list, with the odds of finishing.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "linchpin.plan",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "l1.",
+          "note": "A plan"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A list of tasks"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "linchpin.plan",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "l1.",
+          "note": "The plan, to send"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file"
+          ],
+          "note": "The plan's lines, as .txt"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The chart"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The chart as a PNG"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The chart to print"
+        },
+        {
+          "kind": "calendar",
+          "by": [
+            "file"
+          ],
+          "note": "The plan's dates"
         }
       ]
     },
@@ -4309,6 +5318,23 @@
       ]
     },
     {
+      "folder": "phrasebook",
+      "name": "Phrasebook",
+      "blurb": "Talk across a language with no signal. Nothing uploaded.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "device"
+          ],
+          "note": "Speech from the microphone"
+        }
+      ],
+      "gives": []
+    },
+    {
       "folder": "pigment",
       "name": "Pigment",
       "blurb": "Mix colours the way paint does, on a tray.",
@@ -4334,6 +5360,33 @@
         }
       ],
       "gives": []
+    },
+    {
+      "folder": "plan-b",
+      "name": "Plan B",
+      "blurb": "Your trip on one folded sheet, for when the phone is gone.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "plan-b.trip",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A saved trip, open or locked with a passphrase"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "plan-b.trip",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "The trip, to open again"
+        }
+      ]
     },
     {
       "folder": "prism",
@@ -4390,6 +5443,88 @@
         }
       ],
       "gives": []
+    },
+    {
+      "folder": "punchcard",
+      "name": "Punchcard",
+      "blurb": "Track time by client, then invoice it. No account.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "punchcard.timesheet",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A backup of the whole timesheet"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "punchcard.timesheet",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A backup of the whole timesheet"
+        },
+        {
+          "kind": "table",
+          "by": [
+            "file"
+          ],
+          "note": "The time entries, as CSV"
+        },
+        {
+          "kind": "invoice-forge.invoice",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A client's time not yet invoiced, to open in Invoice Forge"
+        }
+      ]
+    },
+    {
+      "folder": "receipts",
+      "name": "Receipts",
+      "blurb": "Photograph receipts, get an expense report as PDF and CSV.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "Photos of receipts"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "Receipts as PDFs"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "table",
+          "by": [
+            "file"
+          ],
+          "note": "The receipts, as CSV"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The expense report"
+        }
+      ]
     },
     {
       "folder": "redacted",
@@ -4590,6 +5725,40 @@
       ]
     },
     {
+      "folder": "route-card",
+      "name": "Route Card",
+      "blurb": "Hill walk times from a route file, and when to turn back.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "route",
+          "by": [
+            "file"
+          ],
+          "note": "A GPX, KML, KMZ, TCX or GeoJSON file"
+        }
+      ],
+      "gives": []
+    },
+    {
+      "folder": "rule-of-thumb",
+      "name": "Rule of Thumb",
+      "blurb": "Prices abroad in your head, and a card for your wallet.",
+      "group": "money",
+      "listed": true,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The wallet card to print"
+        }
+      ]
+    },
+    {
       "folder": "rummage",
       "name": "Rummage",
       "blurb": "Find a photo in a folder by describing it, on this device.",
@@ -4706,6 +5875,44 @@
             "file"
           ],
           "note": "The comparison, as tracked changes"
+        }
+      ]
+    },
+    {
+      "folder": "settle",
+      "name": "Settle",
+      "blurb": "Split group costs and see who owes whom. No accounts.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "settle.group",
+          "by": [
+            "link",
+            "file"
+          ],
+          "v": 1,
+          "prefix": "s1",
+          "note": "A group and its expenses, from a link or its file"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "settle.group",
+          "by": [
+            "link",
+            "file"
+          ],
+          "v": 1,
+          "prefix": "s1",
+          "note": "The group, to send"
+        },
+        {
+          "kind": "table",
+          "by": [
+            "file"
+          ],
+          "note": "The expenses, as CSV"
         }
       ]
     },
@@ -4874,6 +6081,33 @@
       ]
     },
     {
+      "folder": "snowball",
+      "name": "Snowball",
+      "blurb": "List your debts, see when you'll be free. Sells nothing.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "snowball.plan",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A saved plan of debts"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "snowball.plan",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "The plan, to open again"
+        }
+      ]
+    },
+    {
       "folder": "splice",
       "name": "Splice",
       "blurb": "Trim, fade, join and export audio clips, nothing uploaded.",
@@ -4895,6 +6129,35 @@
             "file"
           ],
           "note": "The clips, joined"
+        }
+      ]
+    },
+    {
+      "folder": "spoken-for",
+      "name": "Spoken For",
+      "blurb": "Lay out your week's 168 hours and see if one more thing fits",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "spoken-for.week",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "A week of 168 hours"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "spoken-for.week",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "The week, to send"
         }
       ]
     },
@@ -4964,6 +6227,71 @@
             "file"
           ],
           "note": "A card or a poster"
+        }
+      ]
+    },
+    {
+      "folder": "steady",
+      "name": "Steady",
+      "blurb": "Is the latest number a real change, or just noise?",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "steady.run",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "st1.",
+          "note": "A run of numbers"
+        },
+        {
+          "kind": "table",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Numbers, as a CSV or rows pasted from a spreadsheet"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file"
+          ],
+          "note": "The same rows in a .txt file"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "steady.run",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "st1.",
+          "note": "The run, to send"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The answer in words, copied"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The chart"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The chart as a PNG"
         }
       ]
     },
@@ -5054,6 +6382,52 @@
             "file"
           ],
           "note": "The captions with their times"
+        }
+      ]
+    },
+    {
+      "folder": "sums",
+      "name": "Sums",
+      "blurb": "A calculator you write in, with units, money and names.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "sums.sheet",
+          "by": [
+            "link",
+            "file"
+          ],
+          "v": 1,
+          "prefix": "s1",
+          "note": "A sheet, from a link or its .sums.json file"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Lines of sums, pasted or from a .txt file"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "sums.sheet",
+          "by": [
+            "link",
+            "file"
+          ],
+          "v": 1,
+          "prefix": "s1",
+          "note": "The sheet, to send or keep"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "An answer, or the sheet with its answers, copied"
         }
       ]
     },
@@ -5266,6 +6640,38 @@
       ]
     },
     {
+      "folder": "unplug",
+      "name": "Unplug",
+      "blurb": "Find every subscription in a statement. No bank login.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "table",
+          "by": [
+            "file"
+          ],
+          "note": "Bank statements, as CSV, OFX, QFX or QBO"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file"
+          ],
+          "note": "A CSV or OFX statement saved as .txt"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "table",
+          "by": [
+            "file"
+          ],
+          "note": "The list to cancel, as CSV"
+        }
+      ]
+    },
+    {
       "folder": "veil",
       "name": "Veil",
       "blurb": "Cover the faces in photos before you share them.",
@@ -5470,6 +6876,81 @@
       ]
     },
     {
+      "folder": "watershed",
+      "name": "Watershed",
+      "blurb": "See where a year's money went. No bank login.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "table",
+          "by": [
+            "file"
+          ],
+          "note": "Bank statements, as CSV, OFX, QFX or QBO"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file"
+          ],
+          "note": "A CSV or OFX statement saved as .txt"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "table",
+          "by": [
+            "file"
+          ],
+          "note": "The totals, as CSV"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The chart"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The chart as a PNG"
+        }
+      ]
+    },
+    {
+      "folder": "window-seat",
+      "name": "Window Seat",
+      "blurb": "Which side of the plane gets the sunset.",
+      "group": "money",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "window-seat.journey",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "w1.",
+          "note": "A flight and its date"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "window-seat.journey",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "w1.",
+          "note": "The flight, to send"
+        }
+      ]
+    },
+    {
       "folder": "woodshed",
       "name": "Woodshed",
       "blurb": "Slow it down, loop it, change its key. Nothing uploaded.",
@@ -5501,14 +6982,6 @@
       "name": "Across"
     },
     {
-      "folder": "ballpark",
-      "name": "Ballpark"
-    },
-    {
-      "folder": "best-fit",
-      "name": "Best Fit"
-    },
-    {
       "folder": "binary-clock",
       "name": "Binary Clock"
     },
@@ -5527,10 +7000,6 @@
     {
       "folder": "cam",
       "name": "Cam"
-    },
-    {
-      "folder": "chance",
-      "name": "Chance"
     },
     {
       "folder": "chime",
@@ -5581,28 +7050,12 @@
       "name": "Either Or"
     },
     {
-      "folder": "enough",
-      "name": "Enough"
-    },
-    {
       "folder": "ether",
       "name": "Ether"
     },
     {
-      "folder": "fair-share",
-      "name": "Fair Share"
-    },
-    {
       "folder": "farmula1",
       "name": "Farmula 1"
-    },
-    {
-      "folder": "five-stars",
-      "name": "Five Stars"
-    },
-    {
-      "folder": "focus",
-      "name": "Focus"
     },
     {
       "folder": "footprints",
@@ -5653,10 +7106,6 @@
       "name": "In Case"
     },
     {
-      "folder": "invoice-forge",
-      "name": "Invoice Forge"
-    },
-    {
       "folder": "keel",
       "name": "Keel"
     },
@@ -5669,20 +7118,12 @@
       "name": "Kindred"
     },
     {
-      "folder": "landing",
-      "name": "Landing"
-    },
-    {
       "folder": "lark",
       "name": "Lark"
     },
     {
       "folder": "lens",
       "name": "Lens"
-    },
-    {
-      "folder": "linchpin",
-      "name": "Linchpin"
     },
     {
       "folder": "linkage",
@@ -5729,16 +7170,8 @@
       "name": "Peppercorn"
     },
     {
-      "folder": "phrasebook",
-      "name": "Phrasebook"
-    },
-    {
       "folder": "pivot",
       "name": "Pivot"
-    },
-    {
-      "folder": "plan-b",
-      "name": "Plan B"
     },
     {
       "folder": "pop-up",
@@ -5749,16 +7182,8 @@
       "name": "Pulse"
     },
     {
-      "folder": "punchcard",
-      "name": "Punchcard"
-    },
-    {
       "folder": "rattle",
       "name": "Rattle"
-    },
-    {
-      "folder": "receipts",
-      "name": "Receipts"
     },
     {
       "folder": "relay",
@@ -5777,14 +7202,6 @@
       "name": "Rote"
     },
     {
-      "folder": "route-card",
-      "name": "Route Card"
-    },
-    {
-      "folder": "rule-of-thumb",
-      "name": "Rule of Thumb"
-    },
-    {
       "folder": "sag",
       "name": "Sag"
     },
@@ -5795,10 +7212,6 @@
     {
       "folder": "setter",
       "name": "Setter"
-    },
-    {
-      "folder": "settle",
-      "name": "Settle"
     },
     {
       "folder": "shibori",
@@ -5821,20 +7234,8 @@
       "name": "Slow Look"
     },
     {
-      "folder": "snowball",
-      "name": "Snowball"
-    },
-    {
       "folder": "sounding",
       "name": "Sounding"
-    },
-    {
-      "folder": "spoken-for",
-      "name": "Spoken For"
-    },
-    {
-      "folder": "steady",
-      "name": "Steady"
     },
     {
       "folder": "stencil",
@@ -5855,10 +7256,6 @@
     {
       "folder": "story-stick",
       "name": "Story Stick"
-    },
-    {
-      "folder": "sums",
-      "name": "Sums"
     },
     {
       "folder": "suntrap",
@@ -5917,20 +7314,8 @@
       "name": "Unison"
     },
     {
-      "folder": "unplug",
-      "name": "Unplug"
-    },
-    {
-      "folder": "watershed",
-      "name": "Watershed"
-    },
-    {
       "folder": "weigh",
       "name": "Weigh"
-    },
-    {
-      "folder": "window-seat",
-      "name": "Window Seat"
     },
     {
       "folder": "winnow",
