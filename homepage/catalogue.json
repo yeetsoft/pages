@@ -4349,6 +4349,28 @@
       ]
     },
     {
+      "kind": "sight-read.lines",
+      "owner": "sight-read",
+      "v": 1,
+      "prefix": "s1.",
+      "writers": [
+        {
+          "folder": "sight-read",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "sight-read",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "sixfold.crystal",
       "owner": "sixfold",
       "v": 1,
@@ -8416,6 +8438,12 @@
           ]
         },
         {
+          "folder": "sight-read",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
           "folder": "star-wheel",
           "files": [
             "look.js"
@@ -10191,6 +10219,37 @@
             "file"
           ],
           "note": "The sheets to print"
+        }
+      ],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
+      "folder": "sight-read",
+      "name": "Sight Read",
+      "blurb": "A new line of music every time, marked as you play it.",
+      "group": "sound",
+      "listed": false,
+      "takes": [
+        {
+          "kind": "sight-read.lines",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "A line of music, by its link"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "sight-read.lines",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "A line of music, by its link"
         }
       ],
       "engines": [],
