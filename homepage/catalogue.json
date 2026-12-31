@@ -3103,6 +3103,15 @@
       ]
     },
     {
+      "folder": "apps",
+      "name": "YeetSoft",
+      "blurb": "Every web app in one list, as an app of its own.",
+      "group": null,
+      "listed": false,
+      "takes": [],
+      "gives": []
+    },
+    {
       "folder": "as-others-see",
       "name": "As Others See",
       "blurb": "Your face the right way round, as everyone sees it.",
