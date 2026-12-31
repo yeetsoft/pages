@@ -695,6 +695,12 @@
           ]
         },
         {
+          "folder": "vanish",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "veil",
           "by": [
             "file"
@@ -11759,7 +11765,15 @@
           "note": "A photo to rub a thing out of"
         }
       ],
-      "gives": [],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The photo with the rubbed places filled"
+        }
+      ],
       "engines": [],
       "borrowedBy": []
     },
