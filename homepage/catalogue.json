@@ -10568,7 +10568,7 @@
       "name": "Star Wheel",
       "blurb": "A turning map of the night sky, made for your own town.",
       "group": "home",
-      "listed": false,
+      "listed": true,
       "takes": [],
       "gives": [
         {
