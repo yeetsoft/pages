@@ -7422,7 +7422,7 @@
       "name": "How Many",
       "blurb": "Count things in a photo by tapping one. Nothing uploaded.",
       "group": "images",
-      "listed": false,
+      "listed": true,
       "takes": [
         {
           "kind": "image",

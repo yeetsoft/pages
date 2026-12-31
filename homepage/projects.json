@@ -485,6 +485,13 @@
       "url": "https://pages.yeetsoft.net/homing/"
     },
     {
+      "folder": "how-many",
+      "name": "How Many",
+      "blurb": "Count things in a photo by tapping one. Nothing uploaded.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/how-many/"
+    },
+    {
       "folder": "hue-and-cry",
       "name": "Hue and Cry",
       "blurb": "Sing, and your voice paints: the note is the colour.",
