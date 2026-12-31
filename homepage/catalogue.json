@@ -8287,6 +8287,12 @@
           ]
         },
         {
+          "folder": "how-many",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
           "folder": "kindred",
           "files": [
             "look.js"
@@ -12217,5 +12223,10 @@
       "borrowedBy": []
     }
   ],
-  "none": []
+  "none": [
+    {
+      "folder": "how-many",
+      "name": "How Many"
+    }
+  ]
 }
