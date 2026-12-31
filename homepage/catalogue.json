@@ -5083,6 +5083,17 @@
       "borrowedBy": []
     },
     {
+      "folder": "baton",
+      "name": "Baton",
+      "blurb": "Beat time with one hand and an orchestra follows.",
+      "group": "sound",
+      "listed": false,
+      "takes": [],
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
       "folder": "best-fit",
       "name": "Best Fit",
       "blurb": "Is the trend real? The line through your points, in words.",
@@ -8319,6 +8330,12 @@
         },
         {
           "folder": "as-others-see",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "baton",
           "files": [
             "look.js"
           ]
