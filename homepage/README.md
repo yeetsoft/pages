@@ -6,7 +6,7 @@ The YeetSoft front door: one page that features the products (Hatch, Aviary, Lar
 
 1. **Header**: the wordmark, a button "Why we work this way" (opens the `#why` sheet), "Yeet the subscription.", two lines of copy and one link, "Browse the web apps". Three decorative bursts, the biggest carrying the badge's slingshot.
 2. **Products**: hand-written cards for Hatch, Aviary and Larkabout.
-3. **Free and clear web apps** (`#apps`): a short intro and three points with a soft button "How these apps work" (opens the `#free` sheet), then:
+3. **Free and clear web apps** (`#apps`): a short intro and three points with a soft button "How these apps work" (opens the `#free` sheet), then a box, "On your Home Screen", whose button "Get the app" is a plain link to `https://pages.yeetsoft.net/apps/` (the full address, because two hosts serve this page). The homepage itself links no manifest and registers no worker, so saving it makes a shortcut to the front door. Then:
    - **Featured**: generated cards, one per project whose manifest sets `featured: true`.
    - **All the web apps** (`#all`): generated, every listed project once, in six groups.
 4. **Ideas band** (`#ideas`): "What should we yeet next?" and the form.

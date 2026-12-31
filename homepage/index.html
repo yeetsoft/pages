@@ -208,6 +208,12 @@ main { overflow-x: clip; }
 .points b { font-size: 1.3rem; font-weight: 800; line-height: 1.2; letter-spacing: -.02em; }
 .points p { grid-column: 2; color: var(--muted); }
 .burst-clear { top: clamp(-70px, -3vw, -30px); right: clamp(-90px, -2vw, 10px); width: clamp(150px, 20vw, 280px); color: var(--sage); --tilt: -10deg; }
+/* the box for the app: a card that stays put, as only its button is a link */
+.on-phone { max-width: 36rem; margin-top: clamp(30px, 4vw, 52px); padding: clamp(18px, 2.2vw, 28px); background: var(--surface); border: 2px solid var(--ink); border-radius: 18px; box-shadow: 7px 7px 0 var(--slab); }
+.on-phone h3 { display: flex; align-items: center; gap: 10px; font-size: 1.3rem; font-weight: 800; line-height: 1.2; letter-spacing: -.02em; }
+.on-phone h3 svg { flex: none; width: 34px; height: 34px; border-radius: 22%; box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 18%, transparent); }
+.on-phone p { margin-top: 12px; color: var(--muted); font-size: 1rem; line-height: 1.4; }
+.on-phone .btn { margin-top: 16px; }
 .featured, .all { margin-top: clamp(60px, 7.2vw, 100px); }
 @media (max-width: 800px) {
   .points { grid-template-columns: 1fr; }
@@ -426,6 +432,11 @@ dialog.sheet::backdrop { background: rgb(20 19 15 / .66); }
         <li><span class="dot dot-blue" aria-hidden="true"><svg><use href="#burst"/></svg></span><b>Your files stay with you</b><p>Each tool runs in your browser, on your own device. Nothing is sent to us.</p></li>
       </ul>
       <div class="actions"><a class="btn btn-soft" href="#free">How these apps work</a></div>
+      <div class="on-phone">
+        <h3><svg viewBox="4 5 118 118" aria-hidden="true"><rect x="4" y="5" width="118" height="118" rx="26" fill="#FAF7F2"/><path d="M22 22 L98 76 M70 22 L98 76" fill="none" stroke="#FF5A1F" stroke-width="3" stroke-linecap="round"/><path d="M22 22 L46 58 L70 22 M46 58 L46 106" fill="none" stroke="#14120F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><circle cx="98" cy="76" r="12" fill="#FF5A1F"/></svg>On your Home Screen</h3>
+        <p>Every tool in one list, as an app on your phone. The ones you have opened once still open with no connection.</p>
+        <a class="btn" href="https://pages.yeetsoft.net/apps/">Get the app</a>
+      </div>
     </div>
 
     <div class="featured">
@@ -925,7 +936,7 @@ dialog.sheet::backdrop { background: rgb(20 19 15 / .66); }
         <li><span class="dot" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Is it really free?</h3><p>Yes. There is no trial that runs out, no paid plan, no upsell and no ads. We think small tools should be free or bought once, never rented.</p></li>
         <li><span class="dot dot-sage" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Do I need an account?</h3><p>No. The apps don’t ask you to sign up and don’t set cookies. Open the page and start.</p></li>
         <li><span class="dot dot-blue" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Where do my files go?</h3><p>Nowhere. Each app runs in your browser, which means your own phone or computer does the work. The PDF you sign or the photo you crop never leaves your device. Retort is the one download. It runs on your Mac or PC instead, and your folder of GIFs stays there too.</p></li>
-        <li><span class="dot" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Does it remember anything?</h3><p>Some apps keep things handy for next time, like a signature or your invoice details. Those are saved in your browser’s own storage, on your device, and you can clear them whenever you like. Retort keeps its settings and the list of GIFs you used in a folder on your computer instead.</p></li>
+        <li><span class="dot" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Does it remember anything?</h3><p>Some apps keep things handy for next time, like a signature or your invoice details. Those are saved in your browser’s own storage, on your device, and you can clear them whenever you like. The Home Screen app keeps a copy of each tool you open from it, on your device, so it still opens with no connection. Clearing the site’s data clears those too. Retort keeps its settings and the list of GIFs you used in a folder on your computer instead.</p></li>
         <li><span class="dot dot-sage" aria-hidden="true"><svg><use href="#burst"/></svg></span><h3>Are you watching what I do?</h3><p>No. The apps carry no analytics and no trackers. What you type, open or make isn’t sent to us or to anyone else.</p></li>
       </ul>
       <p class="fine">The fine print: a few apps fetch a font, a code library or a model from a public host, such as a CDN or Hugging Face, and those requests carry nothing of yours. One sends a little: Homing’s “Show streets” asks OpenStreetMap for map tiles, which tells it roughly where you are, and only once you press it. Retort sends what you search for to KLIPY, and to GIPHY if you add your own key, which is how it finds GIFs, and once a day reads one small file from this site to see whether a newer version is out. Our host notes the day, the file asked for and the kind of browser, never your address. We read the notes only to count visits, and they are deleted after 90 days. A firewall counts each address’s requests over five minutes to stop floods, then forgets them. The suggestion box on this page is the one place that sends us what you type.</p>
