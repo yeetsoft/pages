@@ -1157,6 +1157,13 @@
       "url": "https://pages.yeetsoft.net/swell/"
     },
     {
+      "folder": "tabulate",
+      "name": "Tabulate",
+      "blurb": "A PDF's table into a spreadsheet. Nothing uploaded.",
+      "group": "paperwork",
+      "url": "https://pages.yeetsoft.net/tabulate/"
+    },
+    {
       "folder": "tada",
       "name": "Ta-da",
       "blurb": "Kids snap their chores; photos clear in an hour.",

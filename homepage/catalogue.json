@@ -361,6 +361,12 @@
           "by": [
             "file"
           ]
+        },
+        {
+          "folder": "tabulate",
+          "by": [
+            "file"
+          ]
         }
       ]
     },
@@ -2106,6 +2112,13 @@
           "folder": "settle",
           "by": [
             "file"
+          ]
+        },
+        {
+          "folder": "tabulate",
+          "by": [
+            "file",
+            "paste"
           ]
         },
         {
@@ -10971,6 +10984,34 @@
       "borrowedBy": []
     },
     {
+      "folder": "tabulate",
+      "name": "Tabulate",
+      "blurb": "A PDF's table into a spreadsheet. Nothing uploaded.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "A PDF whose pages hold real text"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "table",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The table, as CSV or copied to paste"
+        }
+      ],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
       "folder": "tada",
       "name": "Ta-da",
       "blurb": "Kids snap their chores; photos clear in an hour.",
@@ -12176,10 +12217,5 @@
       "borrowedBy": []
     }
   ],
-  "none": [
-    {
-      "folder": "tabulate",
-      "name": "Tabulate"
-    }
-  ]
+  "none": []
 }
