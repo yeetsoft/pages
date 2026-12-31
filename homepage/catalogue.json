@@ -5580,7 +5580,7 @@
       "name": "Chorus",
       "blurb": "Everyone sings at home. One film of you all comes out.",
       "group": "sound",
-      "listed": false,
+      "listed": true,
       "takes": [
         {
           "kind": "chorus.choir",

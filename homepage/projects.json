@@ -163,6 +163,13 @@
       "url": "https://pages.yeetsoft.net/chime/"
     },
     {
+      "folder": "chorus",
+      "name": "Chorus",
+      "blurb": "Everyone sings at home. One film of you all comes out.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/chorus/"
+    },
+    {
       "folder": "clip",
       "name": "Clip",
       "blurb": "Trim or shrink a video, or make a GIF. Nothing uploaded.",
