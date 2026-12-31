@@ -933,6 +933,13 @@
       "url": "https://pages.yeetsoft.net/settle/"
     },
     {
+      "folder": "shibori",
+      "name": "Shibori",
+      "blurb": "Fold a cloth, dip it in indigo, open the pattern.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/shibori/"
+    },
+    {
       "folder": "shrinkwrap",
       "name": "Shrinkwrap",
       "blurb": "Resize and compress images in the browser, nothing uploaded.",
