@@ -899,7 +899,8 @@
         {
           "folder": "booth",
           "by": [
-            "file"
+            "file",
+            "hand"
           ]
         },
         {
@@ -1076,7 +1077,8 @@
           "folder": "verbatim",
           "by": [
             "file",
-            "device"
+            "device",
+            "hand"
           ]
         },
         {
@@ -3337,7 +3339,8 @@
         {
           "kind": "audio",
           "by": [
-            "file"
+            "file",
+            "hand"
           ],
           "note": "The recording, cleaned up"
         },
@@ -6723,7 +6726,8 @@
           "kind": "audio",
           "by": [
             "file",
-            "device"
+            "device",
+            "hand"
           ],
           "note": "A recording, or the microphone"
         },
