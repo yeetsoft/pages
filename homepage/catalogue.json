@@ -328,7 +328,8 @@
         {
           "folder": "endpaper",
           "by": [
-            "file"
+            "file",
+            "hand"
           ]
         },
         {
@@ -618,7 +619,8 @@
         {
           "folder": "imprint",
           "by": [
-            "file"
+            "file",
+            "hand"
           ]
         },
         {
@@ -3949,7 +3951,8 @@
         {
           "kind": "image",
           "by": [
-            "file"
+            "file",
+            "hand"
           ],
           "note": "The sheet at print size"
         },
@@ -4684,7 +4687,8 @@
         {
           "kind": "image",
           "by": [
-            "file"
+            "file",
+            "hand"
           ],
           "note": "Pictures to put on the cover"
         },

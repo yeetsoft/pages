@@ -234,14 +234,16 @@
         vector-effect: non-scaling-stroke;
         stroke-width: 1.25px;
       }
-      #fragNote {
+      #fragNote,
+      #handNote {
         padding: 7px 18px;
         font-size: 12.5px;
         background: #fff4d6;
         color: #5c4310;
         border-bottom: 1px solid #ecd9a0;
       }
-      #fragNote[hidden] {
+      #fragNote[hidden],
+      #handNote[hidden] {
         display: none;
       }
       .el {
@@ -546,6 +548,7 @@
       </div>
     </header>
     <div id="fragNote" role="status" hidden></div>
+    <div id="handNote" role="status" hidden></div>
 
     <main>
       <div id="stageWrap">
@@ -764,6 +767,8 @@
       </aside>
     </main>
 
+    <script src="../hand-over/hand-over.js"></script>
+    <script src="src/hand.js"></script>
     <script>
       (function () {
         "use strict";
@@ -1771,6 +1776,17 @@
         });
 
         updateExpInfo();
+        // A picture handed over goes on as a dropped one does. take() clears hand= from the address
+        // before it waits, so the size below is read without it and is set before the picture arrives.
+        ImprintHandFactory().take(window.YeetSoftHandOver, {
+          add: (f) => addImageFromFile(f),
+          history: window.history,
+          say: (line) => {
+            $("handNote").textContent = line;
+            $("handNote").hidden = false;
+            layoutStage();
+          },
+        });
         const frag = parseFragment(location.hash);
         if (frag && frag.ok) setSize("paper", frag.w, frag.h, frag.spine);
         else {
