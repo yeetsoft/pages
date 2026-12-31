@@ -1575,6 +1575,12 @@
       ],
       "takes": [
         {
+          "folder": "baton",
+          "by": [
+            "device"
+          ]
+        },
+        {
           "folder": "blind-spot",
           "by": [
             "device"
@@ -5088,7 +5094,15 @@
       "blurb": "Beat time with one hand and an orchestra follows.",
       "group": "sound",
       "listed": false,
-      "takes": [],
+      "takes": [
+        {
+          "kind": "video",
+          "by": [
+            "device"
+          ],
+          "note": "The camera, to follow your hand"
+        }
+      ],
       "gives": [],
       "engines": [],
       "borrowedBy": []
