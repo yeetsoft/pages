@@ -18,6 +18,18 @@
           ]
         },
         {
+          "folder": "broadsheet",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "by-numbers",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "chapbook",
           "by": [
             "file"
@@ -25,6 +37,12 @@
         },
         {
           "folder": "flatbed",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "flipbook",
           "by": [
             "file"
           ]
@@ -60,6 +78,18 @@
           ]
         },
         {
+          "folder": "longhand",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "night-of",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "redacted",
           "by": [
             "file"
@@ -67,6 +97,12 @@
         },
         {
           "folder": "redline",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "sampler",
           "by": [
             "file"
           ]
@@ -84,6 +120,30 @@
           ]
         },
         {
+          "folder": "stare",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "strung",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "trace",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "twelve",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "vita",
           "by": [
             "file"
@@ -95,6 +155,13 @@
           "folder": "binder",
           "by": [
             "file"
+          ]
+        },
+        {
+          "folder": "broadsheet",
+          "by": [
+            "file",
+            "paste"
           ]
         },
         {
@@ -163,13 +230,213 @@
       ],
       "gives": [
         {
+          "folder": "bulb",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "contrail",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "cutout",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "endpaper",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "enhance",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "favicon-kit",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "fledge",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "forever-qr",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "gamut",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "gridline",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "imprint",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "likewise",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "motif",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "negative",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "night-of",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "passport-photo",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "relief",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "shrinkwrap",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "sixfold",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "spots",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "stare",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "strung",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "this-day",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "trace",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "twill",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "veil",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "wash",
           "by": [
             "file"
           ]
         }
       ],
       "takes": [
+        {
+          "folder": "as-others-see",
+          "by": [
+            "file",
+            "device"
+          ]
+        },
+        {
+          "folder": "broadsheet",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "by-numbers",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "cutout",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "enhance",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "favicon-kit",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
         {
           "folder": "flatbed",
           "by": [
@@ -178,9 +445,34 @@
           ]
         },
         {
+          "folder": "fledge",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "flipbook",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "forever-qr",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "galley",
           "by": [
             "file"
+          ]
+        },
+        {
+          "folder": "gamut",
+          "by": [
+            "file",
+            "paste"
           ]
         },
         {
@@ -202,7 +494,67 @@
           ]
         },
         {
+          "folder": "longhand",
+          "by": [
+            "file",
+            "device"
+          ]
+        },
+        {
+          "folder": "motif",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "negative",
+          "by": [
+            "file",
+            "paste",
+            "device"
+          ]
+        },
+        {
+          "folder": "passport-photo",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "pigment",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
           "folder": "redline",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "relief",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "rummage",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "sampler",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "shrinkwrap",
           "by": [
             "file"
           ]
@@ -211,6 +563,53 @@
           "folder": "signet",
           "by": [
             "file"
+          ]
+        },
+        {
+          "folder": "stare",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "strung",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "this-day",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "trace",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "twelve",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "veil",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "wash",
+          "by": [
+            "file",
+            "paste"
           ]
         }
       ]
@@ -224,8 +623,59 @@
       "ends": [
         ".svg"
       ],
-      "gives": [],
-      "takes": []
+      "gives": [
+        {
+          "folder": "favicon-kit",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "forever-qr",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "gamut",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "gridline",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "motif",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "sixfold",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "trace",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "takes": [
+        {
+          "folder": "favicon-kit",
+          "by": [
+            "file",
+            "paste"
+          ]
+        }
+      ]
     },
     {
       "kind": "audio",
@@ -283,14 +733,39 @@
           "by": [
             "file"
           ]
+        },
+        {
+          "folder": "contrail",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "fledge",
+          "by": [
+            "file"
+          ]
         }
       ],
       "takes": [
+        {
+          "folder": "bulb",
+          "by": [
+            "file",
+            "device"
+          ]
+        },
         {
           "folder": "chorus",
           "by": [
             "file",
             "device"
+          ]
+        },
+        {
+          "folder": "flipbook",
+          "by": [
+            "file"
           ]
         }
       ]
@@ -315,6 +790,18 @@
           ]
         },
         {
+          "folder": "favicon-kit",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "gamut",
+          "by": [
+            "paste"
+          ]
+        },
+        {
           "folder": "lantern",
           "by": [
             "file"
@@ -324,6 +811,24 @@
           "folder": "legible",
           "by": [
             "file"
+          ]
+        },
+        {
+          "folder": "sampler",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "strung",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "twelve",
+          "by": [
+            "paste"
           ]
         }
       ],
@@ -349,7 +854,19 @@
           ]
         },
         {
+          "folder": "forever-qr",
+          "by": [
+            "paste"
+          ]
+        },
+        {
           "folder": "galley",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "gridline",
           "by": [
             "file"
           ]
@@ -389,6 +906,13 @@
       ],
       "gives": [],
       "takes": [
+        {
+          "folder": "gridline",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
         {
           "folder": "label-sheet",
           "by": [
@@ -488,7 +1012,14 @@
         ".otf",
         ".woff2"
       ],
-      "gives": [],
+      "gives": [
+        {
+          "folder": "longhand",
+          "by": [
+            "file"
+          ]
+        }
+      ],
       "takes": []
     },
     {
@@ -501,7 +1032,14 @@
         ".ics"
       ],
       "gives": [],
-      "takes": []
+      "takes": [
+        {
+          "folder": "twelve",
+          "by": [
+            "file"
+          ]
+        }
+      ]
     },
     {
       "kind": "zip",
@@ -515,6 +1053,60 @@
       "gives": [
         {
           "folder": "binder",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "cutout",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "enhance",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "favicon-kit",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "negative",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "rummage",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "shrinkwrap",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "this-day",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "veil",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "wash",
           "by": [
             "file"
           ]
@@ -532,6 +1124,161 @@
         ".gpx"
       ],
       "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "icon",
+      "says": "A website icon",
+      "types": [
+        "image/x-icon"
+      ],
+      "ends": [
+        ".ico"
+      ],
+      "gives": [
+        {
+          "folder": "favicon-kit",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "takes": []
+    },
+    {
+      "kind": "webmanifest",
+      "says": "A web app manifest",
+      "types": [
+        "application/manifest+json"
+      ],
+      "ends": [
+        ".webmanifest"
+      ],
+      "gives": [
+        {
+          "folder": "favicon-kit",
+          "by": [
+            "file",
+            "paste"
+          ]
+        }
+      ],
+      "takes": []
+    },
+    {
+      "kind": "css",
+      "says": "A style sheet",
+      "types": [
+        "text/css"
+      ],
+      "ends": [
+        ".css"
+      ],
+      "gives": [
+        {
+          "folder": "gamut",
+          "by": [
+            "file",
+            "paste"
+          ]
+        }
+      ],
+      "takes": []
+    },
+    {
+      "kind": "tokens",
+      "says": "Design tokens, as JSON",
+      "types": [
+        "application/json"
+      ],
+      "ends": [
+        ".json"
+      ],
+      "gives": [
+        {
+          "folder": "gamut",
+          "by": [
+            "file",
+            "paste"
+          ]
+        }
+      ],
+      "takes": []
+    },
+    {
+      "kind": "stl",
+      "says": "A solid to 3D print",
+      "types": [
+        "model/stl"
+      ],
+      "ends": [
+        ".stl"
+      ],
+      "gives": [
+        {
+          "folder": "relief",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "takes": []
+    },
+    {
+      "kind": "dxf",
+      "says": "A drawing for cutting machines and CAD",
+      "types": [
+        "application/dxf"
+      ],
+      "ends": [
+        ".dxf"
+      ],
+      "gives": [
+        {
+          "folder": "trace",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "takes": []
+    },
+    {
+      "kind": "wif",
+      "says": "A weaving draft",
+      "types": [
+        "text/plain"
+      ],
+      "ends": [
+        ".wif"
+      ],
+      "gives": [
+        {
+          "folder": "twill",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "takes": []
+    },
+    {
+      "kind": "cube",
+      "says": "A colour look-up table",
+      "types": [
+        "application/octet-stream"
+      ],
+      "ends": [
+        ".cube"
+      ],
+      "gives": [
+        {
+          "folder": "wash",
+          "by": [
+            "file"
+          ]
+        }
+      ],
       "takes": []
     }
   ],
@@ -614,6 +1361,52 @@
       ]
     },
     {
+      "kind": "contrail.trip",
+      "owner": "contrail",
+      "v": 1,
+      "prefix": "c1.",
+      "writers": [
+        {
+          "folder": "contrail",
+          "by": [
+            "file",
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "contrail",
+          "by": [
+            "file",
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "endpaper.sheet",
+      "owner": "endpaper",
+      "v": 1,
+      "prefix": "e1.",
+      "writers": [
+        {
+          "folder": "endpaper",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "endpaper",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "galley.book",
       "owner": "galley",
       "v": 1,
@@ -636,11 +1429,61 @@
       ]
     },
     {
+      "kind": "gamut.palette",
+      "owner": "gamut",
+      "v": 1,
+      "prefix": "g1.",
+      "writers": [
+        {
+          "folder": "gamut",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "gamut",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "gridline.chart",
+      "owner": "gridline",
+      "v": 1,
+      "prefix": "gl1.",
+      "writers": [
+        {
+          "folder": "gridline",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "gridline",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "imprint.paperback",
       "owner": "imprint",
       "v": 1,
       "prefix": "paperback=",
       "writers": [
+        {
+          "folder": "endpaper",
+          "by": [
+            "link"
+          ]
+        },
         {
           "folder": "galley",
           "by": [
@@ -658,6 +1501,67 @@
       ]
     },
     {
+      "kind": "likewise.world",
+      "owner": "likewise",
+      "v": 1,
+      "prefix": "l1.",
+      "writers": [
+        {
+          "folder": "likewise",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "likewise",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "motif.pattern",
+      "owner": "motif",
+      "v": 1,
+      "prefix": "m1.",
+      "writers": [
+        {
+          "folder": "motif",
+          "by": [
+            "file",
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "motif",
+          "by": [
+            "file",
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "pigment.colour",
+      "owner": "pigment",
+      "v": 1,
+      "prefix": "c1.",
+      "writers": [],
+      "readers": [
+        {
+          "folder": "pigment",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "round.round",
       "owner": "round",
       "v": 1,
@@ -666,6 +1570,116 @@
       "readers": [
         {
           "folder": "chorus",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sampler.pattern",
+      "owner": "sampler",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "sampler",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "sampler",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sixfold.crystal",
+      "owner": "sixfold",
+      "v": 1,
+      "prefix": "w1.",
+      "writers": [
+        {
+          "folder": "sixfold",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "sixfold",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "spots.hide",
+      "owner": "spots",
+      "v": 1,
+      "prefix": "s1.",
+      "writers": [
+        {
+          "folder": "spots",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "spots",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strung.board",
+      "owner": "strung",
+      "v": 1,
+      "prefix": "s1.",
+      "writers": [
+        {
+          "folder": "strung",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "strung",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "twill.cloth",
+      "owner": "twill",
+      "v": 1,
+      "prefix": "1.",
+      "writers": [
+        {
+          "folder": "twill",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "twill",
           "by": [
             "link"
           ]
@@ -696,6 +1710,24 @@
     }
   ],
   "pages": [
+    {
+      "folder": "as-others-see",
+      "name": "As Others See",
+      "blurb": "Your face the right way round, as everyone sees it.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "A photo of a face, or the camera as a mirror"
+        }
+      ],
+      "gives": []
+    },
     {
       "folder": "backbeat",
       "name": "Backbeat",
@@ -795,6 +1827,92 @@
             "paste"
           ],
           "note": "The checked writing, saved or copied"
+        }
+      ]
+    },
+    {
+      "folder": "broadsheet",
+      "name": "Broadsheet",
+      "blurb": "Any picture or PDF as a big poster, on ordinary sheets.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The picture to print big"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A PDF page to print big"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The poster, on ordinary sheets"
+        }
+      ]
+    },
+    {
+      "folder": "bulb",
+      "name": "Bulb",
+      "blurb": "Long exposures from a phone's camera or a video.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "video",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "A clip, or the camera live"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The long exposure, as a JPEG"
+        }
+      ]
+    },
+    {
+      "folder": "by-numbers",
+      "name": "By Numbers",
+      "blurb": "A photo to paint by numbers, with the mix for each colour.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The photo to paint"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The numbered sheet, with its colour key"
         }
       ]
     },
@@ -926,6 +2044,232 @@
       ]
     },
     {
+      "folder": "contrail",
+      "name": "Contrail",
+      "blurb": "Your trip as a moving line on a globe.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "contrail.trip",
+          "by": [
+            "file",
+            "link"
+          ],
+          "v": 1,
+          "prefix": "c1.",
+          "note": "A trip, from its saved file or its link"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "contrail.trip",
+          "by": [
+            "file",
+            "link"
+          ],
+          "v": 1,
+          "prefix": "c1.",
+          "note": "The trip, to open again or send"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The trip as a poster"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "The trip as a film"
+        }
+      ]
+    },
+    {
+      "folder": "cutout",
+      "name": "Cutout",
+      "blurb": "Remove photo backgrounds in the browser, nothing uploaded.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Photos to cut out"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A photo with its background gone"
+        },
+        {
+          "kind": "zip",
+          "by": [
+            "file"
+          ],
+          "note": "Every finished photo"
+        }
+      ]
+    },
+    {
+      "folder": "endpaper",
+      "name": "Endpaper",
+      "blurb": "Marbled paper from ink drops and a comb, at print size.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "endpaper.sheet",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "e1.",
+          "note": "A marbled sheet"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "endpaper.sheet",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "e1.",
+          "note": "The sheet, to send"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The sheet at print size"
+        },
+        {
+          "kind": "imprint.paperback",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "paperback=",
+          "note": "The trim and spine for a cover"
+        }
+      ]
+    },
+    {
+      "folder": "enhance",
+      "name": "Enhance",
+      "blurb": "A small photo made two or four times bigger, on your device.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Small photos"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A photo made bigger"
+        },
+        {
+          "kind": "zip",
+          "by": [
+            "file"
+          ],
+          "note": "Every finished photo"
+        }
+      ]
+    },
+    {
+      "folder": "favicon-kit",
+      "name": "Favicon Kit",
+      "blurb": "Every website icon from one image. Nothing uploaded.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A PNG or JPEG to make icons from"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A drawing to make icons from"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "icon",
+          "by": [
+            "file"
+          ],
+          "note": "favicon.ico"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The PNG icons"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "favicon.svg, made only from an SVG"
+        },
+        {
+          "kind": "webmanifest",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "site.webmanifest, saved or copied"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The HTML tags for the page, copied"
+        },
+        {
+          "kind": "zip",
+          "by": [
+            "file"
+          ],
+          "note": "Every icon file"
+        }
+      ]
+    },
+    {
       "folder": "flatbed",
       "name": "Flatbed",
       "blurb": "Phone photos of paper to a straight, clean PDF scan.",
@@ -948,6 +2292,110 @@
             "file"
           ],
           "note": "The straightened pages as one scan"
+        }
+      ]
+    },
+    {
+      "folder": "fledge",
+      "name": "Fledge",
+      "blurb": "One face across the years, lined up and played as a film.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "Photos of one face, or a folder of them"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "The film"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A sheet of stills"
+        }
+      ]
+    },
+    {
+      "folder": "flipbook",
+      "name": "Flipbook",
+      "blurb": "A few seconds of video as a little book to print and flick.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "A clip"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "Photos, one a frame"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The pages to print and cut"
+        }
+      ]
+    },
+    {
+      "folder": "forever-qr",
+      "name": "Forever QR",
+      "blurb": "QR codes that hold your link itself and never expire.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A logo for the middle of the code"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "A link or text to put in the code"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The code"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The code as a PNG, saved or copied"
         }
       ]
     },
@@ -1018,6 +2466,139 @@
           "v": 1,
           "prefix": "paperback=",
           "note": "The trim and spine, to draw the cover at"
+        }
+      ]
+    },
+    {
+      "folder": "gamut",
+      "name": "Gamut",
+      "blurb": "Even colour scales, with every pair checked for contrast.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "gamut.palette",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "g1.",
+          "note": "Colour scales, or one colour to start from"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A photo to pick colours from"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "gamut.palette",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "g1.",
+          "note": "The scales, to send"
+        },
+        {
+          "kind": "css",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The colours as a style sheet"
+        },
+        {
+          "kind": "tokens",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The colours as design tokens"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The palette as a picture"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The palette as a PNG, saved or copied"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "A swatch's hex code, copied"
+        }
+      ]
+    },
+    {
+      "folder": "gridline",
+      "name": "Gridline",
+      "blurb": "A clean chart from a pasted table, as SVG or PNG.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "table",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The rows to chart, as a CSV or pasted from a spreadsheet"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file"
+          ],
+          "note": "The same rows in a .txt file"
+        },
+        {
+          "kind": "gridline.chart",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "gl1.",
+          "note": "A chart with its rows"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "gridline.chart",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "gl1.",
+          "note": "The chart, to send"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The chart"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The chart as a PNG"
         }
       ]
     },
@@ -1187,6 +2768,238 @@
       ]
     },
     {
+      "folder": "likewise",
+      "name": "Likewise",
+      "blurb": "Draw a few squares, grow a whole world like them.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "likewise.world",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "l1.",
+          "note": "Drawn squares and the world grown from them"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "likewise.world",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "l1.",
+          "note": "The world, to send"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A tile as a PNG, or its growing as a GIF"
+        }
+      ]
+    },
+    {
+      "folder": "longhand",
+      "name": "Longhand",
+      "blurb": "Your handwriting as a font you can type in.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "Photos of the filled-in sheets"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "font",
+          "by": [
+            "file"
+          ],
+          "note": "Your handwriting as a TrueType font"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "Blank sheets to write on"
+        }
+      ]
+    },
+    {
+      "folder": "motif",
+      "name": "Motif",
+      "blurb": "A few strokes into a seamless pattern, seventeen ways.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A picture to place in the pattern"
+        },
+        {
+          "kind": "motif.pattern",
+          "by": [
+            "file",
+            "link"
+          ],
+          "v": 1,
+          "prefix": "m1.",
+          "note": "A pattern, from its saved file or its link"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "motif.pattern",
+          "by": [
+            "file",
+            "link"
+          ],
+          "v": 1,
+          "prefix": "m1.",
+          "note": "The pattern, to open again or send"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The pattern as a PNG"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "One tile"
+        }
+      ]
+    },
+    {
+      "folder": "negative",
+      "name": "Negative",
+      "blurb": "Old film negatives back into photos, with a phone.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste",
+            "device"
+          ],
+          "note": "Photos of film negatives, or the camera live"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The photos turned positive"
+        },
+        {
+          "kind": "zip",
+          "by": [
+            "file"
+          ],
+          "note": "Every frame, with contact sheets"
+        }
+      ]
+    },
+    {
+      "folder": "night-of",
+      "name": "Night Of",
+      "blurb": "The sky over any place on any night, drawn as a print.",
+      "group": "images",
+      "listed": true,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The sky as a print"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The sky as a PNG"
+        }
+      ]
+    },
+    {
+      "folder": "passport-photo",
+      "name": "Passport Photo",
+      "blurb": "Passport photos from your phone, six on one 4 × 6 print.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "Photos of a face"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The passport photo, or a print sheet of them"
+        }
+      ]
+    },
+    {
+      "folder": "pigment",
+      "name": "Pigment",
+      "blurb": "Mix colours the way paint does, on a tray.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "pigment.colour",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "c1.",
+          "note": "One colour to match"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A photo to pick a colour from"
+        }
+      ],
+      "gives": []
+    },
+    {
       "folder": "redacted",
       "name": "REDACTED",
       "blurb": "Redact a PDF for real. The text is gone, nothing uploaded.",
@@ -1243,6 +3056,121 @@
       ]
     },
     {
+      "folder": "relief",
+      "name": "Relief",
+      "blurb": "The depth in one photo, made to lean.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The photo"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A moving GIF, a 3D or blurred photo, or the depth map"
+        },
+        {
+          "kind": "stl",
+          "by": [
+            "file"
+          ],
+          "note": "The photo as a solid to 3D print"
+        }
+      ]
+    },
+    {
+      "folder": "retort",
+      "name": "Retort",
+      "blurb": "Find a GIF from any app with one shortcut. Mac and Windows.",
+      "group": "images",
+      "listed": true,
+      "takes": [],
+      "gives": []
+    },
+    {
+      "folder": "rummage",
+      "name": "Rummage",
+      "blurb": "Find a photo in a folder by describing it, on this device.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "Photos, or a folder of them"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "zip",
+          "by": [
+            "file"
+          ],
+          "note": "Copies of the photos picked out"
+        }
+      ]
+    },
+    {
+      "folder": "sampler",
+      "name": "Sampler",
+      "blurb": "A photo into a cross-stitch pattern in DMC threads.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The photo to stitch"
+        },
+        {
+          "kind": "sampler.pattern",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A saved pattern"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "sampler.pattern",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "The pattern, to open again"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The chart to stitch from"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The list of threads to buy, copied"
+        }
+      ]
+    },
+    {
       "folder": "second-draft",
       "name": "Second Draft",
       "blurb": "Two versions compared word by word. Nothing uploaded.",
@@ -1290,6 +3218,38 @@
       ]
     },
     {
+      "folder": "shrinkwrap",
+      "name": "Shrinkwrap",
+      "blurb": "Resize and compress images in the browser, nothing uploaded.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "Photos to resize"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A smaller photo"
+        },
+        {
+          "kind": "zip",
+          "by": [
+            "file"
+          ],
+          "note": "Every finished photo"
+        }
+      ]
+    },
+    {
       "folder": "signet",
       "name": "Signet",
       "blurb": "Sign and date a PDF in the browser, nothing uploaded.",
@@ -1318,6 +3278,368 @@
             "file"
           ],
           "note": "The signed PDF"
+        }
+      ]
+    },
+    {
+      "folder": "sixfold",
+      "name": "Sixfold",
+      "blurb": "Grow a snow crystal from its weather, to keep, cut or print.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "sixfold.crystal",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "w1.",
+          "note": "A crystal and the weather that grew it"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "sixfold.crystal",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "w1.",
+          "note": "The crystal, to send"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The crystal as a picture"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "Cut lines for the crystal"
+        }
+      ]
+    },
+    {
+      "folder": "spots",
+      "name": "Spots",
+      "blurb": "Grow a leopard's spots from two chemicals, and steer them.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "spots.hide",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "A hide and the chemistry that grew it"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "spots.hide",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "The hide, to send"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The hide or a tile as a PNG, or a GIF film"
+        }
+      ]
+    },
+    {
+      "folder": "stare",
+      "name": "Stare",
+      "blurb": "A 3D picture hidden in a pattern, from your photo or words.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A photo to hide, or a picture to make the pattern from"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The hidden picture, or its answer"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "A card or a poster"
+        }
+      ]
+    },
+    {
+      "folder": "strung",
+      "name": "Strung",
+      "blurb": "A photo as string art: one thread, every nail in order.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The photo"
+        },
+        {
+          "kind": "strung.board",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "The nails and the order to wind them"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "strung.board",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "The winding, to send or follow"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file"
+          ],
+          "note": "The list of nails in order"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The wound picture"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The nail template"
+        }
+      ]
+    },
+    {
+      "folder": "this-day",
+      "name": "This Day",
+      "blurb": "Today's date in every year of your photos. Nothing uploaded.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "Photos, or a folder of them"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A poster of one date across the years"
+        },
+        {
+          "kind": "zip",
+          "by": [
+            "file"
+          ],
+          "note": "A year's photos from that date"
+        }
+      ]
+    },
+    {
+      "folder": "trace",
+      "name": "Trace",
+      "blurb": "A logo picture in, a clean SVG out.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A picture of a logo"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The traced drawing"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "kind": "dxf",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The drawing as a PNG"
+        }
+      ]
+    },
+    {
+      "folder": "twelve",
+      "name": "Twelve",
+      "blurb": "A photo wall calendar with your birthdays on it, to print.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "Photos for the months"
+        },
+        {
+          "kind": "calendar",
+          "by": [
+            "file"
+          ],
+          "note": "Birthdays and other dates, as .ics"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The wall calendar to print"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The note for the print shop, copied"
+        }
+      ]
+    },
+    {
+      "folder": "twill",
+      "name": "Twill",
+      "blurb": "Set the colours and the weave, and see the cloth they make.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "twill.cloth",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1.",
+          "note": "Colours and a weave"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "twill.cloth",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1.",
+          "note": "The cloth, to send"
+        },
+        {
+          "kind": "wif",
+          "by": [
+            "file"
+          ],
+          "note": "The weaving draft"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "One repeat of the cloth"
+        }
+      ]
+    },
+    {
+      "folder": "veil",
+      "name": "Veil",
+      "blurb": "Cover the faces in photos before you share them.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Photos with faces to cover"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A photo with the faces covered"
+        },
+        {
+          "kind": "zip",
+          "by": [
+            "file"
+          ],
+          "note": "Every covered photo"
         }
       ]
     },
@@ -1354,6 +3676,46 @@
           "note": "The résumé as JSON Resume, to open again"
         }
       ]
+    },
+    {
+      "folder": "wash",
+      "name": "Wash",
+      "blurb": "One picture's colours on another.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A photo, and a picture to borrow colours from"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The recoloured photo"
+        },
+        {
+          "kind": "zip",
+          "by": [
+            "file"
+          ],
+          "note": "More photos given the same colours"
+        },
+        {
+          "kind": "cube",
+          "by": [
+            "file"
+          ],
+          "note": "The colour change, for photo and video editors"
+        }
+      ]
     }
   ],
   "none": [
@@ -1364,10 +3726,6 @@
     {
       "folder": "aloud",
       "name": "Aloud"
-    },
-    {
-      "folder": "as-others-see",
-      "name": "As Others See"
     },
     {
       "folder": "ballpark",
@@ -1394,24 +3752,12 @@
       "name": "Booth"
     },
     {
-      "folder": "broadsheet",
-      "name": "Broadsheet"
-    },
-    {
-      "folder": "bulb",
-      "name": "Bulb"
-    },
-    {
       "folder": "by-ear",
       "name": "By Ear"
     },
     {
       "folder": "by-eye",
       "name": "By Eye"
-    },
-    {
-      "folder": "by-numbers",
-      "name": "By Numbers"
     },
     {
       "folder": "cam",
@@ -1442,16 +3788,8 @@
       "name": "Contour"
     },
     {
-      "folder": "contrail",
-      "name": "Contrail"
-    },
-    {
       "folder": "crosstalk",
       "name": "Crosstalk"
-    },
-    {
-      "folder": "cutout",
-      "name": "Cutout"
     },
     {
       "folder": "dew-point",
@@ -1494,14 +3832,6 @@
       "name": "Either Or"
     },
     {
-      "folder": "endpaper",
-      "name": "Endpaper"
-    },
-    {
-      "folder": "enhance",
-      "name": "Enhance"
-    },
-    {
       "folder": "enough",
       "name": "Enough"
     },
@@ -1522,20 +3852,8 @@
       "name": "Farmula 1"
     },
     {
-      "folder": "favicon-kit",
-      "name": "Favicon Kit"
-    },
-    {
       "folder": "five-stars",
       "name": "Five Stars"
-    },
-    {
-      "folder": "fledge",
-      "name": "Fledge"
-    },
-    {
-      "folder": "flipbook",
-      "name": "Flipbook"
     },
     {
       "folder": "focus",
@@ -1550,10 +3868,6 @@
       "name": "Forage"
     },
     {
-      "folder": "forever-qr",
-      "name": "Forever QR"
-    },
-    {
       "folder": "from-here",
       "name": "From Here"
     },
@@ -1562,20 +3876,12 @@
       "name": "Fulcrum"
     },
     {
-      "folder": "gamut",
-      "name": "Gamut"
-    },
-    {
       "folder": "gnomon",
       "name": "Gnomon"
     },
     {
       "folder": "graphle",
       "name": "Graphle"
-    },
-    {
-      "folder": "gridline",
-      "name": "Gridline"
     },
     {
       "folder": "harmonograph",
@@ -1642,10 +3948,6 @@
       "name": "Lens"
     },
     {
-      "folder": "likewise",
-      "name": "Likewise"
-    },
-    {
       "folder": "linchpin",
       "name": "Linchpin"
     },
@@ -1662,10 +3964,6 @@
       "name": "Long Odds"
     },
     {
-      "folder": "longhand",
-      "name": "Longhand"
-    },
-    {
       "folder": "look",
       "name": "Look"
     },
@@ -1678,10 +3976,6 @@
       "name": "Mitre"
     },
     {
-      "folder": "motif",
-      "name": "Motif"
-    },
-    {
       "folder": "murmuration",
       "name": "Murmuration"
     },
@@ -1690,16 +3984,8 @@
       "name": "Music Box"
     },
     {
-      "folder": "negative",
-      "name": "Negative"
-    },
-    {
       "folder": "next-word",
       "name": "Next Word"
-    },
-    {
-      "folder": "night-of",
-      "name": "Night Of"
     },
     {
       "folder": "off-book",
@@ -1722,10 +4008,6 @@
       "name": "Page Turn"
     },
     {
-      "folder": "passport-photo",
-      "name": "Passport Photo"
-    },
-    {
       "folder": "pendulum",
       "name": "Pendulum"
     },
@@ -1736,10 +4018,6 @@
     {
       "folder": "phrasebook",
       "name": "Phrasebook"
-    },
-    {
-      "folder": "pigment",
-      "name": "Pigment"
     },
     {
       "folder": "pivot",
@@ -1786,16 +4064,8 @@
       "name": "Relay"
     },
     {
-      "folder": "relief",
-      "name": "Relief"
-    },
-    {
       "folder": "replay",
       "name": "Replay"
-    },
-    {
-      "folder": "retort",
-      "name": "Retort"
     },
     {
       "folder": "ripple",
@@ -1822,16 +4092,8 @@
       "name": "Rule of Thumb"
     },
     {
-      "folder": "rummage",
-      "name": "Rummage"
-    },
-    {
       "folder": "sag",
       "name": "Sag"
-    },
-    {
-      "folder": "sampler",
-      "name": "Sampler"
     },
     {
       "folder": "seating",
@@ -1850,10 +4112,6 @@
       "name": "Shibori"
     },
     {
-      "folder": "shrinkwrap",
-      "name": "Shrinkwrap"
-    },
-    {
       "folder": "sidelong",
       "name": "Sidelong"
     },
@@ -1864,10 +4122,6 @@
     {
       "folder": "singing-sand",
       "name": "Singing Sand"
-    },
-    {
-      "folder": "sixfold",
-      "name": "Sixfold"
     },
     {
       "folder": "sixth-sense",
@@ -1898,14 +4152,6 @@
       "name": "Spoken For"
     },
     {
-      "folder": "spots",
-      "name": "Spots"
-    },
-    {
-      "folder": "stare",
-      "name": "Stare"
-    },
-    {
       "folder": "steady",
       "name": "Steady"
     },
@@ -1928,10 +4174,6 @@
     {
       "folder": "story-stick",
       "name": "Story Stick"
-    },
-    {
-      "folder": "strung",
-      "name": "Strung"
     },
     {
       "folder": "subtext",
@@ -1970,10 +4212,6 @@
       "name": "Tell"
     },
     {
-      "folder": "this-day",
-      "name": "This Day"
-    },
-    {
       "folder": "tinge",
       "name": "Tinge"
     },
@@ -1986,10 +4224,6 @@
       "name": "Topcoat"
     },
     {
-      "folder": "trace",
-      "name": "Trace"
-    },
-    {
       "folder": "truss",
       "name": "Truss"
     },
@@ -2000,14 +4234,6 @@
     {
       "folder": "tunnel-book",
       "name": "Tunnel Book"
-    },
-    {
-      "folder": "twelve",
-      "name": "Twelve"
-    },
-    {
-      "folder": "twill",
-      "name": "Twill"
     },
     {
       "folder": "underscore",
@@ -2026,10 +4252,6 @@
       "name": "Unplug"
     },
     {
-      "folder": "veil",
-      "name": "Veil"
-    },
-    {
       "folder": "verbatim",
       "name": "Verbatim"
     },
@@ -2040,10 +4262,6 @@
     {
       "folder": "warp",
       "name": "IsoKeys"
-    },
-    {
-      "folder": "wash",
-      "name": "Wash"
     },
     {
       "folder": "watershed",
