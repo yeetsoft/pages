@@ -4840,7 +4840,9 @@
           "prefix": "1.",
           "note": "A crossword: words and clues, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "aloud",
@@ -4881,7 +4883,9 @@
           ],
           "note": "The reading, as a recording"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "apps",
@@ -4890,7 +4894,9 @@
       "group": null,
       "listed": false,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "as-others-see",
@@ -4908,7 +4914,9 @@
           "note": "A photo of a face, or the camera as a mirror"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "backbeat",
@@ -4951,7 +4959,9 @@
           ],
           "note": "The beat's notes"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "ballpark",
@@ -4994,7 +5004,9 @@
           ],
           "note": "The sheet with its answers, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "best-fit",
@@ -5041,7 +5053,9 @@
           ],
           "note": "The chart as a PNG"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "binary-clock",
@@ -5050,7 +5064,9 @@
       "group": "games",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "binder",
@@ -5082,7 +5098,9 @@
           ],
           "note": "A split into more than one part"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "birds-arent-real",
@@ -5106,7 +5124,9 @@
           ],
           "note": "The report, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "blind-spot",
@@ -5131,7 +5151,9 @@
           ],
           "note": "A sheet of your results"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "blueline",
@@ -5158,7 +5180,9 @@
           ],
           "note": "The checked writing, saved or copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "booth",
@@ -5199,7 +5223,9 @@
           ],
           "note": "Several recordings in one file"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "broadsheet",
@@ -5233,7 +5259,9 @@
           ],
           "note": "The poster, on ordinary sheets"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "bulb",
@@ -5259,7 +5287,9 @@
           ],
           "note": "The long exposure, as a JPEG"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "by-ear",
@@ -5308,7 +5338,9 @@
           "prefix": "n1.",
           "note": "The tune, to open in Music Box"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "by-eye",
@@ -5345,7 +5377,9 @@
           "prefix": "p1.",
           "note": "The sizes, as Pivot's link"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "by-numbers",
@@ -5371,7 +5405,9 @@
           ],
           "note": "The numbered sheet, with its colour key"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "cadence",
@@ -5389,7 +5425,9 @@
           "note": "One piece of writing, or two drafts"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "cam",
@@ -5425,7 +5463,9 @@
           ],
           "note": "The wheels to cut, as a drawing"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "capo",
@@ -5481,7 +5521,9 @@
           ],
           "note": "The chart, to edit in Word"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "chance",
@@ -5513,7 +5555,9 @@
           ],
           "note": "The answer as a picture"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "chapbook",
@@ -5537,7 +5581,9 @@
           ],
           "note": "The pages laid out as a booklet or a zine"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "chime",
@@ -5573,7 +5619,9 @@
           "prefix": "c1.",
           "note": "The set, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "chorus",
@@ -5658,7 +5706,9 @@
           ],
           "note": "A take, or the choir's sound"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "clip",
@@ -5690,7 +5740,9 @@
           ],
           "note": "A GIF made from the film"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "clutch",
@@ -5707,7 +5759,9 @@
           ],
           "note": "The day's result, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "contour",
@@ -5744,7 +5798,9 @@
           "prefix": "game=",
           "note": "A round of the map game, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "contrail",
@@ -5789,7 +5845,9 @@
           ],
           "note": "The trip as a film"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "crosstalk",
@@ -5798,7 +5856,9 @@
       "group": "games",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "cutout",
@@ -5831,7 +5891,9 @@
           ],
           "note": "Every finished photo"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "dew-point",
@@ -5840,7 +5902,9 @@
       "group": "home",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "dish-up",
@@ -5869,7 +5933,9 @@
           "prefix": "d1.",
           "note": "The plan, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "drawn-sound",
@@ -5918,7 +5984,9 @@
           ],
           "note": "The picture"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "drop",
@@ -5947,7 +6015,9 @@
           "prefix": "d1.",
           "note": "The room, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "dye-lot",
@@ -5964,7 +6034,9 @@
           ],
           "note": "The day's result, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "echo-chamber",
@@ -6026,7 +6098,9 @@
           ],
           "note": "The room's answer, as a recording"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "egg-drop",
@@ -6062,7 +6136,9 @@
           ],
           "note": "The day's result, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "eggmarket",
@@ -6071,7 +6147,9 @@
       "group": "games",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "eggsponential",
@@ -6080,7 +6158,9 @@
       "group": "games",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "either-or",
@@ -6116,7 +6196,9 @@
           "prefix": "e1.",
           "note": "The list, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "elbow-room",
@@ -6125,7 +6207,9 @@
       "group": "home",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "endpaper",
@@ -6171,7 +6255,9 @@
           "prefix": "paperback=",
           "note": "The trim and spine for a cover"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "enhance",
@@ -6204,7 +6290,9 @@
           ],
           "note": "Every finished photo"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "enough",
@@ -6236,7 +6324,9 @@
           ],
           "note": "The answer as a picture"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "epicycle",
@@ -6280,7 +6370,9 @@
           ],
           "note": "The drawing, as a film"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "ether",
@@ -6305,7 +6397,9 @@
           ],
           "note": "A take as WAV"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "fair-share",
@@ -6368,7 +6462,9 @@
           "v": 1,
           "note": "A housemate's answer code, to send back"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "farmula1",
@@ -6377,7 +6473,9 @@
       "group": "games",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "favicon-kit",
@@ -6447,7 +6545,9 @@
           ],
           "note": "Every icon file"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "five-stars",
@@ -6476,7 +6576,9 @@
           "prefix": "1.",
           "note": "The comparison, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "flatbed",
@@ -6502,7 +6604,9 @@
           ],
           "note": "The straightened pages as one scan"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "fledge",
@@ -6534,7 +6638,9 @@
           ],
           "note": "A sheet of stills"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "flipbook",
@@ -6566,7 +6672,9 @@
           ],
           "note": "The pages to print and cut"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "focus",
@@ -6575,7 +6683,9 @@
       "group": "money",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "footprints",
@@ -6618,7 +6728,9 @@
           ],
           "note": "The map as a poster to print"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "forage",
@@ -6647,7 +6759,9 @@
           "prefix": "f1.",
           "note": "A mould's map and run, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "forever-qr",
@@ -6687,7 +6801,9 @@
           ],
           "note": "The code as a PNG, saved or copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "from-here",
@@ -6718,7 +6834,9 @@
           ],
           "note": "The drawing, as lines to plot"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "fulcrum",
@@ -6769,7 +6887,9 @@
           ],
           "note": "The shapes to cut"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "galley",
@@ -6839,7 +6959,9 @@
           "prefix": "paperback=",
           "note": "The trim and spine, to draw the cover at"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "gamut",
@@ -6914,7 +7036,9 @@
           ],
           "note": "A swatch's hex code, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "gnomon",
@@ -6943,7 +7067,9 @@
           "prefix": "1.",
           "note": "The dial, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "graphle",
@@ -6960,7 +7086,9 @@
           ],
           "note": "The day's result, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "gridline",
@@ -7018,6 +7146,61 @@
           ],
           "note": "The chart as a PNG"
         }
+      ],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
+      "folder": "hand-over",
+      "name": "Hand-over",
+      "blurb": "Passes a file from one page to the next, no download.",
+      "group": null,
+      "listed": false,
+      "takes": [],
+      "gives": [],
+      "engines": [
+        {
+          "file": "hand-over.js",
+          "says": "Passes a file or words from one page to the next; needs a browser"
+        }
+      ],
+      "borrowedBy": [
+        {
+          "folder": "aloud",
+          "files": [
+            "hand-over.js"
+          ]
+        },
+        {
+          "folder": "booth",
+          "files": [
+            "hand-over.js"
+          ]
+        },
+        {
+          "folder": "endpaper",
+          "files": [
+            "hand-over.js"
+          ]
+        },
+        {
+          "folder": "imprint",
+          "files": [
+            "hand-over.js"
+          ]
+        },
+        {
+          "folder": "legible",
+          "files": [
+            "hand-over.js"
+          ]
+        },
+        {
+          "folder": "verbatim",
+          "files": [
+            "hand-over.js"
+          ]
+        }
       ]
     },
     {
@@ -7061,7 +7244,9 @@
           ],
           "note": "The figure as a picture"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "heat-loss",
@@ -7090,7 +7275,9 @@
           "prefix": "1",
           "note": "The house, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "hemiola",
@@ -7119,7 +7306,9 @@
           "prefix": "h1.",
           "note": "The rhythm, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "hindsight",
@@ -7153,7 +7342,9 @@
           ],
           "note": "The days as writing, saved as .txt"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "homing",
@@ -7170,7 +7361,9 @@
           "note": "The camera, behind the arrow"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "hue-and-cry",
@@ -7195,7 +7388,9 @@
           ],
           "note": "The painting"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "hunt",
@@ -7247,7 +7442,9 @@
           ],
           "note": "The cards to print"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "hush",
@@ -7256,7 +7453,9 @@
       "group": "home",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "imprint",
@@ -7305,7 +7504,9 @@
           ],
           "note": "The cover as a PNG"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "in-case",
@@ -7339,7 +7540,9 @@
           ],
           "note": "A yearly reminder to check it"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "invoice-forge",
@@ -7380,7 +7583,9 @@
           ],
           "note": "The invoice"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "keel",
@@ -7405,7 +7610,9 @@
           ],
           "note": "The finished sheet, with the sort inside it"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "kerf",
@@ -7472,7 +7679,9 @@
           ],
           "note": "The shopping list, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "kindred",
@@ -7504,7 +7713,9 @@
           ],
           "note": "The chart as a PNG"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "label-sheet",
@@ -7537,7 +7748,9 @@
           ],
           "note": "Sheets of labels, or an alignment test sheet"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "landing",
@@ -7554,7 +7767,9 @@
           ],
           "note": "The trip's light and sleep times"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "lantern",
@@ -7594,7 +7809,9 @@
           ],
           "note": "A talk's outline, as typed"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "lark",
@@ -7637,7 +7854,9 @@
           ],
           "note": "A recorded take"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "legible",
@@ -7682,7 +7901,9 @@
             "file"
           ]
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "lens",
@@ -7711,7 +7932,9 @@
           "prefix": "b1",
           "note": "A bench of lenses and mirrors, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "likewise",
@@ -7747,7 +7970,9 @@
           ],
           "note": "A tile as a PNG, or its growing as a GIF"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "linchpin",
@@ -7819,7 +8044,9 @@
           ],
           "note": "The plan's dates"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "linkage",
@@ -7855,7 +8082,9 @@
           ],
           "note": "What the pens draw"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "load",
@@ -7884,7 +8113,9 @@
           "prefix": "l1.",
           "note": "The list, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "long-odds",
@@ -7901,7 +8132,9 @@
           ],
           "note": "Sheets to print"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "longhand",
@@ -7934,7 +8167,9 @@
           ],
           "note": "Blank sheets to write on"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "look",
@@ -7951,6 +8186,164 @@
           ],
           "v": 1,
           "note": "looks.js, as the panel saves it"
+        }
+      ],
+      "engines": [
+        {
+          "file": "look.js",
+          "says": "Sets the page's look and light or dark before first paint; needs a browser"
+        }
+      ],
+      "borrowedBy": [
+        {
+          "folder": "across",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "apps",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "as-others-see",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "best-fit",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "cadence",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "cam",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "contour",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "dish-up",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "drop",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "elbow-room",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "fair-share",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "five-stars",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "gnomon",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "kindred",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "long-odds",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "mitre",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "next-word",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "oxbow",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "pop-up",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "sag",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "setter",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "stepping-stones",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "tabulate",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "twill",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "zenith",
+          "files": [
+            "look.js"
+          ]
         }
       ]
     },
@@ -7981,7 +8374,9 @@
           "prefix": "l1.",
           "note": "The plan, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "mitre",
@@ -7990,7 +8385,9 @@
       "group": "home",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "motif",
@@ -8043,7 +8440,9 @@
           ],
           "note": "One tile"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "murmuration",
@@ -8052,7 +8451,9 @@
       "group": "games",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "music-box",
@@ -8104,7 +8505,9 @@
           ],
           "note": "The strip, to print and cut"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "negative",
@@ -8138,7 +8541,9 @@
           ],
           "note": "Every frame, with contact sheets"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "next-word",
@@ -8164,7 +8569,9 @@
           ],
           "note": "The machine's writing, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "night-of",
@@ -8188,7 +8595,9 @@
           ],
           "note": "The sky as a PNG"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "off-book",
@@ -8212,7 +8621,9 @@
           "note": "The microphone, to hear the lines"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "orbit",
@@ -8221,7 +8632,9 @@
       "group": "games",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "own-voice",
@@ -8238,7 +8651,9 @@
           "note": "The microphone, to record a voice"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "oxbow",
@@ -8274,7 +8689,9 @@
           ],
           "note": "The river as a PNG"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "page-turn",
@@ -8298,7 +8715,9 @@
           "note": "The camera, to see a nod"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "passport-photo",
@@ -8323,7 +8742,9 @@
           ],
           "note": "The passport photo, or a print sheet of them"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "pendulum",
@@ -8352,7 +8773,9 @@
           "prefix": "p1.",
           "note": "The set of weights, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "peppercorn",
@@ -8361,7 +8784,9 @@
       "group": "home",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "phrasebook",
@@ -8378,7 +8803,9 @@
           "note": "Speech from the microphone"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "pigment",
@@ -8405,7 +8832,9 @@
           "note": "A photo to pick a colour from"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "pivot",
@@ -8434,6 +8863,157 @@
           "prefix": "p1.",
           "note": "The sizes, to send"
         }
+      ],
+      "engines": [
+        {
+          "file": "src/units.js",
+          "says": "Lengths as whole units: read what was typed, show a length"
+        },
+        {
+          "file": "src/sizes.js",
+          "says": "The thing and its tight places as one version 1 record",
+          "takes": [
+            "pivot.sizes"
+          ],
+          "gives": [
+            "pivot.sizes"
+          ]
+        },
+        {
+          "file": "src/draw.js",
+          "says": "Draws a tight place and the thing on a canvas context it is handed",
+          "takes": [
+            "pivot.sizes"
+          ]
+        },
+        {
+          "file": "src/link.js",
+          "says": "A record as the text after #, and read back",
+          "takes": [
+            "pivot.sizes"
+          ],
+          "gives": [
+            "pivot.sizes"
+          ]
+        },
+        {
+          "file": "src/text.js",
+          "says": "Every sentence about a found move"
+        },
+        {
+          "file": "src/help.js",
+          "says": "The papers on the moving sofa problem: names and addresses"
+        },
+        {
+          "file": "src/edit.js",
+          "says": "What a typed size or a changed place does to the record",
+          "takes": [
+            "pivot.sizes"
+          ],
+          "gives": [
+            "pivot.sizes"
+          ]
+        },
+        {
+          "file": "src/answer.js",
+          "says": "The answer as a page shows it: sign, headline, chips and drawing",
+          "takes": [
+            "pivot.sizes"
+          ]
+        },
+        {
+          "file": "src/sheet.js",
+          "says": "The two printed sheets laid out in millimetres",
+          "takes": [
+            "pivot.sizes"
+          ]
+        },
+        {
+          "file": "src/sample.js",
+          "says": "The two sample records with their answers already worked out",
+          "gives": [
+            "pivot.sizes"
+          ]
+        },
+        {
+          "file": "src/turns.js",
+          "says": "Cosine, sine and the grid of turns a thing is held on"
+        },
+        {
+          "file": "src/ride.js",
+          "says": "How high a box rides past the walls"
+        },
+        {
+          "file": "src/places.js",
+          "says": "The six tight places as boxes a thing may not touch"
+        },
+        {
+          "file": "src/search.js",
+          "says": "Searches for a move through a tight place"
+        },
+        {
+          "file": "src/doorway.js",
+          "says": "A plain box through a doorway, worked out without a search"
+        },
+        {
+          "file": "src/way.js",
+          "says": "One tight place's answer: goes, tight or no",
+          "takes": [
+            "pivot.sizes"
+          ]
+        },
+        {
+          "file": "src/changes.js",
+          "says": "What would change a no or a tight, each change tried first",
+          "takes": [
+            "pivot.sizes"
+          ],
+          "gives": [
+            "pivot.sizes"
+          ]
+        },
+        {
+          "file": "src/moves.js",
+          "says": "A found move as at most eight steps, with the tightest named"
+        },
+        {
+          "file": "src/play.js",
+          "says": "The clock arithmetic of playing a move"
+        },
+        {
+          "file": "src/worker.js",
+          "says": "A worker's side of the answer, worked a slice at a time",
+          "takes": [
+            "pivot.sizes"
+          ]
+        }
+      ],
+      "borrowedBy": [
+        {
+          "folder": "by-eye",
+          "files": [
+            "src/units.js",
+            "src/sizes.js",
+            "src/draw.js",
+            "src/link.js",
+            "src/text.js",
+            "src/help.js",
+            "src/edit.js",
+            "src/answer.js",
+            "src/sheet.js",
+            "src/sample.js",
+            "src/turns.js",
+            "src/ride.js",
+            "src/places.js",
+            "src/search.js",
+            "src/doorway.js",
+            "src/way.js",
+            "src/changes.js",
+            "src/moves.js",
+            "src/play.js",
+            "src/worker.js"
+          ]
+        }
       ]
     },
     {
@@ -8461,7 +9041,9 @@
           "v": 1,
           "note": "The trip, to open again"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "pop-up",
@@ -8504,7 +9086,9 @@
           ],
           "note": "The cutting sheet, as a drawing"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "prism",
@@ -8528,7 +9112,9 @@
           "note": "The camera, to hear what it sees"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "prompter",
@@ -8560,7 +9146,9 @@
           "note": "The microphone, to follow the voice"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "pulse",
@@ -8577,7 +9165,9 @@
           "note": "The camera, under a fingertip"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "punchcard",
@@ -8619,7 +9209,9 @@
           "v": 1,
           "note": "A client's time not yet invoiced, to open in Invoice Forge"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "rattle",
@@ -8628,7 +9220,9 @@
       "group": "games",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "receipts",
@@ -8668,7 +9262,9 @@
           ],
           "note": "The expense report"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "redacted",
@@ -8692,7 +9288,9 @@
           ],
           "note": "A new PDF with the marked text gone"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "redline",
@@ -8724,7 +9322,9 @@
           ],
           "note": "The marked-up pages"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "rehearse",
@@ -8757,7 +9357,9 @@
           ],
           "note": "The talk, as a recording"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "relay",
@@ -8793,7 +9395,9 @@
           ],
           "note": "The chain as a picture or GIF"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "relief",
@@ -8826,7 +9430,9 @@
           ],
           "note": "The photo as a solid to 3D print"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "replay",
@@ -8859,7 +9465,9 @@
           ],
           "note": "Stills from the film"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "retort",
@@ -8868,7 +9476,9 @@
       "group": "images",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "ripple",
@@ -8915,7 +9525,9 @@
           "prefix": "q=",
           "note": "A built-in piece and its changes, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "rota",
@@ -8951,7 +9563,9 @@
           ],
           "note": "One person's jobs, as .ics"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "rote",
@@ -9020,7 +9634,9 @@
           "v": 1,
           "note": "A backup of every deck and answer"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "round",
@@ -9054,7 +9670,9 @@
           "prefix": "round=",
           "note": "The round, to send to Chorus"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "route-card",
@@ -9071,7 +9689,9 @@
           "note": "A GPX, KML, KMZ, TCX or GeoJSON file"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "rule-of-thumb",
@@ -9088,7 +9708,9 @@
           ],
           "note": "The wallet card to print"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "rummage",
@@ -9113,7 +9735,9 @@
           ],
           "note": "Copies of the photos picked out"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "sag",
@@ -9142,7 +9766,9 @@
           "prefix": "s1.",
           "note": "The shelf, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "sampler",
@@ -9190,7 +9816,9 @@
           ],
           "note": "The list of threads to buy, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "seating",
@@ -9232,7 +9860,9 @@
           ],
           "note": "The chart or place cards to print"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "second-draft",
@@ -9279,7 +9909,9 @@
           ],
           "note": "The comparison, as tracked changes"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "setter",
@@ -9308,7 +9940,9 @@
           "prefix": "s1.",
           "note": "The plan, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "settle",
@@ -9346,7 +9980,9 @@
           ],
           "note": "The expenses, as CSV"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "shibori",
@@ -9389,7 +10025,9 @@
           ],
           "note": "The steps to print"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "shrinkwrap",
@@ -9421,7 +10059,9 @@
           ],
           "note": "Every finished photo"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "sidelong",
@@ -9446,7 +10086,9 @@
           ],
           "note": "The sheets to print"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "signet",
@@ -9478,7 +10120,9 @@
           ],
           "note": "The signed PDF"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "singalong",
@@ -9510,7 +10154,9 @@
           ],
           "note": "The song with the words in time"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "singing-sand",
@@ -9535,7 +10181,9 @@
           ],
           "note": "The sand's shape"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "sixfold",
@@ -9578,7 +10226,9 @@
           ],
           "note": "Cut lines for the crystal"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "sixth-sense",
@@ -9587,7 +10237,9 @@
       "group": "games",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "slipstream",
@@ -9638,7 +10290,9 @@
           ],
           "note": "The air, as a film"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "slow-look",
@@ -9655,7 +10309,9 @@
           "note": "Your own picture to look at"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "snowball",
@@ -9682,7 +10338,9 @@
           "v": 1,
           "note": "The plan, to open again"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "sounding",
@@ -9699,7 +10357,9 @@
           ],
           "note": "The day's result, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "splice",
@@ -9724,7 +10384,9 @@
           ],
           "note": "The clips, joined"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "spoken-for",
@@ -9753,7 +10415,9 @@
           "prefix": "s1.",
           "note": "The week, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "spots",
@@ -9789,7 +10453,9 @@
           ],
           "note": "The hide or a tile as a PNG, or a GIF film"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "stare",
@@ -9822,7 +10488,9 @@
           ],
           "note": "A card or a poster"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "steady",
@@ -9887,7 +10555,9 @@
           ],
           "note": "The chart as a PNG"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "stencil",
@@ -9927,7 +10597,9 @@
           ],
           "note": "The cut lines, for a cutter"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "stepping-stones",
@@ -9944,7 +10616,9 @@
           ],
           "note": "The day's result, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "steward",
@@ -9981,7 +10655,9 @@
           ],
           "note": "The jobs as calendar events, saved or copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "stillness",
@@ -9998,7 +10674,9 @@
           ],
           "note": "A mix of sounds, as an MP3 that loops"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "story-stick",
@@ -10041,7 +10719,9 @@
           ],
           "note": "The marks, copied as words"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "strung",
@@ -10099,7 +10779,9 @@
           ],
           "note": "The nail template"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "subtext",
@@ -10131,7 +10813,9 @@
           ],
           "note": "The captions with their times"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "sums",
@@ -10177,7 +10861,9 @@
           ],
           "note": "An answer, or the sheet with its answers, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "suntrap",
@@ -10206,7 +10892,9 @@
           "prefix": "s1.",
           "note": "The plan, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "swatch",
@@ -10267,7 +10955,9 @@
           "prefix": "g1.",
           "note": "One colour, to make scales in Gamut"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "swell",
@@ -10276,7 +10966,9 @@
       "group": "home",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "tada",
@@ -10313,7 +11005,9 @@
           "prefix": "v=1",
           "note": "The chart, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "tailback",
@@ -10342,7 +11036,9 @@
           "prefix": "t1.",
           "note": "A road and what was done on it, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "take",
@@ -10374,7 +11070,9 @@
           ],
           "note": "The recording"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "tell",
@@ -10383,7 +11081,9 @@
       "group": "games",
       "listed": true,
       "takes": [],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "this-day",
@@ -10415,7 +11115,9 @@
           ],
           "note": "A year's photos from that date"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "tinge",
@@ -10451,7 +11153,9 @@
           ],
           "note": "A poster of your colours"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "tip-screen",
@@ -10487,7 +11191,9 @@
           ],
           "note": "The receipt or the code as a PNG"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "topcoat",
@@ -10522,7 +11228,9 @@
           ],
           "note": "The colours tried, as a picture to keep or share"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "trace",
@@ -10567,7 +11275,9 @@
           ],
           "note": "The drawing as a PNG"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "truss",
@@ -10603,7 +11313,9 @@
           ],
           "note": "The day's result, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "tuning-fork",
@@ -10620,7 +11332,9 @@
           "note": "The microphone, to hear the note"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "tunnel-book",
@@ -10646,7 +11360,9 @@
           ],
           "note": "The layers to print"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "twelve",
@@ -10685,7 +11401,9 @@
           ],
           "note": "The note for the print shop, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "twill",
@@ -10728,7 +11446,9 @@
           ],
           "note": "One repeat of the cloth"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "underscore",
@@ -10764,7 +11484,9 @@
           ],
           "note": "The film"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "unfold",
@@ -10834,7 +11556,9 @@
           ],
           "note": "The cutting files, together"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "unison",
@@ -10863,7 +11587,9 @@
           "prefix": "u1.",
           "note": "An evening of fireflies, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "unplug",
@@ -10895,7 +11621,9 @@
           ],
           "note": "The list to cancel, as CSV"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "veil",
@@ -10928,7 +11656,9 @@
           ],
           "note": "Every covered photo"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "verbatim",
@@ -10977,7 +11707,9 @@
           ],
           "note": "The recording"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "vita",
@@ -11011,7 +11743,9 @@
           "v": 1,
           "note": "The résumé as JSON Resume, to open again"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "vowel",
@@ -11028,7 +11762,9 @@
           "note": "The microphone, to find a vowel"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "warp",
@@ -11060,7 +11796,9 @@
           ],
           "note": "The sample, as WAV files"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "wash",
@@ -11100,7 +11838,9 @@
           ],
           "note": "The colour change, for photo and video editors"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "watershed",
@@ -11146,7 +11886,9 @@
           ],
           "note": "The chart as a PNG"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "weigh",
@@ -11175,7 +11917,9 @@
           "prefix": "w1.",
           "note": "The choice, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "window-seat",
@@ -11204,7 +11948,9 @@
           "prefix": "w1.",
           "note": "The flight, to send"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "winnow",
@@ -11229,7 +11975,9 @@
           ],
           "note": "The themes as an outline, copied"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "woodshed",
@@ -11254,7 +12002,9 @@
           ],
           "note": "The recording, slowed or in a new key"
         }
-      ]
+      ],
+      "engines": [],
+      "borrowedBy": []
     },
     {
       "folder": "yardstick",
@@ -11295,6 +12045,115 @@
           ],
           "note": "The measures, copied as words"
         }
+      ],
+      "engines": [
+        {
+          "file": "src/geometry.js",
+          "says": "Plane geometry: the mapping between two sets of four points"
+        },
+        {
+          "file": "src/fit.js",
+          "says": "Fits the flat surface to the sheets: lengths and areas with give or take"
+        },
+        {
+          "file": "src/marks.js",
+          "says": "The sheets, points, lines and shapes on a photo, as one version 1 record"
+        },
+        {
+          "file": "src/measure.js",
+          "says": "Lengths, areas and sides of everything marked, from one fit"
+        },
+        {
+          "file": "src/sure.js",
+          "says": "Where on the photo a number can be trusted"
+        },
+        {
+          "file": "src/limit.js",
+          "says": "What a number's give or take comes from most"
+        },
+        {
+          "file": "src/units.js",
+          "says": "Lengths as whole units: read what was typed, show a length"
+        },
+        {
+          "file": "src/write.js",
+          "says": "A length or an area written out with its give or take"
+        },
+        {
+          "file": "src/sample.js",
+          "says": "The sample photo's marks and the wall's true sizes"
+        },
+        {
+          "file": "src/view.js",
+          "says": "Zoom and pan arithmetic for a photo on the screen"
+        },
+        {
+          "file": "src/history.js",
+          "says": "Undo and redo over the marks"
+        },
+        {
+          "file": "src/tool.js",
+          "says": "How taps become lines and shapes"
+        },
+        {
+          "file": "src/keys.js",
+          "says": "Which action a key press asks for"
+        },
+        {
+          "file": "src/text.js",
+          "says": "Every sentence about the photo, the sheet and a measurement"
+        },
+        {
+          "file": "src/draw.js",
+          "says": "The marks and number tags as plain shapes over the photo"
+        },
+        {
+          "file": "src/find.js",
+          "says": "Finds a sheet or card in a photo and its four corners"
+        },
+        {
+          "file": "src/exif.js",
+          "says": "The 35 mm lens length from a JPEG's head, and nothing else"
+        },
+        {
+          "file": "src/intake.js",
+          "says": "Whether a handed file is too big or its picture too small"
+        },
+        {
+          "file": "src/sheet.js",
+          "says": "From a photo's pixels to a sheet in the marks"
+        },
+        {
+          "file": "src/photo.js",
+          "says": "Opens a photo onto a canvas and paints the magnifier; needs a browser"
+        }
+      ],
+      "borrowedBy": [
+        {
+          "folder": "by-eye",
+          "files": [
+            "src/geometry.js",
+            "src/fit.js",
+            "src/marks.js",
+            "src/measure.js",
+            "src/sure.js",
+            "src/limit.js",
+            "src/units.js",
+            "src/write.js",
+            "src/sample.js",
+            "src/view.js",
+            "src/history.js",
+            "src/tool.js",
+            "src/keys.js",
+            "src/text.js",
+            "src/draw.js",
+            "src/find.js",
+            "src/exif.js",
+            "src/intake.js",
+            "src/sheet.js",
+            "src/photo.js"
+          ]
+        }
       ]
     },
     {
@@ -11312,7 +12171,9 @@
           "note": "The camera, to lay the sky over it"
         }
       ],
-      "gives": []
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
     }
   ],
   "none": [
