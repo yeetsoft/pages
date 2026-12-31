@@ -222,6 +222,12 @@
           ]
         },
         {
+          "folder": "star-wheel",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "stare",
           "by": [
             "file"
@@ -10529,7 +10535,15 @@
       "group": "home",
       "listed": false,
       "takes": [],
-      "gives": [],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The star wheel, to print and make"
+        }
+      ],
       "engines": [],
       "borrowedBy": []
     },
