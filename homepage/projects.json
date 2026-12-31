@@ -275,6 +275,13 @@
       "url": "https://pages.yeetsoft.net/either-or/"
     },
     {
+      "folder": "elbow-room",
+      "name": "Elbow Room",
+      "blurb": "Arrange a room and see where the way through is too narrow.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/elbow-room/"
+    },
+    {
       "folder": "endpaper",
       "name": "Endpaper",
       "blurb": "Marbled paper from ink drops and a comb, at print size.",

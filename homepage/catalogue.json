@@ -6123,7 +6123,7 @@
       "name": "Elbow Room",
       "blurb": "Arrange a room and see where the way through is too narrow.",
       "group": "home",
-      "listed": false,
+      "listed": true,
       "takes": [],
       "gives": []
     },
