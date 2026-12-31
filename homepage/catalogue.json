@@ -242,8 +242,29 @@
         ".flac",
         ".aac"
       ],
-      "gives": [],
-      "takes": []
+      "gives": [
+        {
+          "folder": "backbeat",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "chorus",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "takes": [
+        {
+          "folder": "chorus",
+          "by": [
+            "file",
+            "device"
+          ]
+        }
+      ]
     },
     {
       "kind": "video",
@@ -256,8 +277,23 @@
         ".webm",
         ".mov"
       ],
-      "gives": [],
-      "takes": []
+      "gives": [
+        {
+          "folder": "chorus",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "takes": [
+        {
+          "folder": "chorus",
+          "by": [
+            "file",
+            "device"
+          ]
+        }
+      ]
     },
     {
       "kind": "text",
@@ -303,6 +339,12 @@
           "folder": "cadence",
           "by": [
             "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "chorus",
+          "by": [
             "paste"
           ]
         },
@@ -423,7 +465,14 @@
         ".mid",
         ".midi"
       ],
-      "gives": [],
+      "gives": [
+        {
+          "folder": "backbeat",
+          "by": [
+            "file"
+          ]
+        }
+      ],
       "takes": []
     },
     {
@@ -514,6 +563,57 @@
   ],
   "records": [
     {
+      "kind": "backbeat.beat",
+      "owner": "backbeat",
+      "v": 1,
+      "prefix": "b",
+      "writers": [
+        {
+          "folder": "backbeat",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "backbeat",
+          "by": [
+            "link"
+          ]
+        },
+        {
+          "folder": "chorus",
+          "by": [
+            "link",
+            "paste"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "chorus.choir",
+      "owner": "chorus",
+      "v": 1,
+      "prefix": "c1.",
+      "writers": [
+        {
+          "folder": "chorus",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "chorus",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "galley.book",
       "owner": "galley",
       "v": 1,
@@ -558,6 +658,21 @@
       ]
     },
     {
+      "kind": "round.round",
+      "owner": "round",
+      "v": 1,
+      "prefix": null,
+      "writers": [],
+      "readers": [
+        {
+          "folder": "chorus",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "vita.backup",
       "owner": "vita",
       "v": 1,
@@ -581,6 +696,49 @@
     }
   ],
   "pages": [
+    {
+      "folder": "backbeat",
+      "name": "Backbeat",
+      "blurb": "Make a beat and send it as a link.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "backbeat.beat",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "b",
+          "note": "A beat's link, b1. to b4."
+        }
+      ],
+      "gives": [
+        {
+          "kind": "backbeat.beat",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "b",
+          "note": "A beat's link, to send or to sing over in Chorus"
+        },
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "The beat as WAV or MP3"
+        },
+        {
+          "kind": "midi",
+          "by": [
+            "file"
+          ],
+          "note": "The beat's notes"
+        }
+      ]
+    },
     {
       "folder": "binder",
       "name": "Binder",
@@ -679,6 +837,91 @@
             "file"
           ],
           "note": "The pages laid out as a booklet or a zine"
+        }
+      ]
+    },
+    {
+      "folder": "chorus",
+      "name": "Chorus",
+      "blurb": "Everyone sings at home. One film of you all comes out.",
+      "group": "sound",
+      "listed": false,
+      "takes": [
+        {
+          "kind": "chorus.choir",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "c1.",
+          "note": "A song to sing, from its leader"
+        },
+        {
+          "kind": "backbeat.beat",
+          "by": [
+            "link",
+            "paste"
+          ],
+          "v": 1,
+          "prefix": "beat=",
+          "note": "A beat to sing over"
+        },
+        {
+          "kind": "round.round",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "round=",
+          "note": "A round from Round"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "Singers' takes"
+        },
+        {
+          "kind": "audio",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "Singers' takes"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The words of a song"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "chorus.choir",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "c1.",
+          "note": "A song for the singers to open"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "A take, or the film of everyone"
+        },
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "A take, or the choir's sound"
         }
       ]
     },
@@ -1127,10 +1370,6 @@
       "name": "As Others See"
     },
     {
-      "folder": "backbeat",
-      "name": "Backbeat"
-    },
-    {
       "folder": "ballpark",
       "name": "Ballpark"
     },
@@ -1189,10 +1428,6 @@
     {
       "folder": "chime",
       "name": "Chime"
-    },
-    {
-      "folder": "chorus",
-      "name": "Chorus"
     },
     {
       "folder": "clip",
