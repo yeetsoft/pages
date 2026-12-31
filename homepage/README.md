@@ -1,11 +1,11 @@
 # Homepage
 
-The YeetSoft front door: one page that features the products (Hatch, Aviary), introduces the free web apps, lists every one of them in six groups and takes ideas for the next tool. It lives under `projects/` because it deploys like a project, but it is not listed alongside the others; it is the one URL to give out.
+The YeetSoft front door: one page that features the products (Hatch, Aviary, Larkabout), introduces the free web apps, lists every one of them in six groups and takes ideas for the next tool. It lives under `projects/` because it deploys like a project, but it is not listed alongside the others; it is the one URL to give out.
 
 ## The page, top to bottom
 
 1. **Header**: the wordmark, a button "Why we work this way" (opens the `#why` sheet), "Yeet the subscription.", two lines of copy and one link, "Browse the web apps". Three decorative bursts, the biggest carrying the badge's slingshot.
-2. **Products**: hand-written cards for Hatch and Aviary.
+2. **Products**: hand-written cards for Hatch, Aviary and Larkabout.
 3. **Free and clear web apps** (`#apps`): a short intro and three points with a soft button "How these apps work" (opens the `#free` sheet), then:
    - **Featured**: generated cards, one per project whose manifest sets `featured: true`.
    - **All the web apps** (`#all`): generated, every listed project once, in six groups.
@@ -34,7 +34,7 @@ Open `index.html` in a browser.
 
 ## Editing
 
-The Products cards are hand-written in `index.html`: logo, name, a line of five words or fewer, and the link. Hatch's mark is copied from hatchships.com. Aviary's birdhouse is a placeholder until Aviary has a mark of its own. The starburst is the badge's own outline (`SPLAT_PATH` in `projects/badge/badge.js`), pasted into the `burst` symbol.
+The Products cards are hand-written in `index.html`: logo, name, a line of five words or fewer, and the link. Hatch's mark is copied from hatchships.com. Aviary's birdhouse is a placeholder until Aviary has a mark of its own. Larkabout's mark is the brand file `larkabout-mark.svg` (logo v1, 2026-12-20), pasted unchanged on its own tint `#E6E2D6`. The starburst is the badge's own outline (`SPLAT_PATH` in `projects/badge/badge.js`), pasted into the `burst` symbol.
 
 ### The two sheets
 
