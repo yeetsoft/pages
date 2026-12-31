@@ -11754,7 +11754,7 @@
       "name": "Vanish",
       "blurb": "Rub a thing out of a photo. Nothing uploaded.",
       "group": "images",
-      "listed": false,
+      "listed": true,
       "takes": [
         {
           "kind": "image",

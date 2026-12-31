@@ -1290,6 +1290,13 @@
       "url": "https://pages.yeetsoft.net/unplug/"
     },
     {
+      "folder": "vanish",
+      "name": "Vanish",
+      "blurb": "Rub a thing out of a photo. Nothing uploaded.",
+      "group": "images",
+      "url": "https://pages.yeetsoft.net/vanish/"
+    },
+    {
       "folder": "veil",
       "name": "Veil",
       "blurb": "Cover the faces in photos before you share them.",
