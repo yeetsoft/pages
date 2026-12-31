@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "takes": [
+    { "kind": "image", "by": ["file"], "note": "Pictures to put on the cover" },
+    { "kind": "pdf", "by": ["file"], "note": "A template to design over" },
+    { "kind": "imprint.paperback", "by": ["link"], "v": 1, "prefix": "paperback=", "note": "A paperback's trim and spine" }
+  ],
+  "gives": [
+    { "kind": "pdf", "by": ["file"], "note": "The cover" },
+    { "kind": "image", "by": ["file"], "note": "The cover as a PNG" }
+  ]
+}

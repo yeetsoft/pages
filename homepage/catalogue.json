@@ -10,8 +10,136 @@
       "ends": [
         ".pdf"
       ],
-      "gives": [],
-      "takes": []
+      "gives": [
+        {
+          "folder": "binder",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "chapbook",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "flatbed",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "galley",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "imprint",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "label-sheet",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "lantern",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "legible",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "redacted",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "redline",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "second-draft",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "signet",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "vita",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "takes": [
+        {
+          "folder": "binder",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "chapbook",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "imprint",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "legible",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "redacted",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "redline",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "second-draft",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "signet",
+          "by": [
+            "file"
+          ]
+        }
+      ]
     },
     {
       "kind": "image",
@@ -33,8 +161,59 @@
         ".heic",
         ".avif"
       ],
-      "gives": [],
-      "takes": []
+      "gives": [
+        {
+          "folder": "imprint",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "takes": [
+        {
+          "folder": "flatbed",
+          "by": [
+            "file",
+            "device"
+          ]
+        },
+        {
+          "folder": "galley",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "imprint",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "lantern",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "legible",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "redline",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "signet",
+          "by": [
+            "file"
+          ]
+        }
+      ]
     },
     {
       "kind": "svg",
@@ -91,8 +270,69 @@
         ".txt",
         ".md"
       ],
-      "gives": [],
-      "takes": []
+      "gives": [
+        {
+          "folder": "blueline",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "lantern",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "legible",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "takes": [
+        {
+          "folder": "blueline",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "cadence",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "galley",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "label-sheet",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "lantern",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "second-draft",
+          "by": [
+            "file",
+            "paste"
+          ]
+        }
+      ]
     },
     {
       "kind": "table",
@@ -106,7 +346,15 @@
         ".tsv"
       ],
       "gives": [],
-      "takes": []
+      "takes": [
+        {
+          "folder": "label-sheet",
+          "by": [
+            "file",
+            "paste"
+          ]
+        }
+      ]
     },
     {
       "kind": "docx",
@@ -117,8 +365,34 @@
       "ends": [
         ".docx"
       ],
-      "gives": [],
-      "takes": []
+      "gives": [
+        {
+          "folder": "legible",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "second-draft",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "takes": [
+        {
+          "folder": "galley",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "second-draft",
+          "by": [
+            "file"
+          ]
+        }
+      ]
     },
     {
       "kind": "epub",
@@ -129,7 +403,14 @@
       "ends": [
         ".epub"
       ],
-      "gives": [],
+      "gives": [
+        {
+          "folder": "galley",
+          "by": [
+            "file"
+          ]
+        }
+      ],
       "takes": []
     },
     {
@@ -182,7 +463,14 @@
       "ends": [
         ".zip"
       ],
-      "gives": [],
+      "gives": [
+        {
+          "folder": "binder",
+          "by": [
+            "file"
+          ]
+        }
+      ],
       "takes": []
     },
     {
@@ -224,8 +512,607 @@
       "gives": false
     }
   ],
-  "records": [],
-  "pages": [],
+  "records": [
+    {
+      "kind": "galley.book",
+      "owner": "galley",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "galley",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "galley",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "imprint.paperback",
+      "owner": "imprint",
+      "v": 1,
+      "prefix": "paperback=",
+      "writers": [
+        {
+          "folder": "galley",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "imprint",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "vita.backup",
+      "owner": "vita",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "vita",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "vita",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "folder": "binder",
+      "name": "Binder",
+      "blurb": "Merge, split, reorder and rotate PDFs. Nothing uploaded.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "Any number of PDFs, in one list"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The pages in your order, or one part of a split"
+        },
+        {
+          "kind": "zip",
+          "by": [
+            "file"
+          ],
+          "note": "A split into more than one part"
+        }
+      ]
+    },
+    {
+      "folder": "blueline",
+      "name": "Blueline",
+      "blurb": "Check spelling and grammar on your device. Nothing uploaded.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "text",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Writing to check"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The checked writing, saved or copied"
+        }
+      ]
+    },
+    {
+      "folder": "cadence",
+      "name": "Cadence",
+      "blurb": "See and hear the beat of your writing. Nothing uploaded.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "text",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "One piece of writing, or two drafts"
+        }
+      ],
+      "gives": []
+    },
+    {
+      "folder": "chapbook",
+      "name": "Chapbook",
+      "blurb": "Any PDF as a booklet or zine to fold. Nothing uploaded.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The pages laid out as a booklet or a zine"
+        }
+      ]
+    },
+    {
+      "folder": "flatbed",
+      "name": "Flatbed",
+      "blurb": "Phone photos of paper to a straight, clean PDF scan.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "Photos of paper, one a page"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The straightened pages as one scan"
+        }
+      ]
+    },
+    {
+      "folder": "galley",
+      "name": "Galley",
+      "blurb": "Your manuscript as a print-ready paperback and an EPUB.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "docx",
+          "by": [
+            "file"
+          ],
+          "note": "The manuscript"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file"
+          ],
+          "note": "The manuscript, plain or Markdown"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A JPEG or PNG cover picture"
+        },
+        {
+          "kind": "galley.book",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A .galley book saved from Galley"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The paperback's inside pages"
+        },
+        {
+          "kind": "epub",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "kind": "galley.book",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "The whole book, to open again"
+        },
+        {
+          "kind": "imprint.paperback",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "paperback=",
+          "note": "The trim and spine, to draw the cover at"
+        }
+      ]
+    },
+    {
+      "folder": "imprint",
+      "name": "Imprint",
+      "blurb": "Design a book cover, export the print-ready PDF.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "Pictures to put on the cover"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "A template to design over"
+        },
+        {
+          "kind": "imprint.paperback",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "paperback=",
+          "note": "A paperback's trim and spine"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The cover"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The cover as a PNG"
+        }
+      ]
+    },
+    {
+      "folder": "label-sheet",
+      "name": "Label Sheet",
+      "blurb": "Address labels from a CSV, as a PDF for standard sheets.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "table",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Addresses, as a CSV or rows pasted from a spreadsheet"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file"
+          ],
+          "note": "The same rows in a .txt file"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "Sheets of labels, or an alignment test sheet"
+        }
+      ]
+    },
+    {
+      "folder": "lantern",
+      "name": "Lantern",
+      "blurb": "Slides from a typed outline, to present or save as a PDF.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "text",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A talk's outline"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "Pictures for the slides"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The slides, or a handout"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file"
+          ],
+          "note": "A talk's outline, as typed"
+        }
+      ]
+    },
+    {
+      "folder": "legible",
+      "name": "Legible",
+      "blurb": "Make a scanned PDF searchable. Nothing uploaded.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "A scanned PDF"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "Page photos, up to 500"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The pages, made searchable"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "kind": "docx",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "redacted",
+      "name": "REDACTED",
+      "blurb": "Redact a PDF for real. The text is gone, nothing uploaded.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "A new PDF with the marked text gone"
+        }
+      ]
+    },
+    {
+      "folder": "redline",
+      "name": "Redline",
+      "blurb": "Mark up PDFs and images in the browser.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "A document to mark up"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A picture to mark up, or to place on a page"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The marked-up pages"
+        }
+      ]
+    },
+    {
+      "folder": "second-draft",
+      "name": "Second Draft",
+      "blurb": "Two versions compared word by word. Nothing uploaded.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "docx",
+          "by": [
+            "file"
+          ],
+          "note": "Either version"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "Either version"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Either version"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The comparison"
+        },
+        {
+          "kind": "docx",
+          "by": [
+            "file"
+          ],
+          "note": "The comparison, as tracked changes"
+        }
+      ]
+    },
+    {
+      "folder": "signet",
+      "name": "Signet",
+      "blurb": "Sign and date a PDF in the browser, nothing uploaded.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The PDF to sign"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A picture of a signature, PNG or JPEG"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The signed PDF"
+        }
+      ]
+    },
+    {
+      "folder": "vita",
+      "name": "Vita",
+      "blurb": "Write a résumé, download the PDF. Free, no account.",
+      "group": "paperwork",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "vita.backup",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A JSON Resume file"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The résumé"
+        },
+        {
+          "kind": "vita.backup",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "The résumé as JSON Resume, to open again"
+        }
+      ]
+    }
+  ],
   "none": [
     {
       "folder": "across",
@@ -256,20 +1143,12 @@
       "name": "Binary Clock"
     },
     {
-      "folder": "binder",
-      "name": "Binder"
-    },
-    {
       "folder": "birds-arent-real",
       "name": "Birds Aren't Real"
     },
     {
       "folder": "blind-spot",
       "name": "Blind Spot"
-    },
-    {
-      "folder": "blueline",
-      "name": "Blueline"
     },
     {
       "folder": "booth",
@@ -296,10 +1175,6 @@
       "name": "By Numbers"
     },
     {
-      "folder": "cadence",
-      "name": "Cadence"
-    },
-    {
       "folder": "cam",
       "name": "Cam"
     },
@@ -310,10 +1185,6 @@
     {
       "folder": "chance",
       "name": "Chance"
-    },
-    {
-      "folder": "chapbook",
-      "name": "Chapbook"
     },
     {
       "folder": "chime",
@@ -424,10 +1295,6 @@
       "name": "Five Stars"
     },
     {
-      "folder": "flatbed",
-      "name": "Flatbed"
-    },
-    {
       "folder": "fledge",
       "name": "Fledge"
     },
@@ -458,10 +1325,6 @@
     {
       "folder": "fulcrum",
       "name": "Fulcrum"
-    },
-    {
-      "folder": "galley",
-      "name": "Galley"
     },
     {
       "folder": "gamut",
@@ -512,10 +1375,6 @@
       "name": "Hush"
     },
     {
-      "folder": "imprint",
-      "name": "Imprint"
-    },
-    {
       "folder": "in-case",
       "name": "In Case"
     },
@@ -536,24 +1395,12 @@
       "name": "Kindred"
     },
     {
-      "folder": "label-sheet",
-      "name": "Label Sheet"
-    },
-    {
       "folder": "landing",
       "name": "Landing"
     },
     {
-      "folder": "lantern",
-      "name": "Lantern"
-    },
-    {
       "folder": "lark",
       "name": "Lark"
-    },
-    {
-      "folder": "legible",
-      "name": "Legible"
     },
     {
       "folder": "lens",
@@ -696,14 +1543,6 @@
       "name": "Receipts"
     },
     {
-      "folder": "redacted",
-      "name": "REDACTED"
-    },
-    {
-      "folder": "redline",
-      "name": "Redline"
-    },
-    {
       "folder": "rehearse",
       "name": "Rehearse"
     },
@@ -764,10 +1603,6 @@
       "name": "Seating"
     },
     {
-      "folder": "second-draft",
-      "name": "Second Draft"
-    },
-    {
       "folder": "setter",
       "name": "Setter"
     },
@@ -786,10 +1621,6 @@
     {
       "folder": "sidelong",
       "name": "Sidelong"
-    },
-    {
-      "folder": "signet",
-      "name": "Signet"
     },
     {
       "folder": "singalong",
@@ -966,10 +1797,6 @@
     {
       "folder": "verbatim",
       "name": "Verbatim"
-    },
-    {
-      "folder": "vita",
-      "name": "Vita"
     },
     {
       "folder": "vowel",
