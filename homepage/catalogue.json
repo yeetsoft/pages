@@ -1816,6 +1816,12 @@
       "says": "From the device's camera or microphone",
       "takes": true,
       "gives": false
+    },
+    {
+      "way": "hand",
+      "says": "Handed over in this browser, with no download",
+      "takes": true,
+      "gives": true
     }
   ],
   "records": [
