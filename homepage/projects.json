@@ -107,6 +107,13 @@
       "url": "https://pages.yeetsoft.net/by-ear/"
     },
     {
+      "folder": "by-eye",
+      "name": "By Eye",
+      "blurb": "Photograph the sofa and the way in, then see the move.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/by-eye/"
+    },
+    {
       "folder": "by-numbers",
       "name": "By Numbers",
       "blurb": "A photo to paint by numbers, with the mix for each colour.",

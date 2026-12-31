@@ -5315,7 +5315,7 @@
       "name": "By Eye",
       "blurb": "Photograph the sofa and the way in, then see the move.",
       "group": "home",
-      "listed": false,
+      "listed": true,
       "takes": [
         {
           "kind": "image",
