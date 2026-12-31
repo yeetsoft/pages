@@ -54,6 +54,24 @@
           ]
         },
         {
+          "folder": "footprints",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "from-here",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "fulcrum",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "galley",
           "by": [
             "file"
@@ -67,6 +85,24 @@
         },
         {
           "folder": "invoice-forge",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "keel",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "kerf",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "kindred",
           "by": [
             "file"
           ]
@@ -144,6 +180,12 @@
           ]
         },
         {
+          "folder": "seating",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "second-draft",
           "by": [
             "file"
@@ -157,6 +199,12 @@
         },
         {
           "folder": "stare",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "story-stick",
           "by": [
             "file"
           ]
@@ -180,7 +228,19 @@
           ]
         },
         {
+          "folder": "unfold",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "vita",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "yardstick",
           "by": [
             "file"
           ]
@@ -214,6 +274,12 @@
         },
         {
           "folder": "imprint",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "keel",
           "by": [
             "file"
           ]
@@ -357,10 +423,22 @@
           ]
         },
         {
+          "folder": "footprints",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "forever-qr",
           "by": [
             "file",
             "paste"
+          ]
+        },
+        {
+          "folder": "from-here",
+          "by": [
+            "file"
           ]
         },
         {
@@ -390,6 +468,12 @@
         },
         {
           "folder": "imprint",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "kindred",
           "by": [
             "file"
           ]
@@ -485,7 +569,19 @@
           ]
         },
         {
+          "folder": "swatch",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "this-day",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "topcoat",
           "by": [
             "file"
           ]
@@ -516,6 +612,12 @@
         },
         {
           "folder": "watershed",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "yardstick",
           "by": [
             "file"
           ]
@@ -604,6 +706,13 @@
           ]
         },
         {
+          "folder": "fulcrum",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
           "folder": "galley",
           "by": [
             "file"
@@ -677,6 +786,12 @@
           ]
         },
         {
+          "folder": "pop-up",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "prism",
           "by": [
             "file"
@@ -727,6 +842,12 @@
           ]
         },
         {
+          "folder": "slow-look",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "stare",
           "by": [
             "file",
@@ -741,9 +862,31 @@
           ]
         },
         {
+          "folder": "swatch",
+          "by": [
+            "file",
+            "paste",
+            "device"
+          ]
+        },
+        {
+          "folder": "tada",
+          "by": [
+            "file",
+            "device"
+          ]
+        },
+        {
           "folder": "this-day",
           "by": [
             "file"
+          ]
+        },
+        {
+          "folder": "topcoat",
+          "by": [
+            "file",
+            "paste"
           ]
         },
         {
@@ -760,6 +903,13 @@
           ]
         },
         {
+          "folder": "unfold",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
           "folder": "veil",
           "by": [
             "file",
@@ -771,6 +921,14 @@
           "by": [
             "file",
             "paste"
+          ]
+        },
+        {
+          "folder": "yardstick",
+          "by": [
+            "file",
+            "paste",
+            "device"
           ]
         }
       ]
@@ -792,6 +950,12 @@
           ]
         },
         {
+          "folder": "cam",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "favicon-kit",
           "by": [
             "file"
@@ -799,6 +963,18 @@
         },
         {
           "folder": "forever-qr",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "from-here",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "fulcrum",
           "by": [
             "file"
           ]
@@ -834,6 +1010,12 @@
           ]
         },
         {
+          "folder": "pop-up",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "sixfold",
           "by": [
             "file"
@@ -852,6 +1034,12 @@
           ]
         },
         {
+          "folder": "unfold",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "watershed",
           "by": [
             "file"
@@ -864,6 +1052,12 @@
           "by": [
             "file",
             "paste"
+          ]
+        },
+        {
+          "folder": "unfold",
+          "by": [
+            "file"
           ]
         }
       ]
@@ -946,6 +1140,12 @@
           ]
         },
         {
+          "folder": "stillness",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "verbatim",
           "by": [
             "file"
@@ -976,6 +1176,12 @@
           "folder": "by-ear",
           "by": [
             "file",
+            "device"
+          ]
+        },
+        {
+          "folder": "chime",
+          "by": [
             "device"
           ]
         },
@@ -1215,6 +1421,12 @@
           ]
         },
         {
+          "folder": "homing",
+          "by": [
+            "device"
+          ]
+        },
+        {
           "folder": "page-turn",
           "by": [
             "device"
@@ -1255,6 +1467,12 @@
           "folder": "verbatim",
           "by": [
             "file"
+          ]
+        },
+        {
+          "folder": "zenith",
+          "by": [
+            "device"
           ]
         }
       ]
@@ -1315,6 +1533,18 @@
           ]
         },
         {
+          "folder": "hindsight",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "kerf",
+          "by": [
+            "paste"
+          ]
+        },
+        {
           "folder": "lantern",
           "by": [
             "file"
@@ -1346,6 +1576,12 @@
           ]
         },
         {
+          "folder": "story-stick",
+          "by": [
+            "paste"
+          ]
+        },
+        {
           "folder": "strung",
           "by": [
             "file"
@@ -1353,6 +1589,12 @@
         },
         {
           "folder": "sums",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "swatch",
           "by": [
             "paste"
           ]
@@ -1367,6 +1609,18 @@
           "folder": "verbatim",
           "by": [
             "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "winnow",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "yardstick",
+          "by": [
             "paste"
           ]
         }
@@ -1415,6 +1669,12 @@
         },
         {
           "folder": "chorus",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "either-or",
           "by": [
             "paste"
           ]
@@ -1506,6 +1766,12 @@
           "folder": "watershed",
           "by": [
             "file"
+          ]
+        },
+        {
+          "folder": "winnow",
+          "by": [
+            "paste"
           ]
         }
       ]
@@ -1631,7 +1897,28 @@
           ]
         },
         {
+          "folder": "kerf",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
           "folder": "label-sheet",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "rote",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "seating",
           "by": [
             "file",
             "paste"
@@ -1801,6 +2088,12 @@
       ],
       "gives": [
         {
+          "folder": "in-case",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "landing",
           "by": [
             "file"
@@ -1810,6 +2103,19 @@
           "folder": "linchpin",
           "by": [
             "file"
+          ]
+        },
+        {
+          "folder": "rota",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "steward",
+          "by": [
+            "file",
+            "paste"
           ]
         }
       ],
@@ -1882,6 +2188,12 @@
         },
         {
           "folder": "this-day",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "unfold",
           "by": [
             "file"
           ]
@@ -2022,7 +2334,35 @@
           ]
         }
       ],
-      "takes": []
+      "takes": [
+        {
+          "folder": "unfold",
+          "by": [
+            "file",
+            "paste"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "obj",
+      "says": "A solid as an OBJ model",
+      "types": [
+        "model/obj"
+      ],
+      "ends": [
+        ".obj"
+      ],
+      "gives": [],
+      "takes": [
+        {
+          "folder": "unfold",
+          "by": [
+            "file",
+            "paste"
+          ]
+        }
+      ]
     },
     {
       "kind": "dxf",
@@ -2039,9 +2379,34 @@
           "by": [
             "file"
           ]
+        },
+        {
+          "folder": "unfold",
+          "by": [
+            "file"
+          ]
         }
       ],
       "takes": []
+    },
+    {
+      "kind": "gedcom",
+      "says": "A family tree as GEDCOM",
+      "types": [
+        "text/vnd.familysearch.gedcom"
+      ],
+      "ends": [
+        ".ged"
+      ],
+      "gives": [],
+      "takes": [
+        {
+          "folder": "kindred",
+          "by": [
+            "file"
+          ]
+        }
+      ]
     },
     {
       "kind": "wif",
@@ -2167,6 +2532,28 @@
       ]
     },
     {
+      "kind": "cam.toy",
+      "owner": "cam",
+      "v": 1,
+      "prefix": "1.",
+      "writers": [
+        {
+          "folder": "cam",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "cam",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "capo.chart",
       "owner": "capo",
       "v": 1,
@@ -2184,6 +2571,28 @@
           "folder": "capo",
           "by": [
             "file"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "chime.set",
+      "owner": "chime",
+      "v": 1,
+      "prefix": "c1.",
+      "writers": [
+        {
+          "folder": "chime",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "chime",
+          "by": [
+            "link"
           ]
         }
       ]
@@ -2235,6 +2644,50 @@
       ]
     },
     {
+      "kind": "dish-up.plan",
+      "owner": "dish-up",
+      "v": 1,
+      "prefix": "d1.",
+      "writers": [
+        {
+          "folder": "dish-up",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "dish-up",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "drop.room",
+      "owner": "drop",
+      "v": 1,
+      "prefix": "d1.",
+      "writers": [
+        {
+          "folder": "drop",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "drop",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "echo-chamber.room",
       "owner": "echo-chamber",
       "v": 1,
@@ -2272,6 +2725,28 @@
       "readers": [
         {
           "folder": "echo-chamber",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "either-or.list",
+      "owner": "either-or",
+      "v": 1,
+      "prefix": "e1.",
+      "writers": [
+        {
+          "folder": "either-or",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "either-or",
           "by": [
             "link"
           ]
@@ -2411,6 +2886,50 @@
       ]
     },
     {
+      "kind": "footprints.map",
+      "owner": "footprints",
+      "v": 1,
+      "prefix": "f1.",
+      "writers": [
+        {
+          "folder": "footprints",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "footprints",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "fulcrum.mobile",
+      "owner": "fulcrum",
+      "v": 1,
+      "prefix": "f1.",
+      "writers": [
+        {
+          "folder": "fulcrum",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "fulcrum",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "galley.book",
       "owner": "galley",
       "v": 1,
@@ -2443,11 +2962,39 @@
           "by": [
             "link"
           ]
+        },
+        {
+          "folder": "swatch",
+          "by": [
+            "link"
+          ]
         }
       ],
       "readers": [
         {
           "folder": "gamut",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "gnomon.dial",
+      "owner": "gnomon",
+      "v": 1,
+      "prefix": "1.",
+      "writers": [
+        {
+          "folder": "gnomon",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "gnomon",
           "by": [
             "link"
           ]
@@ -2499,6 +3046,28 @@
       ]
     },
     {
+      "kind": "heat-loss.house",
+      "owner": "heat-loss",
+      "v": 1,
+      "prefix": "1",
+      "writers": [
+        {
+          "folder": "heat-loss",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "heat-loss",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "hemiola.rhythm",
       "owner": "hemiola",
       "v": 1,
@@ -2516,6 +3085,28 @@
           "folder": "hemiola",
           "by": [
             "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "hindsight.backup",
+      "owner": "hindsight",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "hindsight",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "hindsight",
+          "by": [
+            "file"
           ]
         }
       ]
@@ -2549,6 +3140,28 @@
       ]
     },
     {
+      "kind": "in-case.record",
+      "owner": "in-case",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "in-case",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "in-case",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "invoice-forge.invoice",
       "owner": "invoice-forge",
       "v": 1,
@@ -2571,6 +3184,30 @@
         {
           "folder": "invoice-forge",
           "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "kerf.list",
+      "owner": "kerf",
+      "v": 1,
+      "prefix": "k1.",
+      "writers": [
+        {
+          "folder": "kerf",
+          "by": [
+            "link",
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "kerf",
+          "by": [
+            "link",
             "file"
           ]
         }
@@ -2614,6 +3251,50 @@
       "readers": [
         {
           "folder": "linchpin",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "load.list",
+      "owner": "load",
+      "v": 1,
+      "prefix": "l1.",
+      "writers": [
+        {
+          "folder": "load",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "load",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lumen.plan",
+      "owner": "lumen",
+      "v": 1,
+      "prefix": "l1.",
+      "writers": [
+        {
+          "folder": "lumen",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "lumen",
           "by": [
             "link"
           ]
@@ -2715,10 +3396,39 @@
       "owner": "pigment",
       "v": 1,
       "prefix": "c1.",
-      "writers": [],
+      "writers": [
+        {
+          "folder": "swatch",
+          "by": [
+            "link"
+          ]
+        }
+      ],
       "readers": [
         {
           "folder": "pigment",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "pivot.sizes",
+      "owner": "pivot",
+      "v": 1,
+      "prefix": "p1.",
+      "writers": [
+        {
+          "folder": "pivot",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "pivot",
           "by": [
             "link"
           ]
@@ -2748,6 +3458,28 @@
       ]
     },
     {
+      "kind": "pop-up.card",
+      "owner": "pop-up",
+      "v": 1,
+      "prefix": "1.",
+      "writers": [
+        {
+          "folder": "pop-up",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "pop-up",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "punchcard.timesheet",
       "owner": "punchcard",
       "v": 1,
@@ -2764,6 +3496,74 @@
         {
           "folder": "punchcard",
           "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "rota.group",
+      "owner": "rota",
+      "v": 1,
+      "prefix": "r1.",
+      "writers": [
+        {
+          "folder": "rota",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "rota",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "rote.backup",
+      "owner": "rote",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "rote",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "rote",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "rote.deck",
+      "owner": "rote",
+      "v": 1,
+      "prefix": "r1",
+      "writers": [
+        {
+          "folder": "rote",
+          "by": [
+            "link",
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "rote",
+          "by": [
+            "link",
             "file"
           ]
         }
@@ -2792,6 +3592,28 @@
       ]
     },
     {
+      "kind": "sag.shelf",
+      "owner": "sag",
+      "v": 1,
+      "prefix": "s1.",
+      "writers": [
+        {
+          "folder": "sag",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "sag",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "sampler.pattern",
       "owner": "sampler",
       "v": 1,
@@ -2809,6 +3631,50 @@
           "folder": "sampler",
           "by": [
             "file"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "seating.chart",
+      "owner": "seating",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "seating",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "seating",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "setter.plan",
+      "owner": "setter",
+      "v": 1,
+      "prefix": "s1.",
+      "writers": [
+        {
+          "folder": "setter",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "setter",
+          "by": [
+            "link"
           ]
         }
       ]
@@ -2948,6 +3814,50 @@
       ]
     },
     {
+      "kind": "steward.plan",
+      "owner": "steward",
+      "v": 1,
+      "prefix": "s1.",
+      "writers": [
+        {
+          "folder": "steward",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "steward",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story-stick.job",
+      "owner": "story-stick",
+      "v": 1,
+      "prefix": "j1.",
+      "writers": [
+        {
+          "folder": "story-stick",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "story-stick",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "strung.board",
       "owner": "strung",
       "v": 1,
@@ -2994,6 +3904,72 @@
       ]
     },
     {
+      "kind": "suntrap.plan",
+      "owner": "suntrap",
+      "v": 1,
+      "prefix": "s1.",
+      "writers": [
+        {
+          "folder": "suntrap",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "suntrap",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tada.chart",
+      "owner": "tada",
+      "v": 1,
+      "prefix": "v=1",
+      "writers": [
+        {
+          "folder": "tada",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "tada",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "topcoat.colour",
+      "owner": "topcoat",
+      "v": 1,
+      "prefix": "c1.",
+      "writers": [
+        {
+          "folder": "swatch",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "topcoat",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "twill.cloth",
       "owner": "twill",
       "v": 1,
@@ -3033,6 +4009,28 @@
           "folder": "vita",
           "by": [
             "file"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "weigh.choice",
+      "owner": "weigh",
+      "v": 1,
+      "prefix": "w1.",
+      "writers": [
+        {
+          "folder": "weigh",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "weigh",
+          "by": [
+            "link"
           ]
         }
       ]
@@ -3516,6 +4514,42 @@
       "gives": []
     },
     {
+      "folder": "cam",
+      "name": "Cam",
+      "blurb": "Draw how a toy moves, and get the wheels to cut for it.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "cam.toy",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1.",
+          "note": "A toy: its wheels, sheet and shaft"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "cam.toy",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1.",
+          "note": "The toy, to send"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The wheels to cut, as a drawing"
+        }
+      ]
+    },
+    {
       "folder": "capo",
       "name": "Capo",
       "blurb": "Chord charts from text, in any key, as PDF and Word.",
@@ -3624,6 +4658,42 @@
             "file"
           ],
           "note": "The pages laid out as a booklet or a zine"
+        }
+      ]
+    },
+    {
+      "folder": "chime",
+      "name": "Chime",
+      "blurb": "Wind chimes cut to a chord, each tube checked by ear.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "chime.set",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "c1.",
+          "note": "A set of tubes"
+        },
+        {
+          "kind": "audio",
+          "by": [
+            "device"
+          ],
+          "note": "The microphone, to hear a tube's note"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "chime.set",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "c1.",
+          "note": "The set, to send"
         }
       ]
     },
@@ -3823,6 +4893,44 @@
       ]
     },
     {
+      "folder": "dew-point",
+      "name": "Dew Point",
+      "blurb": "Will airing the room dry it, and where will water settle?",
+      "group": "home",
+      "listed": true,
+      "takes": [],
+      "gives": []
+    },
+    {
+      "folder": "dish-up",
+      "name": "Dish Up",
+      "blurb": "A big meal timed backwards, so every dish is ready at once.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "dish-up.plan",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "d1.",
+          "note": "A meal plan: its dishes, day and time"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "dish-up.plan",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "d1.",
+          "note": "The plan, to send"
+        }
+      ]
+    },
+    {
       "folder": "drawn-sound",
       "name": "Drawn Sound",
       "blurb": "Paint a picture and hear it play.",
@@ -3868,6 +4976,35 @@
             "file"
           ],
           "note": "The picture"
+        }
+      ]
+    },
+    {
+      "folder": "drop",
+      "name": "Drop",
+      "blurb": "Rolls of wallpaper to buy, with the pattern matched.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "drop.room",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "d1.",
+          "note": "A room to paper, with its walls and openings"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "drop.room",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "d1.",
+          "note": "The room, to send"
         }
       ]
     },
@@ -3930,6 +5067,42 @@
             "file"
           ],
           "note": "The room's answer, as a recording"
+        }
+      ]
+    },
+    {
+      "folder": "either-or",
+      "name": "Either Or",
+      "blurb": "Rank anything, two at a time.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "either-or.list",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "e1.",
+          "note": "A list to rank, with the people who have ranked it"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "A list, one thing a line"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "either-or.list",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "e1.",
+          "note": "The list, to send"
         }
       ]
     },
@@ -4350,6 +5523,49 @@
       "gives": []
     },
     {
+      "folder": "footprints",
+      "name": "Footprints",
+      "blurb": "Colour in a world map with everywhere you have been.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "footprints.map",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "f1.",
+          "note": "A map of the places someone has been"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "footprints.map",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "f1.",
+          "note": "The map, to send"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The map as a PNG, saved or shared"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The map as a poster to print"
+        }
+      ]
+    },
+    {
       "folder": "forever-qr",
       "name": "Forever QR",
       "blurb": "QR codes that hold your link itself and never expire.",
@@ -4386,6 +5602,88 @@
             "paste"
           ],
           "note": "The code as a PNG, saved or copied"
+        }
+      ]
+    },
+    {
+      "folder": "from-here",
+      "name": "From Here",
+      "blurb": "The whole world, drawn around your own town.",
+      "group": "home",
+      "listed": true,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The world around a place, as a PNG"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The world around a place, to print"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The drawing, as lines to plot"
+        }
+      ]
+    },
+    {
+      "folder": "fulcrum",
+      "name": "Fulcrum",
+      "blurb": "Design a hanging mobile and see where every thread goes.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "fulcrum.mobile",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "f1.",
+          "note": "A mobile: its pieces, threads and rods"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A picture to lay on the board"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "fulcrum.mobile",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "f1.",
+          "note": "The mobile, to send"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The plan and shapes to print"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The shapes to cut"
         }
       ]
     },
@@ -4535,6 +5833,35 @@
       ]
     },
     {
+      "folder": "gnomon",
+      "name": "Gnomon",
+      "blurb": "A sundial worked out for your own place, to print or chalk.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "gnomon.dial",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1.",
+          "note": "A sundial for a place: card, wall or ground"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "gnomon.dial",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1.",
+          "note": "The dial, to send"
+        }
+      ]
+    },
+    {
       "folder": "gridline",
       "name": "Gridline",
       "blurb": "A clean chart from a pasted table, as SVG or PNG.",
@@ -4636,6 +5963,35 @@
       ]
     },
     {
+      "folder": "heat-loss",
+      "name": "Heat Loss",
+      "blurb": "How much heat a room loses, where it goes, and what to fix.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "heat-loss.house",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1",
+          "note": "A house and its rooms, walls and openings"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "heat-loss.house",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1",
+          "note": "The house, to send"
+        }
+      ]
+    },
+    {
       "folder": "hemiola",
       "name": "Hemiola",
       "blurb": "Two rhythms at once, to hear, feel and tap.",
@@ -4665,6 +6021,57 @@
       ]
     },
     {
+      "folder": "hindsight",
+      "name": "Hindsight",
+      "blurb": "A private journal that hands back what you wrote before.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "hindsight.backup",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A backup of every day, sealed or open"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "hindsight.backup",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A backup of every day"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file"
+          ],
+          "note": "The days as writing, saved as .txt"
+        }
+      ]
+    },
+    {
+      "folder": "homing",
+      "name": "Homing",
+      "blurb": "Hold up your phone and see where home is.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "video",
+          "by": [
+            "device"
+          ],
+          "note": "The camera, behind the arrow"
+        }
+      ],
+      "gives": []
+    },
+    {
       "folder": "hue-and-cry",
       "name": "Hue and Cry",
       "blurb": "Sing, and your voice paints: the note is the colour.",
@@ -4688,6 +6095,15 @@
           "note": "The painting"
         }
       ]
+    },
+    {
+      "folder": "hush",
+      "name": "Hush",
+      "blurb": "Baby sound machine: one button, plays until you stop it.",
+      "group": "home",
+      "listed": true,
+      "takes": [],
+      "gives": []
     },
     {
       "folder": "imprint",
@@ -4739,6 +6155,40 @@
       ]
     },
     {
+      "folder": "in-case",
+      "name": "In Case",
+      "blurb": "Where everything is, written down for your family.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "in-case.record",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A saved record, locked with a passphrase"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "in-case.record",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "The record, saved locked"
+        },
+        {
+          "kind": "calendar",
+          "by": [
+            "file"
+          ],
+          "note": "A yearly reminder to check it"
+        }
+      ]
+    },
+    {
       "folder": "invoice-forge",
       "name": "Invoice Forge",
       "blurb": "Invoices and a PDF, no account, no monthly fee.",
@@ -4776,6 +6226,130 @@
             "file"
           ],
           "note": "The invoice"
+        }
+      ]
+    },
+    {
+      "folder": "keel",
+      "name": "Keel",
+      "blurb": "Sort 83 value cards down to the five that matter most.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "A finished sheet this page saved, with its sort inside"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The finished sheet, with the sort inside it"
+        }
+      ]
+    },
+    {
+      "folder": "kerf",
+      "name": "Kerf",
+      "blurb": "Cut lists for boards and plywood with the least waste.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "kerf.list",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "k1.",
+          "note": "A cut list"
+        },
+        {
+          "kind": "kerf.list",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A cut list saved as a file"
+        },
+        {
+          "kind": "table",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Parts as rows from a spreadsheet"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "kerf.list",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "k1.",
+          "note": "The list, to send"
+        },
+        {
+          "kind": "kerf.list",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "The list, saved as a file"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The cutting plan to print"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The shopping list, copied"
+        }
+      ]
+    },
+    {
+      "folder": "kindred",
+      "name": "Kindred",
+      "blurb": "Your family tree as a chart to print large and hang.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "gedcom",
+          "by": [
+            "file"
+          ],
+          "note": "A family tree saved as GEDCOM"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The chart, whole or in sheets to join"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The chart as a PNG"
         }
       ]
     },
@@ -5023,6 +6597,35 @@
       ]
     },
     {
+      "folder": "load",
+      "name": "Load",
+      "blurb": "See if it all fits in the van, and how to load it.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "load.list",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "l1.",
+          "note": "A list of things to load, and the van"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "load.list",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "l1.",
+          "note": "The list, to send"
+        }
+      ]
+    },
+    {
       "folder": "longhand",
       "name": "Longhand",
       "blurb": "Your handwriting as a font you can type in.",
@@ -5054,6 +6657,44 @@
           "note": "Blank sheets to write on"
         }
       ]
+    },
+    {
+      "folder": "lumen",
+      "name": "Lumen",
+      "blurb": "How bright each corner will be, before you fit the lights.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "lumen.plan",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "l1.",
+          "note": "A room, its lamps and the areas to light"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "lumen.plan",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "l1.",
+          "note": "The plan, to send"
+        }
+      ]
+    },
+    {
+      "folder": "mitre",
+      "name": "Mitre",
+      "blurb": "Saw settings for any corner, and how to hold each piece.",
+      "group": "home",
+      "listed": true,
+      "takes": [],
+      "gives": []
     },
     {
       "folder": "motif",
@@ -5338,6 +6979,15 @@
       ]
     },
     {
+      "folder": "peppercorn",
+      "name": "Peppercorn",
+      "blurb": "The solar system at true scale, along your own street.",
+      "group": "home",
+      "listed": true,
+      "takes": [],
+      "gives": []
+    },
+    {
       "folder": "phrasebook",
       "name": "Phrasebook",
       "blurb": "Talk across a language with no signal. Nothing uploaded.",
@@ -5382,6 +7032,35 @@
       "gives": []
     },
     {
+      "folder": "pivot",
+      "name": "Pivot",
+      "blurb": "Will it go in? See the move before the sofa arrives.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "pivot.sizes",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "p1.",
+          "note": "The sizes of a thing and the places it must go"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pivot.sizes",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "p1.",
+          "note": "The sizes, to send"
+        }
+      ]
+    },
+    {
       "folder": "plan-b",
       "name": "Plan B",
       "blurb": "Your trip on one folded sheet, for when the phone is gone.",
@@ -5405,6 +7084,49 @@
           ],
           "v": 1,
           "note": "The trip, to open again"
+        }
+      ]
+    },
+    {
+      "folder": "pop-up",
+      "name": "Pop-Up",
+      "blurb": "A card that stands up when it opens, cut from one sheet.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "pop-up.card",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1.",
+          "note": "A card: its words, paper and cut"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A picture for the front"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pop-up.card",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1.",
+          "note": "The card, to send"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The cutting sheet, as a drawing"
         }
       ]
     },
@@ -5711,6 +7433,111 @@
       "gives": []
     },
     {
+      "folder": "rota",
+      "name": "Rota",
+      "blurb": "Share out a group's jobs fairly, with a count by each name.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "rota.group",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "r1.",
+          "note": "A group's jobs and who does them"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "rota.group",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "r1.",
+          "note": "The group, to send"
+        },
+        {
+          "kind": "calendar",
+          "by": [
+            "file"
+          ],
+          "note": "One person's jobs, as .ics"
+        }
+      ]
+    },
+    {
+      "folder": "rote",
+      "name": "Rote",
+      "blurb": "Flashcards that schedule themselves. No account, no fee.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "rote.deck",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "r1",
+          "note": "A deck of cards, with none of the learner's marks"
+        },
+        {
+          "kind": "rote.deck",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A deck saved as a file"
+        },
+        {
+          "kind": "rote.backup",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A backup of every deck and answer"
+        },
+        {
+          "kind": "table",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Cards as rows, or lines with a separator"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "rote.deck",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "r1",
+          "note": "The deck, to send"
+        },
+        {
+          "kind": "rote.deck",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "The deck, saved or shared as a file"
+        },
+        {
+          "kind": "rote.backup",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A backup of every deck and answer"
+        }
+      ]
+    },
+    {
       "folder": "round",
       "name": "Round",
       "blurb": "Sing a line once and hear yourself as a choir of four.",
@@ -5804,6 +7631,35 @@
       ]
     },
     {
+      "folder": "sag",
+      "name": "Sag",
+      "blurb": "See how far a shelf will bow, and what would stop it.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "sag.shelf",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "A shelf: its board, span and load"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "sag.shelf",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "The shelf, to send"
+        }
+      ]
+    },
+    {
       "folder": "sampler",
       "name": "Sampler",
       "blurb": "A photo into a cross-stitch pattern in DMC threads.",
@@ -5852,6 +7708,48 @@
       ]
     },
     {
+      "folder": "seating",
+      "name": "Seating",
+      "blurb": "Seating charts with rules, auto-seat and place cards.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "seating.chart",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A seating chart saved as a file"
+        },
+        {
+          "kind": "table",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Guests as rows from a spreadsheet"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "seating.chart",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "The chart, saved as a file"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The chart or place cards to print"
+        }
+      ]
+    },
+    {
       "folder": "second-draft",
       "name": "Second Draft",
       "blurb": "Two versions compared word by word. Nothing uploaded.",
@@ -5895,6 +7793,35 @@
             "file"
           ],
           "note": "The comparison, as tracked changes"
+        }
+      ]
+    },
+    {
+      "folder": "setter",
+      "name": "Setter",
+      "blurb": "Lay out tiles on a floor or wall and see every cut.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "setter.plan",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "A floor or wall, its tiles and layout"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "setter.plan",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "The plan, to send"
         }
       ]
     },
@@ -6099,6 +8026,23 @@
           "note": "Cut lines for the crystal"
         }
       ]
+    },
+    {
+      "folder": "slow-look",
+      "name": "Slow Look",
+      "blurb": "Ten quiet minutes with one painting, led part by part.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "Your own picture to look at"
+        }
+      ],
+      "gives": []
     },
     {
       "folder": "snowball",
@@ -6316,6 +8260,103 @@
       ]
     },
     {
+      "folder": "steward",
+      "name": "Steward",
+      "blurb": "Home upkeep, on the calendar you already use.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "steward.plan",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "A home upkeep plan"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "steward.plan",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "The plan, to send"
+        },
+        {
+          "kind": "calendar",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The jobs as calendar events, saved or copied"
+        }
+      ]
+    },
+    {
+      "folder": "stillness",
+      "name": "Stillness",
+      "blurb": "Zen music, meditations, sleep and a gentle wake-up.",
+      "group": "home",
+      "listed": true,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "A mix of sounds, as an MP3 that loops"
+        }
+      ]
+    },
+    {
+      "folder": "story-stick",
+      "name": "Story Stick",
+      "blurb": "Equal gaps for pictures and balusters, on a tape to print.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "story-stick.job",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "j1.",
+          "note": "A job: its kind, units and measures"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "story-stick.job",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "j1.",
+          "note": "The job, to send"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The tape to print"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The marks, copied as words"
+        }
+      ]
+    },
+    {
       "folder": "strung",
       "name": "Strung",
       "blurb": "A photo as string art: one thread, every nail in order.",
@@ -6452,6 +8493,142 @@
       ]
     },
     {
+      "folder": "suntrap",
+      "name": "Suntrap",
+      "blurb": "Colour a garden plan by hours of sun, any day of the year.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "suntrap.plan",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "A garden plan: its place, edges and beds"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "suntrap.plan",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "The plan, to send"
+        }
+      ]
+    },
+    {
+      "folder": "swatch",
+      "name": "Swatch",
+      "blurb": "A thing's colour from a photo, using white paper in it.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste",
+            "device"
+          ],
+          "note": "A photo with white paper in it, or the camera"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The colours of a room as a PNG"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "A colour's code, copied"
+        },
+        {
+          "kind": "pigment.colour",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "c1.",
+          "note": "One colour, to mix in Pigment"
+        },
+        {
+          "kind": "topcoat.colour",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "c1.",
+          "note": "One colour, to see on a wall in Topcoat"
+        },
+        {
+          "kind": "gamut.palette",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "g1.",
+          "note": "One colour, to make scales in Gamut"
+        }
+      ]
+    },
+    {
+      "folder": "swell",
+      "name": "Swell",
+      "blurb": "Your own breath as the sea.",
+      "group": "home",
+      "listed": true,
+      "takes": [],
+      "gives": []
+    },
+    {
+      "folder": "tada",
+      "name": "Ta-da",
+      "blurb": "Kids snap their chores; photos clear in an hour.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "tada.chart",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "v=1",
+          "note": "A chore chart: the child's and parent's names and the chores"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "A photo of a chore, from the camera"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "tada.chart",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "v=1",
+          "note": "The chart, to send"
+        }
+      ]
+    },
+    {
       "folder": "take",
       "name": "Take",
       "blurb": "Record your screen and webcam. No account, no time cap.",
@@ -6512,6 +8689,41 @@
             "file"
           ],
           "note": "A year's photos from that date"
+        }
+      ]
+    },
+    {
+      "folder": "topcoat",
+      "name": "Topcoat",
+      "blurb": "See a paint colour on your own wall before you buy the tin.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "topcoat.colour",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "c1.",
+          "note": "One colour to try on the wall"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A photo of the wall"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The colours tried, as a picture to keep or share"
         }
       ]
     },
@@ -6656,6 +8868,76 @@
             "file"
           ],
           "note": "One repeat of the cloth"
+        }
+      ]
+    },
+    {
+      "folder": "unfold",
+      "name": "Unfold",
+      "blurb": "Any solid, laid flat to print, cut, fold and glue.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "stl",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A solid to unfold"
+        },
+        {
+          "kind": "obj",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A solid to unfold"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Photos or a pattern for the faces"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "A pattern for the faces"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The pieces to print"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The pieces to cut"
+        },
+        {
+          "kind": "dxf",
+          "by": [
+            "file"
+          ],
+          "note": "The pieces for a cutting machine"
+        },
+        {
+          "kind": "zip",
+          "by": [
+            "file"
+          ],
+          "note": "The cutting files, together"
         }
       ]
     },
@@ -6943,6 +9225,35 @@
       ]
     },
     {
+      "folder": "weigh",
+      "name": "Weigh",
+      "blurb": "Lay out a hard choice and see what it turns on.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "weigh.choice",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "w1.",
+          "note": "A choice: its options, criteria and people"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "weigh.choice",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "w1.",
+          "note": "The choice, to send"
+        }
+      ]
+    },
+    {
       "folder": "window-seat",
       "name": "Window Seat",
       "blurb": "Which side of the plane gets the sunset.",
@@ -6972,6 +9283,31 @@
       ]
     },
     {
+      "folder": "winnow",
+      "name": "Winnow",
+      "blurb": "Everything on your mind, sorted into themes on this device.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "A list, one thing a line"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The themes as an outline, copied"
+        }
+      ]
+    },
+    {
       "folder": "woodshed",
       "name": "Woodshed",
       "blurb": "Slow it down, loop it, change its key. Nothing uploaded.",
@@ -6995,6 +9331,64 @@
           "note": "The recording, slowed or in a new key"
         }
       ]
+    },
+    {
+      "folder": "yardstick",
+      "name": "Yardstick",
+      "blurb": "Measure a wall from one photo with a sheet of paper in it.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste",
+            "device"
+          ],
+          "note": "A photo of a wall with paper in it, or the camera"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The measured wall to print"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The measured wall as a PNG, or the photo"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The measures, copied as words"
+        }
+      ]
+    },
+    {
+      "folder": "zenith",
+      "name": "Zenith",
+      "blurb": "The night sky through your phone.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "video",
+          "by": [
+            "device"
+          ],
+          "note": "The camera, to lay the sky over it"
+        }
+      ],
+      "gives": []
     }
   ],
   "none": [
@@ -7019,14 +9413,6 @@
       "name": "By Eye"
     },
     {
-      "folder": "cam",
-      "name": "Cam"
-    },
-    {
-      "folder": "chime",
-      "name": "Chime"
-    },
-    {
       "folder": "clutch",
       "name": "Clutch"
     },
@@ -7037,18 +9423,6 @@
     {
       "folder": "crosstalk",
       "name": "Crosstalk"
-    },
-    {
-      "folder": "dew-point",
-      "name": "Dew Point"
-    },
-    {
-      "folder": "dish-up",
-      "name": "Dish Up"
-    },
-    {
-      "folder": "drop",
-      "name": "Drop"
     },
     {
       "folder": "dye-lot",
@@ -7067,10 +9441,6 @@
       "name": "Eggsponential"
     },
     {
-      "folder": "either-or",
-      "name": "Either Or"
-    },
-    {
       "folder": "elbow-room",
       "name": "Elbow Room"
     },
@@ -7083,64 +9453,16 @@
       "name": "Farmula 1"
     },
     {
-      "folder": "footprints",
-      "name": "Footprints"
-    },
-    {
       "folder": "forage",
       "name": "Forage"
-    },
-    {
-      "folder": "from-here",
-      "name": "From Here"
-    },
-    {
-      "folder": "fulcrum",
-      "name": "Fulcrum"
-    },
-    {
-      "folder": "gnomon",
-      "name": "Gnomon"
     },
     {
       "folder": "graphle",
       "name": "Graphle"
     },
     {
-      "folder": "heat-loss",
-      "name": "Heat Loss"
-    },
-    {
-      "folder": "hindsight",
-      "name": "Hindsight"
-    },
-    {
-      "folder": "homing",
-      "name": "Homing"
-    },
-    {
       "folder": "hunt",
       "name": "Hunt"
-    },
-    {
-      "folder": "hush",
-      "name": "Hush"
-    },
-    {
-      "folder": "in-case",
-      "name": "In Case"
-    },
-    {
-      "folder": "keel",
-      "name": "Keel"
-    },
-    {
-      "folder": "kerf",
-      "name": "Kerf"
-    },
-    {
-      "folder": "kindred",
-      "name": "Kindred"
     },
     {
       "folder": "lark",
@@ -7155,24 +9477,12 @@
       "name": "Linkage"
     },
     {
-      "folder": "load",
-      "name": "Load"
-    },
-    {
       "folder": "long-odds",
       "name": "Long Odds"
     },
     {
       "folder": "look",
       "name": "Look"
-    },
-    {
-      "folder": "lumen",
-      "name": "Lumen"
-    },
-    {
-      "folder": "mitre",
-      "name": "Mitre"
     },
     {
       "folder": "murmuration",
@@ -7191,18 +9501,6 @@
       "name": "Oxbow"
     },
     {
-      "folder": "peppercorn",
-      "name": "Peppercorn"
-    },
-    {
-      "folder": "pivot",
-      "name": "Pivot"
-    },
-    {
-      "folder": "pop-up",
-      "name": "Pop-Up"
-    },
-    {
       "folder": "pulse",
       "name": "Pulse"
     },
@@ -7217,26 +9515,6 @@
     {
       "folder": "ripple",
       "name": "Ripple"
-    },
-    {
-      "folder": "rota",
-      "name": "Rota"
-    },
-    {
-      "folder": "rote",
-      "name": "Rote"
-    },
-    {
-      "folder": "sag",
-      "name": "Sag"
-    },
-    {
-      "folder": "seating",
-      "name": "Seating"
-    },
-    {
-      "folder": "setter",
-      "name": "Setter"
     },
     {
       "folder": "shibori",
@@ -7255,10 +9533,6 @@
       "name": "Slipstream"
     },
     {
-      "folder": "slow-look",
-      "name": "Slow Look"
-    },
-    {
       "folder": "sounding",
       "name": "Sounding"
     },
@@ -7269,34 +9543,6 @@
     {
       "folder": "stepping-stones",
       "name": "Stepping Stones"
-    },
-    {
-      "folder": "steward",
-      "name": "Steward"
-    },
-    {
-      "folder": "stillness",
-      "name": "Stillness"
-    },
-    {
-      "folder": "story-stick",
-      "name": "Story Stick"
-    },
-    {
-      "folder": "suntrap",
-      "name": "Suntrap"
-    },
-    {
-      "folder": "swatch",
-      "name": "Swatch"
-    },
-    {
-      "folder": "swell",
-      "name": "Swell"
-    },
-    {
-      "folder": "tada",
-      "name": "Ta-da"
     },
     {
       "folder": "tailback",
@@ -7315,10 +9561,6 @@
       "name": "Tip Screen"
     },
     {
-      "folder": "topcoat",
-      "name": "Topcoat"
-    },
-    {
       "folder": "truss",
       "name": "Truss"
     },
@@ -7331,28 +9573,8 @@
       "name": "Underscore"
     },
     {
-      "folder": "unfold",
-      "name": "Unfold"
-    },
-    {
       "folder": "unison",
       "name": "Unison"
-    },
-    {
-      "folder": "weigh",
-      "name": "Weigh"
-    },
-    {
-      "folder": "winnow",
-      "name": "Winnow"
-    },
-    {
-      "folder": "yardstick",
-      "name": "Yardstick"
-    },
-    {
-      "folder": "zenith",
-      "name": "Zenith"
     }
   ]
 }
