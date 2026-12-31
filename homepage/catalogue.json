@@ -78,6 +78,12 @@
           ]
         },
         {
+          "folder": "hunt",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "imprint",
           "by": [
             "file"
@@ -127,6 +133,12 @@
         },
         {
           "folder": "linchpin",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "long-odds",
           "by": [
             "file"
           ]
@@ -192,6 +204,18 @@
           ]
         },
         {
+          "folder": "shibori",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "sidelong",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "signet",
           "by": [
             "file"
@@ -199,6 +223,12 @@
         },
         {
           "folder": "stare",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "stencil",
           "by": [
             "file"
           ]
@@ -217,6 +247,12 @@
         },
         {
           "folder": "trace",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "tunnel-book",
           "by": [
             "file"
           ]
@@ -351,6 +387,18 @@
       "gives": [
         {
           "folder": "best-fit",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "birds-arent-real",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "blind-spot",
           "by": [
             "file"
           ]
@@ -509,7 +557,19 @@
           ]
         },
         {
+          "folder": "oxbow",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "passport-photo",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "relay",
           "by": [
             "file"
           ]
@@ -522,6 +582,12 @@
         },
         {
           "folder": "replay",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "shibori",
           "by": [
             "file"
           ]
@@ -540,6 +606,12 @@
         },
         {
           "folder": "sixfold",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "slipstream",
           "by": [
             "file"
           ]
@@ -576,6 +648,18 @@
         },
         {
           "folder": "this-day",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "tinge",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "tip-screen",
           "by": [
             "file"
           ]
@@ -639,7 +723,21 @@
           ]
         },
         {
+          "folder": "by-eye",
+          "by": [
+            "file",
+            "device"
+          ]
+        },
+        {
           "folder": "by-numbers",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "contour",
           "by": [
             "file",
             "paste"
@@ -836,9 +934,22 @@
           ]
         },
         {
+          "folder": "sidelong",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "signet",
           "by": [
             "file"
+          ]
+        },
+        {
+          "folder": "slipstream",
+          "by": [
+            "file",
+            "paste"
           ]
         },
         {
@@ -849,6 +960,13 @@
         },
         {
           "folder": "stare",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "stencil",
           "by": [
             "file",
             "paste"
@@ -891,6 +1009,13 @@
         },
         {
           "folder": "trace",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "tunnel-book",
           "by": [
             "file",
             "paste"
@@ -1004,6 +1129,12 @@
           ]
         },
         {
+          "folder": "linkage",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "motif",
           "by": [
             "file"
@@ -1023,6 +1154,12 @@
         },
         {
           "folder": "steady",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "stencil",
           "by": [
             "file"
           ]
@@ -1117,6 +1254,12 @@
         },
         {
           "folder": "echo-chamber",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "ether",
           "by": [
             "file"
           ]
@@ -1350,6 +1493,12 @@
           ]
         },
         {
+          "folder": "lark",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "replay",
           "by": [
             "file"
@@ -1357,6 +1506,12 @@
         },
         {
           "folder": "singalong",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "slipstream",
           "by": [
             "file"
           ]
@@ -1372,9 +1527,21 @@
           "by": [
             "file"
           ]
+        },
+        {
+          "folder": "underscore",
+          "by": [
+            "file"
+          ]
         }
       ],
       "takes": [
+        {
+          "folder": "blind-spot",
+          "by": [
+            "device"
+          ]
+        },
         {
           "folder": "booth",
           "by": [
@@ -1415,6 +1582,12 @@
           ]
         },
         {
+          "folder": "ether",
+          "by": [
+            "device"
+          ]
+        },
+        {
           "folder": "flipbook",
           "by": [
             "file"
@@ -1427,6 +1600,12 @@
           ]
         },
         {
+          "folder": "lark",
+          "by": [
+            "device"
+          ]
+        },
+        {
           "folder": "page-turn",
           "by": [
             "device"
@@ -1434,6 +1613,12 @@
         },
         {
           "folder": "prism",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "pulse",
           "by": [
             "device"
           ]
@@ -1502,6 +1687,12 @@
           ]
         },
         {
+          "folder": "birds-arent-real",
+          "by": [
+            "paste"
+          ]
+        },
+        {
           "folder": "blueline",
           "by": [
             "file",
@@ -1510,6 +1701,24 @@
         },
         {
           "folder": "chance",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "clutch",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "dye-lot",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "egg-drop",
           "by": [
             "paste"
           ]
@@ -1528,6 +1737,12 @@
         },
         {
           "folder": "gamut",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "graphle",
           "by": [
             "paste"
           ]
@@ -1564,13 +1779,31 @@
           ]
         },
         {
+          "folder": "next-word",
+          "by": [
+            "paste"
+          ]
+        },
+        {
           "folder": "sampler",
           "by": [
             "paste"
           ]
         },
         {
+          "folder": "sounding",
+          "by": [
+            "paste"
+          ]
+        },
+        {
           "folder": "steady",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "stepping-stones",
           "by": [
             "paste"
           ]
@@ -1595,6 +1828,12 @@
         },
         {
           "folder": "swatch",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "truss",
           "by": [
             "paste"
           ]
@@ -1626,6 +1865,12 @@
         }
       ],
       "takes": [
+        {
+          "folder": "across",
+          "by": [
+            "paste"
+          ]
+        },
         {
           "folder": "aloud",
           "by": [
@@ -1712,6 +1957,13 @@
         },
         {
           "folder": "linchpin",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "next-word",
           "by": [
             "file",
             "paste"
@@ -2375,6 +2627,12 @@
       ],
       "gives": [
         {
+          "folder": "stencil",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "trace",
           "by": [
             "file"
@@ -2480,6 +2738,28 @@
     }
   ],
   "records": [
+    {
+      "kind": "across.puzzle",
+      "owner": "across",
+      "v": 1,
+      "prefix": "1.",
+      "writers": [
+        {
+          "folder": "across",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "across",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
     {
       "kind": "backbeat.beat",
       "owner": "backbeat",
@@ -2620,6 +2900,28 @@
       ]
     },
     {
+      "kind": "contour.game",
+      "owner": "contour",
+      "v": 1,
+      "prefix": "game=",
+      "writers": [
+        {
+          "folder": "contour",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "contour",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "contrail.trip",
       "owner": "contrail",
       "v": 1,
@@ -2725,6 +3027,28 @@
       "readers": [
         {
           "folder": "echo-chamber",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "egg-drop.build",
+      "owner": "egg-drop",
+      "v": 1,
+      "prefix": "c1",
+      "writers": [
+        {
+          "folder": "egg-drop",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "egg-drop",
           "by": [
             "link"
           ]
@@ -2901,6 +3225,28 @@
       "readers": [
         {
           "folder": "footprints",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "forage.run",
+      "owner": "forage",
+      "v": 1,
+      "prefix": "f1.",
+      "writers": [
+        {
+          "folder": "forage",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "forage",
           "by": [
             "link"
           ]
@@ -3112,6 +3458,50 @@
       ]
     },
     {
+      "kind": "hunt.card",
+      "owner": "hunt",
+      "v": 1,
+      "prefix": "0028",
+      "writers": [
+        {
+          "folder": "hunt",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "hunt",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "hunt.hunt",
+      "owner": "hunt",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "hunt",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "hunt",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "imprint.paperback",
       "owner": "imprint",
       "v": 1,
@@ -3214,6 +3604,50 @@
       ]
     },
     {
+      "kind": "lark.lark",
+      "owner": "lark",
+      "v": 1,
+      "prefix": "l1.",
+      "writers": [
+        {
+          "folder": "lark",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "lark",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lens.bench",
+      "owner": "lens",
+      "v": 1,
+      "prefix": "b1",
+      "writers": [
+        {
+          "folder": "lens",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "lens",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "likewise.world",
       "owner": "likewise",
       "v": 1,
@@ -3258,6 +3692,28 @@
       ]
     },
     {
+      "kind": "linkage.machine",
+      "owner": "linkage",
+      "v": 1,
+      "prefix": "m1",
+      "writers": [
+        {
+          "folder": "linkage",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "linkage",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "load.list",
       "owner": "load",
       "v": 1,
@@ -3278,6 +3734,21 @@
           ]
         }
       ]
+    },
+    {
+      "kind": "look.looks",
+      "owner": "look",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "look",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": []
     },
     {
       "kind": "lumen.plan",
@@ -3370,6 +3841,28 @@
       ]
     },
     {
+      "kind": "oxbow.river",
+      "owner": "oxbow",
+      "v": 1,
+      "prefix": "river=",
+      "writers": [
+        {
+          "folder": "oxbow",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "oxbow",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "pendulum.set",
       "owner": "pendulum",
       "v": 1,
@@ -3420,6 +3913,12 @@
       "prefix": "p1.",
       "writers": [
         {
+          "folder": "by-eye",
+          "by": [
+            "link"
+          ]
+        },
+        {
           "folder": "pivot",
           "by": [
             "link"
@@ -3427,6 +3926,12 @@
         }
       ],
       "readers": [
+        {
+          "folder": "by-eye",
+          "by": [
+            "link"
+          ]
+        },
         {
           "folder": "pivot",
           "by": [
@@ -3497,6 +4002,72 @@
           "folder": "punchcard",
           "by": [
             "file"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "relay.chain",
+      "owner": "relay",
+      "v": 1,
+      "prefix": "r1",
+      "writers": [
+        {
+          "folder": "relay",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "relay",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "ripple.piece",
+      "owner": "ripple",
+      "v": 1,
+      "prefix": "q=",
+      "writers": [
+        {
+          "folder": "ripple",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "ripple",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "ripple.tank",
+      "owner": "ripple",
+      "v": 1,
+      "prefix": "t=",
+      "writers": [
+        {
+          "folder": "ripple",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "ripple",
+          "by": [
+            "link"
           ]
         }
       ]
@@ -3704,6 +4275,28 @@
       ]
     },
     {
+      "kind": "shibori.cloth",
+      "owner": "shibori",
+      "v": 1,
+      "prefix": "s1.",
+      "writers": [
+        {
+          "folder": "shibori",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "shibori",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "sixfold.crystal",
       "owner": "sixfold",
       "v": 1,
@@ -3719,6 +4312,28 @@
       "readers": [
         {
           "folder": "sixfold",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "slipstream.shape",
+      "owner": "slipstream",
+      "v": 1,
+      "prefix": "s1.",
+      "writers": [
+        {
+          "folder": "slipstream",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "slipstream",
           "by": [
             "link"
           ]
@@ -3948,6 +4563,72 @@
       ]
     },
     {
+      "kind": "tailback.run",
+      "owner": "tailback",
+      "v": 1,
+      "prefix": "t1.",
+      "writers": [
+        {
+          "folder": "tailback",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "tailback",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tinge.letters",
+      "owner": "tinge",
+      "v": 1,
+      "prefix": "t1.",
+      "writers": [
+        {
+          "folder": "tinge",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "tinge",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tip-screen.screen",
+      "owner": "tip-screen",
+      "v": 1,
+      "prefix": "t1.",
+      "writers": [
+        {
+          "folder": "tip-screen",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "tip-screen",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "topcoat.colour",
       "owner": "topcoat",
       "v": 1,
@@ -3970,6 +4651,28 @@
       ]
     },
     {
+      "kind": "truss.bridge",
+      "owner": "truss",
+      "v": 1,
+      "prefix": "t1",
+      "writers": [
+        {
+          "folder": "truss",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "truss",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "twill.cloth",
       "owner": "twill",
       "v": 1,
@@ -3985,6 +4688,50 @@
       "readers": [
         {
           "folder": "twill",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "underscore.film",
+      "owner": "underscore",
+      "v": 1,
+      "prefix": "u1.",
+      "writers": [
+        {
+          "folder": "underscore",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "underscore",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "unison.evening",
+      "owner": "unison",
+      "v": 1,
+      "prefix": "u1.",
+      "writers": [
+        {
+          "folder": "unison",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "unison",
           "by": [
             "link"
           ]
@@ -4059,6 +4806,42 @@
     }
   ],
   "pages": [
+    {
+      "folder": "across",
+      "name": "Across",
+      "blurb": "A crossword from your own words, to print or send.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "across.puzzle",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1.",
+          "note": "A crossword: words and clues"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "A list of words and clues"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "across.puzzle",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "1.",
+          "note": "A crossword: words and clues, to send"
+        }
+      ]
+    },
     {
       "folder": "aloud",
       "name": "Aloud",
@@ -4261,6 +5044,15 @@
       ]
     },
     {
+      "folder": "binary-clock",
+      "name": "Binary Clock",
+      "blurb": "Tells the time in binary, lit like old Edison bulbs.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": []
+    },
+    {
       "folder": "binder",
       "name": "Binder",
       "blurb": "Merge, split, reorder and rotate PDFs. Nothing uploaded.",
@@ -4289,6 +5081,55 @@
             "file"
           ],
           "note": "A split into more than one part"
+        }
+      ]
+    },
+    {
+      "folder": "birds-arent-real",
+      "name": "Birds Aren't Real",
+      "blurb": "Spy on the park. Act like a pigeon, or be found out.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The report as a picture"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The report, copied"
+        }
+      ]
+    },
+    {
+      "folder": "blind-spot",
+      "name": "Blind Spot",
+      "blurb": "Map the hole in each eye, then four more gaps in sight.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "video",
+          "by": [
+            "device"
+          ],
+          "note": "The camera, for a late mirror"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A sheet of your results"
         }
       ]
     },
@@ -4466,6 +5307,43 @@
           "v": 1,
           "prefix": "n1.",
           "note": "The tune, to open in Music Box"
+        }
+      ]
+    },
+    {
+      "folder": "by-eye",
+      "name": "By Eye",
+      "blurb": "Photograph the sofa and the way in, then see the move.",
+      "group": "home",
+      "listed": false,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "Photos of the thing and the way in"
+        },
+        {
+          "kind": "pivot.sizes",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "p1.",
+          "note": "Sizes from Pivot's link"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pivot.sizes",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "p1.",
+          "note": "The sizes, as Pivot's link"
         }
       ]
     },
@@ -4815,6 +5693,60 @@
       ]
     },
     {
+      "folder": "clutch",
+      "name": "Clutch",
+      "blurb": "One egg puzzle a day, the same for everyone.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The day's result, copied"
+        }
+      ]
+    },
+    {
+      "folder": "contour",
+      "name": "Contour",
+      "blurb": "Draw a map's lines and see the hill they make.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "contour.game",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "game=",
+          "note": "A round of the map game"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A photo of ground to read"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "contour.game",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "game=",
+          "note": "A round of the map game, to send"
+        }
+      ]
+    },
+    {
       "folder": "contrail",
       "name": "Contrail",
       "blurb": "Your trip as a moving line on a globe.",
@@ -4858,6 +5790,15 @@
           "note": "The trip as a film"
         }
       ]
+    },
+    {
+      "folder": "crosstalk",
+      "name": "Crosstalk",
+      "blurb": "Illusions where one sense fools another.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": []
     },
     {
       "folder": "cutout",
@@ -5009,6 +5950,23 @@
       ]
     },
     {
+      "folder": "dye-lot",
+      "name": "Dye Lot",
+      "blurb": "Five colours a day. Look, then mix each one from memory.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The day's result, copied"
+        }
+      ]
+    },
+    {
       "folder": "echo-chamber",
       "name": "Echo Chamber",
       "blurb": "Draw a room. Clap. Hear it answer.",
@@ -5071,6 +6029,60 @@
       ]
     },
     {
+      "folder": "egg-drop",
+      "name": "Egg Drop",
+      "blurb": "Build a contraption, drop an egg, keep it whole.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "egg-drop.build",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "c1",
+          "note": "A contraption"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "egg-drop.build",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "c1",
+          "note": "A contraption, to send"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The day's result, copied"
+        }
+      ]
+    },
+    {
+      "folder": "eggmarket",
+      "name": "Eggmarket",
+      "blurb": "Buy low, sell high, dodge the egg bust.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": []
+    },
+    {
+      "folder": "eggsponential",
+      "name": "Eggsponential",
+      "blurb": "An infinite egg clicker with very happy hens.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": []
+    },
+    {
       "folder": "either-or",
       "name": "Either Or",
       "blurb": "Rank anything, two at a time.",
@@ -5105,6 +6117,15 @@
           "note": "The list, to send"
         }
       ]
+    },
+    {
+      "folder": "elbow-room",
+      "name": "Elbow Room",
+      "blurb": "Arrange a room and see where the way through is too narrow.",
+      "group": "home",
+      "listed": false,
+      "takes": [],
+      "gives": []
     },
     {
       "folder": "endpaper",
@@ -5262,6 +6283,31 @@
       ]
     },
     {
+      "folder": "ether",
+      "name": "Ether",
+      "blurb": "Play the air: one hand for the note, one for loudness.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "video",
+          "by": [
+            "device"
+          ],
+          "note": "The camera, to follow your hands"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "A take as WAV"
+        }
+      ]
+    },
+    {
       "folder": "fair-share",
       "name": "Fair Share",
       "blurb": "Split the rent so nobody would rather swap rooms.",
@@ -5323,6 +6369,15 @@
           "note": "A housemate's answer code, to send back"
         }
       ]
+    },
+    {
+      "folder": "farmula1",
+      "name": "Farmula 1",
+      "blurb": "Pick a team, pick your tyres, race ten laps.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": []
     },
     {
       "folder": "favicon-kit",
@@ -5562,6 +6617,35 @@
             "file"
           ],
           "note": "The map as a poster to print"
+        }
+      ]
+    },
+    {
+      "folder": "forage",
+      "name": "Forage",
+      "blurb": "A slime mould with no brain draws a railway.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "forage.run",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "f1.",
+          "note": "A mould's map and run"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "forage.run",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "f1.",
+          "note": "A mould's map and run, to send"
         }
       ]
     },
@@ -5862,6 +6946,23 @@
       ]
     },
     {
+      "folder": "graphle",
+      "name": "Graphle",
+      "blurb": "One graph a day. Guess the equation that draws it.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The day's result, copied"
+        }
+      ]
+    },
+    {
       "folder": "gridline",
       "name": "Gridline",
       "blurb": "A clean chart from a pasted table, as SVG or PNG.",
@@ -6093,6 +7194,58 @@
             "file"
           ],
           "note": "The painting"
+        }
+      ]
+    },
+    {
+      "folder": "hunt",
+      "name": "Hunt",
+      "blurb": "Treasure hunt cards that open with the last answer.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "hunt.card",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "0028",
+          "note": "One clue card"
+        },
+        {
+          "kind": "hunt.hunt",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A saved hunt"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "hunt.card",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "0028",
+          "note": "One clue card, to send"
+        },
+        {
+          "kind": "hunt.hunt",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "The hunt, to open again"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The cards to print"
         }
       ]
     },
@@ -6444,6 +7597,49 @@
       ]
     },
     {
+      "folder": "lark",
+      "name": "Lark",
+      "blurb": "Set your group a Lark to record and send back.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "lark.lark",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "l1.",
+          "note": "A Lark"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "device"
+          ],
+          "note": "The camera and microphone, to record"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "lark.lark",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "l1.",
+          "note": "A Lark, to send"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "A recorded take"
+        }
+      ]
+    },
+    {
       "folder": "legible",
       "name": "Legible",
       "blurb": "Make a scanned PDF searchable. Nothing uploaded.",
@@ -6485,6 +7681,35 @@
           "by": [
             "file"
           ]
+        }
+      ]
+    },
+    {
+      "folder": "lens",
+      "name": "Lens",
+      "blurb": "Set out lenses and mirrors, and see where light meets.",
+      "group": "games",
+      "listed": false,
+      "takes": [
+        {
+          "kind": "lens.bench",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "b1",
+          "note": "A bench of lenses and mirrors"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "lens.bench",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "b1",
+          "note": "A bench of lenses and mirrors, to send"
         }
       ]
     },
@@ -6597,6 +7822,42 @@
       ]
     },
     {
+      "folder": "linkage",
+      "name": "Linkage",
+      "blurb": "Pin bars together, turn the crank, watch the pen draw.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "linkage.machine",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "m1",
+          "note": "A linkage"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "linkage.machine",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "m1",
+          "note": "A linkage, to send"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "What the pens draw"
+        }
+      ]
+    },
+    {
       "folder": "load",
       "name": "Load",
       "blurb": "See if it all fits in the van, and how to load it.",
@@ -6622,6 +7883,23 @@
           "v": 1,
           "prefix": "l1.",
           "note": "The list, to send"
+        }
+      ]
+    },
+    {
+      "folder": "long-odds",
+      "name": "Long Odds",
+      "blurb": "Six bets on chance your gut gets wrong. Play, then see why.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "Sheets to print"
         }
       ]
     },
@@ -6655,6 +7933,24 @@
             "file"
           ],
           "note": "Blank sheets to write on"
+        }
+      ]
+    },
+    {
+      "folder": "look",
+      "name": "Look",
+      "blurb": "The colours, faces and corners every page can wear.",
+      "group": null,
+      "listed": false,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "look.looks",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "looks.js, as the panel saves it"
         }
       ]
     },
@@ -6750,6 +8046,15 @@
       ]
     },
     {
+      "folder": "murmuration",
+      "name": "Murmuration",
+      "blurb": "A sky of starlings that wheel together. Send in a hawk.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": []
+    },
+    {
       "folder": "music-box",
       "name": "Music Box",
       "blurb": "Punch a tune for a paper-strip music box and hear it first.",
@@ -6836,6 +8141,32 @@
       ]
     },
     {
+      "folder": "next-word",
+      "name": "Next Word",
+      "blurb": "A tiny writing machine that shows how it picks each word.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "text",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Writing for the machine to learn"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The machine's writing, copied"
+        }
+      ]
+    },
+    {
       "folder": "night-of",
       "name": "Night Of",
       "blurb": "The sky over any place on any night, drawn as a print.",
@@ -6884,6 +8215,15 @@
       "gives": []
     },
     {
+      "folder": "orbit",
+      "name": "Orbit",
+      "blurb": "Throw a moon: too slow it falls, too fast it is gone.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": []
+    },
+    {
       "folder": "own-voice",
       "name": "Own Voice",
       "blurb": "Tune your recorded voice to the one you hear inside.",
@@ -6899,6 +8239,42 @@
         }
       ],
       "gives": []
+    },
+    {
+      "folder": "oxbow",
+      "name": "Oxbow",
+      "blurb": "Grow a river and watch it refuse to run straight.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "oxbow.river",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "river=",
+          "note": "A river, by its seed"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "oxbow.river",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "river=",
+          "note": "A river, by its seed, to send"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The river as a PNG"
+        }
+      ]
     },
     {
       "folder": "page-turn",
@@ -7187,6 +8563,23 @@
       "gives": []
     },
     {
+      "folder": "pulse",
+      "name": "Pulse",
+      "blurb": "Hear, see and feel your own heartbeat.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "video",
+          "by": [
+            "device"
+          ],
+          "note": "The camera, under a fingertip"
+        }
+      ],
+      "gives": []
+    },
+    {
       "folder": "punchcard",
       "name": "Punchcard",
       "blurb": "Track time by client, then invoice it. No account.",
@@ -7227,6 +8620,15 @@
           "note": "A client's time not yet invoiced, to open in Invoice Forge"
         }
       ]
+    },
+    {
+      "folder": "rattle",
+      "name": "Rattle",
+      "blurb": "Tilt your phone, and hear and feel what is inside.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": []
     },
     {
       "folder": "receipts",
@@ -7358,6 +8760,42 @@
       ]
     },
     {
+      "folder": "relay",
+      "name": "Relay",
+      "blurb": "The drawing telephone game, on one phone or by link.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "relay.chain",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "r1",
+          "note": "A chain of drawings and phrases"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "relay.chain",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "r1",
+          "note": "A chain of drawings and phrases, to send"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The chain as a picture or GIF"
+        }
+      ]
+    },
+    {
       "folder": "relief",
       "name": "Relief",
       "blurb": "The depth in one photo, made to lean.",
@@ -7431,6 +8869,53 @@
       "listed": true,
       "takes": [],
       "gives": []
+    },
+    {
+      "folder": "ripple",
+      "name": "Ripple",
+      "blurb": "Tap to make waves, and watch them bend, cross and cancel.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "ripple.tank",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "t=",
+          "note": "A tank of water"
+        },
+        {
+          "kind": "ripple.piece",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "q=",
+          "note": "A built-in piece and its changes"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "ripple.tank",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "t=",
+          "note": "A tank of water, to send"
+        },
+        {
+          "kind": "ripple.piece",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "q=",
+          "note": "A built-in piece and its changes, to send"
+        }
+      ]
     },
     {
       "folder": "rota",
@@ -7864,6 +9349,49 @@
       ]
     },
     {
+      "folder": "shibori",
+      "name": "Shibori",
+      "blurb": "Fold a cloth, dip it in indigo, open the pattern.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "shibori.cloth",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "A fold and its dips"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "shibori.cloth",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "A fold and its dips, to send"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The cloth as a PNG"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The steps to print"
+        }
+      ]
+    },
+    {
       "folder": "shrinkwrap",
       "name": "Shrinkwrap",
       "blurb": "Resize and compress images in the browser, nothing uploaded.",
@@ -7892,6 +9420,31 @@
             "file"
           ],
           "note": "Every finished photo"
+        }
+      ]
+    },
+    {
+      "folder": "sidelong",
+      "name": "Sidelong",
+      "blurb": "A picture stretched to stand up from one spot.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A picture to stretch"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The sheets to print"
         }
       ]
     },
@@ -8028,6 +9581,66 @@
       ]
     },
     {
+      "folder": "sixth-sense",
+      "name": "Sixth Sense",
+      "blurb": "The senses nobody names, tried with your phone.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": []
+    },
+    {
+      "folder": "slipstream",
+      "name": "Slipstream",
+      "blurb": "Draw a shape and watch the air go round it.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "slipstream.shape",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "A shape in the wind"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A picture of a shape"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "slipstream.shape",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "s1.",
+          "note": "A shape in the wind, to send"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The tunnel as a picture"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "The air, as a film"
+        }
+      ]
+    },
+    {
       "folder": "slow-look",
       "name": "Slow Look",
       "blurb": "Ten quiet minutes with one painting, led part by part.",
@@ -8068,6 +9681,23 @@
           ],
           "v": 1,
           "note": "The plan, to open again"
+        }
+      ]
+    },
+    {
+      "folder": "sounding",
+      "name": "Sounding",
+      "blurb": "Find your way out of a dark room by its echoes.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The day's result, copied"
         }
       ]
     },
@@ -8256,6 +9886,63 @@
             "file"
           ],
           "note": "The chart as a PNG"
+        }
+      ]
+    },
+    {
+      "folder": "stencil",
+      "name": "Stencil",
+      "blurb": "Words or a picture as a stencil that holds together.",
+      "group": "home",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A picture to cut"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The stencil to print"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The cut lines"
+        },
+        {
+          "kind": "dxf",
+          "by": [
+            "file"
+          ],
+          "note": "The cut lines, for a cutter"
+        }
+      ]
+    },
+    {
+      "folder": "stepping-stones",
+      "name": "Stepping Stones",
+      "blurb": "A daily crossing from word to word, each near the last.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The day's result, copied"
         }
       ]
     },
@@ -8629,6 +10316,35 @@
       ]
     },
     {
+      "folder": "tailback",
+      "name": "Tailback",
+      "blurb": "Tap one brake and watch a jam roll backwards for ever.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "tailback.run",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "t1.",
+          "note": "A road and what was done on it"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "tailback.run",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "t1.",
+          "note": "A road and what was done on it, to send"
+        }
+      ]
+    },
+    {
       "folder": "take",
       "name": "Take",
       "blurb": "Record your screen and webcam. No account, no time cap.",
@@ -8661,6 +10377,15 @@
       ]
     },
     {
+      "folder": "tell",
+      "name": "Tell",
+      "blurb": "Press Left or Right at random. It guesses you anyway.",
+      "group": "games",
+      "listed": true,
+      "takes": [],
+      "gives": []
+    },
+    {
       "folder": "this-day",
       "name": "This Day",
       "blurb": "Today's date in every year of your photos. Nothing uploaded.",
@@ -8689,6 +10414,78 @@
             "file"
           ],
           "note": "A year's photos from that date"
+        }
+      ]
+    },
+    {
+      "folder": "tinge",
+      "name": "Tinge",
+      "blurb": "Do your letters have colours? A test, then a toy.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "tinge.letters",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "t1.",
+          "note": "Your letters' colours"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "tinge.letters",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "t1.",
+          "note": "Your letters' colours, to send"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A poster of your colours"
+        }
+      ]
+    },
+    {
+      "folder": "tip-screen",
+      "name": "Tip Screen",
+      "blurb": "Ask for a tip for saying hello. The payment link is real.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "tip-screen.screen",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "t1.",
+          "note": "A tip screen"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "tip-screen.screen",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "t1.",
+          "note": "A tip screen, to send"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The receipt or the code as a PNG"
         }
       ]
     },
@@ -8773,6 +10570,42 @@
       ]
     },
     {
+      "folder": "truss",
+      "name": "Truss",
+      "blurb": "Build a bridge, roll a cart across, keep it up.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "truss.bridge",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "t1",
+          "note": "A bridge"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "truss.bridge",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "t1",
+          "note": "A bridge, to send"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The day's result, copied"
+        }
+      ]
+    },
+    {
       "folder": "tuning-fork",
       "name": "Tuning Fork",
       "blurb": "Tuner, metronome and drone, nothing uploaded.",
@@ -8788,6 +10621,32 @@
         }
       ],
       "gives": []
+    },
+    {
+      "folder": "tunnel-book",
+      "name": "Tunnel Book",
+      "blurb": "One photo as paper layers to cut, slot and peer into.",
+      "group": "images",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A photo to cut into layers"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The layers to print"
+        }
+      ]
     },
     {
       "folder": "twelve",
@@ -8872,6 +10731,42 @@
       ]
     },
     {
+      "folder": "underscore",
+      "name": "Underscore",
+      "blurb": "Move three shapes, then change what the music says.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "underscore.film",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "u1.",
+          "note": "A film of three shapes"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "underscore.film",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "u1.",
+          "note": "A film of three shapes, to send"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "The film"
+        }
+      ]
+    },
+    {
       "folder": "unfold",
       "name": "Unfold",
       "blurb": "Any solid, laid flat to print, cut, fold and glue.",
@@ -8938,6 +10833,35 @@
             "file"
           ],
           "note": "The cutting files, together"
+        }
+      ]
+    },
+    {
+      "folder": "unison",
+      "name": "Unison",
+      "blurb": "Fireflies that blink alone, then fall into step.",
+      "group": "games",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "unison.evening",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "u1.",
+          "note": "An evening of fireflies"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "unison.evening",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "u1.",
+          "note": "An evening of fireflies, to send"
         }
       ]
     },
@@ -9391,190 +11315,5 @@
       "gives": []
     }
   ],
-  "none": [
-    {
-      "folder": "across",
-      "name": "Across"
-    },
-    {
-      "folder": "binary-clock",
-      "name": "Binary Clock"
-    },
-    {
-      "folder": "birds-arent-real",
-      "name": "Birds Aren't Real"
-    },
-    {
-      "folder": "blind-spot",
-      "name": "Blind Spot"
-    },
-    {
-      "folder": "by-eye",
-      "name": "By Eye"
-    },
-    {
-      "folder": "clutch",
-      "name": "Clutch"
-    },
-    {
-      "folder": "contour",
-      "name": "Contour"
-    },
-    {
-      "folder": "crosstalk",
-      "name": "Crosstalk"
-    },
-    {
-      "folder": "dye-lot",
-      "name": "Dye Lot"
-    },
-    {
-      "folder": "egg-drop",
-      "name": "Egg Drop"
-    },
-    {
-      "folder": "eggmarket",
-      "name": "Eggmarket"
-    },
-    {
-      "folder": "eggsponential",
-      "name": "Eggsponential"
-    },
-    {
-      "folder": "elbow-room",
-      "name": "Elbow Room"
-    },
-    {
-      "folder": "ether",
-      "name": "Ether"
-    },
-    {
-      "folder": "farmula1",
-      "name": "Farmula 1"
-    },
-    {
-      "folder": "forage",
-      "name": "Forage"
-    },
-    {
-      "folder": "graphle",
-      "name": "Graphle"
-    },
-    {
-      "folder": "hunt",
-      "name": "Hunt"
-    },
-    {
-      "folder": "lark",
-      "name": "Lark"
-    },
-    {
-      "folder": "lens",
-      "name": "Lens"
-    },
-    {
-      "folder": "linkage",
-      "name": "Linkage"
-    },
-    {
-      "folder": "long-odds",
-      "name": "Long Odds"
-    },
-    {
-      "folder": "look",
-      "name": "Look"
-    },
-    {
-      "folder": "murmuration",
-      "name": "Murmuration"
-    },
-    {
-      "folder": "next-word",
-      "name": "Next Word"
-    },
-    {
-      "folder": "orbit",
-      "name": "Orbit"
-    },
-    {
-      "folder": "oxbow",
-      "name": "Oxbow"
-    },
-    {
-      "folder": "pulse",
-      "name": "Pulse"
-    },
-    {
-      "folder": "rattle",
-      "name": "Rattle"
-    },
-    {
-      "folder": "relay",
-      "name": "Relay"
-    },
-    {
-      "folder": "ripple",
-      "name": "Ripple"
-    },
-    {
-      "folder": "shibori",
-      "name": "Shibori"
-    },
-    {
-      "folder": "sidelong",
-      "name": "Sidelong"
-    },
-    {
-      "folder": "sixth-sense",
-      "name": "Sixth Sense"
-    },
-    {
-      "folder": "slipstream",
-      "name": "Slipstream"
-    },
-    {
-      "folder": "sounding",
-      "name": "Sounding"
-    },
-    {
-      "folder": "stencil",
-      "name": "Stencil"
-    },
-    {
-      "folder": "stepping-stones",
-      "name": "Stepping Stones"
-    },
-    {
-      "folder": "tailback",
-      "name": "Tailback"
-    },
-    {
-      "folder": "tell",
-      "name": "Tell"
-    },
-    {
-      "folder": "tinge",
-      "name": "Tinge"
-    },
-    {
-      "folder": "tip-screen",
-      "name": "Tip Screen"
-    },
-    {
-      "folder": "truss",
-      "name": "Truss"
-    },
-    {
-      "folder": "tunnel-book",
-      "name": "Tunnel Book"
-    },
-    {
-      "folder": "underscore",
-      "name": "Underscore"
-    },
-    {
-      "folder": "unison",
-      "name": "Unison"
-    }
-  ]
+  "none": []
 }
