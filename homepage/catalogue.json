@@ -30,6 +30,12 @@
           ]
         },
         {
+          "folder": "capo",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "chapbook",
           "by": [
             "file"
@@ -79,6 +85,12 @@
         },
         {
           "folder": "longhand",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "music-box",
           "by": [
             "file"
           ]
@@ -152,6 +164,12 @@
       ],
       "takes": [
         {
+          "folder": "aloud",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "binder",
           "by": [
             "file"
@@ -178,6 +196,12 @@
         },
         {
           "folder": "legible",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "page-turn",
           "by": [
             "file"
           ]
@@ -236,6 +260,12 @@
           ]
         },
         {
+          "folder": "clip",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "contrail",
           "by": [
             "file"
@@ -243,6 +273,12 @@
         },
         {
           "folder": "cutout",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "drawn-sound",
           "by": [
             "file"
           ]
@@ -292,6 +328,18 @@
           ]
         },
         {
+          "folder": "harmonograph",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "hue-and-cry",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "imprint",
           "by": [
             "file"
@@ -334,7 +382,19 @@
           ]
         },
         {
+          "folder": "replay",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "shrinkwrap",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "singing-sand",
           "by": [
             "file"
           ]
@@ -424,7 +484,21 @@
           ]
         },
         {
+          "folder": "drawn-sound",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
           "folder": "enhance",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "epicycle",
           "by": [
             "file",
             "paste"
@@ -526,6 +600,12 @@
           "by": [
             "file",
             "paste"
+          ]
+        },
+        {
+          "folder": "prism",
+          "by": [
+            "file"
           ]
         },
         {
@@ -649,6 +729,12 @@
           ]
         },
         {
+          "folder": "harmonograph",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "motif",
           "by": [
             "file"
@@ -694,7 +780,25 @@
       ],
       "gives": [
         {
+          "folder": "aloud",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "backbeat",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "booth",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "by-ear",
           "by": [
             "file"
           ]
@@ -704,14 +808,182 @@
           "by": [
             "file"
           ]
+        },
+        {
+          "folder": "drawn-sound",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "echo-chamber",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "rehearse",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "round",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "splice",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "verbatim",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "warp",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "woodshed",
+          "by": [
+            "file"
+          ]
         }
       ],
       "takes": [
+        {
+          "folder": "booth",
+          "by": [
+            "file",
+            "device"
+          ]
+        },
+        {
+          "folder": "by-ear",
+          "by": [
+            "file",
+            "device"
+          ]
+        },
         {
           "folder": "chorus",
           "by": [
             "file",
             "device"
+          ]
+        },
+        {
+          "folder": "drawn-sound",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "echo-chamber",
+          "by": [
+            "file",
+            "device"
+          ]
+        },
+        {
+          "folder": "hue-and-cry",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "off-book",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "own-voice",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "prompter",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "rehearse",
+          "by": [
+            "file",
+            "device"
+          ]
+        },
+        {
+          "folder": "round",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "singalong",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "singing-sand",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "splice",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "take",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "tuning-fork",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "verbatim",
+          "by": [
+            "file",
+            "device"
+          ]
+        },
+        {
+          "folder": "vowel",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "warp",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "woodshed",
+          "by": [
+            "file"
           ]
         }
       ]
@@ -735,7 +1007,19 @@
           ]
         },
         {
+          "folder": "clip",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "contrail",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "epicycle",
           "by": [
             "file"
           ]
@@ -745,14 +1029,50 @@
           "by": [
             "file"
           ]
+        },
+        {
+          "folder": "replay",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "singalong",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "subtext",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "take",
+          "by": [
+            "file"
+          ]
         }
       ],
       "takes": [
+        {
+          "folder": "booth",
+          "by": [
+            "file"
+          ]
+        },
         {
           "folder": "bulb",
           "by": [
             "file",
             "device"
+          ]
+        },
+        {
+          "folder": "by-ear",
+          "by": [
+            "file"
           ]
         },
         {
@@ -763,7 +1083,63 @@
           ]
         },
         {
+          "folder": "clip",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "drawn-sound",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
           "folder": "flipbook",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "page-turn",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "prism",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "rehearse",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "replay",
+          "by": [
+            "file",
+            "device"
+          ]
+        },
+        {
+          "folder": "subtext",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "take",
+          "by": [
+            "device"
+          ]
+        },
+        {
+          "folder": "verbatim",
           "by": [
             "file"
           ]
@@ -830,9 +1206,23 @@
           "by": [
             "paste"
           ]
+        },
+        {
+          "folder": "verbatim",
+          "by": [
+            "file",
+            "paste"
+          ]
         }
       ],
       "takes": [
+        {
+          "folder": "aloud",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
         {
           "folder": "blueline",
           "by": [
@@ -842,6 +1232,13 @@
         },
         {
           "folder": "cadence",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
+          "folder": "capo",
           "by": [
             "file",
             "paste"
@@ -885,10 +1282,79 @@
           ]
         },
         {
+          "folder": "off-book",
+          "by": [
+            "paste"
+          ]
+        },
+        {
+          "folder": "prompter",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
           "folder": "second-draft",
           "by": [
             "file",
             "paste"
+          ]
+        },
+        {
+          "folder": "singalong",
+          "by": [
+            "paste"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "subtitles",
+      "says": "Captions with their times",
+      "types": [
+        "application/x-subrip",
+        "text/vtt"
+      ],
+      "ends": [
+        ".srt",
+        ".vtt"
+      ],
+      "gives": [
+        {
+          "folder": "subtext",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "verbatim",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "takes": []
+    },
+    {
+      "kind": "chordpro",
+      "says": "A chord chart as ChordPro text",
+      "types": [
+        "text/plain"
+      ],
+      "ends": [
+        ".cho",
+        ".chordpro",
+        ".pro",
+        ".crd",
+        ".chopro"
+      ],
+      "gives": [],
+      "takes": [
+        {
+          "folder": "capo",
+          "by": [
+            "file"
           ]
         }
       ]
@@ -933,6 +1399,12 @@
       ],
       "gives": [
         {
+          "folder": "capo",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "legible",
           "by": [
             "file"
@@ -948,6 +1420,12 @@
       "takes": [
         {
           "folder": "galley",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "prompter",
           "by": [
             "file"
           ]
@@ -977,7 +1455,14 @@
           ]
         }
       ],
-      "takes": []
+      "takes": [
+        {
+          "folder": "aloud",
+          "by": [
+            "file"
+          ]
+        }
+      ]
     },
     {
       "kind": "midi",
@@ -995,9 +1480,22 @@
           "by": [
             "file"
           ]
+        },
+        {
+          "folder": "by-ear",
+          "by": [
+            "file"
+          ]
         }
       ],
-      "takes": []
+      "takes": [
+        {
+          "folder": "music-box",
+          "by": [
+            "file"
+          ]
+        }
+      ]
     },
     {
       "kind": "font",
@@ -1058,6 +1556,12 @@
           ]
         },
         {
+          "folder": "booth",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "cutout",
           "by": [
             "file"
@@ -1101,6 +1605,12 @@
         },
         {
           "folder": "veil",
+          "by": [
+            "file"
+          ]
+        },
+        {
+          "folder": "warp",
           "by": [
             "file"
           ]
@@ -1339,6 +1849,28 @@
       ]
     },
     {
+      "kind": "capo.chart",
+      "owner": "capo",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "capo",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "capo",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "chorus.choir",
       "owner": "chorus",
       "v": 1,
@@ -1385,6 +1917,50 @@
       ]
     },
     {
+      "kind": "echo-chamber.room",
+      "owner": "echo-chamber",
+      "v": 1,
+      "prefix": "e1.",
+      "writers": [
+        {
+          "folder": "echo-chamber",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "echo-chamber",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "echo-chamber.space",
+      "owner": "echo-chamber",
+      "v": 1,
+      "prefix": "space=",
+      "writers": [
+        {
+          "folder": "echo-chamber",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "echo-chamber",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "endpaper.sheet",
       "owner": "endpaper",
       "v": 1,
@@ -1400,6 +1976,28 @@
       "readers": [
         {
           "folder": "endpaper",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "epicycle.drawing",
+      "owner": "epicycle",
+      "v": 1,
+      "prefix": "e1.",
+      "writers": [
+        {
+          "folder": "epicycle",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "epicycle",
           "by": [
             "link"
           ]
@@ -1466,6 +2064,50 @@
       "readers": [
         {
           "folder": "gridline",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "harmonograph.figure",
+      "owner": "harmonograph",
+      "v": 1,
+      "prefix": "h1.",
+      "writers": [
+        {
+          "folder": "harmonograph",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "harmonograph",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "hemiola.rhythm",
+      "owner": "hemiola",
+      "v": 1,
+      "prefix": "h1.",
+      "writers": [
+        {
+          "folder": "hemiola",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "hemiola",
           "by": [
             "link"
           ]
@@ -1547,6 +2189,72 @@
       ]
     },
     {
+      "kind": "music-box.strip",
+      "owner": "music-box",
+      "v": 1,
+      "prefix": "m1.",
+      "writers": [
+        {
+          "folder": "music-box",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "music-box",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "music-box.tune",
+      "owner": "music-box",
+      "v": 1,
+      "prefix": "n1.",
+      "writers": [
+        {
+          "folder": "by-ear",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "music-box",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "pendulum.set",
+      "owner": "pendulum",
+      "v": 1,
+      "prefix": "p1.",
+      "writers": [
+        {
+          "folder": "pendulum",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "pendulum",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "pigment.colour",
       "owner": "pigment",
       "v": 1,
@@ -1566,7 +2274,14 @@
       "owner": "round",
       "v": 1,
       "prefix": null,
-      "writers": [],
+      "writers": [
+        {
+          "folder": "round",
+          "by": [
+            "link"
+          ]
+        }
+      ],
       "readers": [
         {
           "folder": "chorus",
@@ -1711,6 +2426,46 @@
   ],
   "pages": [
     {
+      "folder": "aloud",
+      "name": "Aloud",
+      "blurb": "Any text read aloud in a natural voice. Nothing uploaded.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "text",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "Text to read aloud"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "A PDF to read aloud"
+        },
+        {
+          "kind": "epub",
+          "by": [
+            "file"
+          ],
+          "note": "An e-book to read aloud"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "The reading, as a recording"
+        }
+      ]
+    },
+    {
       "folder": "as-others-see",
       "name": "As Others See",
       "blurb": "Your face the right way round, as everyone sees it.",
@@ -1831,6 +2586,46 @@
       ]
     },
     {
+      "folder": "booth",
+      "name": "Booth",
+      "blurb": "Studio sound for a voice recording, made on your device.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "A voice recording, or the microphone"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "A film, for its sound"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "The recording, cleaned up"
+        },
+        {
+          "kind": "zip",
+          "by": [
+            "file"
+          ],
+          "note": "Several recordings in one file"
+        }
+      ]
+    },
+    {
       "folder": "broadsheet",
       "name": "Broadsheet",
       "blurb": "Any picture or PDF as a big poster, on ordinary sheets.",
@@ -1891,6 +2686,55 @@
       ]
     },
     {
+      "folder": "by-ear",
+      "name": "By Ear",
+      "blurb": "A recording or a hum into notes, MIDI and sheet music.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "A recording or a hum, or the microphone"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "A film, for its sound"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "A recording saved from the page"
+        },
+        {
+          "kind": "midi",
+          "by": [
+            "file"
+          ],
+          "note": "The notes as MIDI"
+        },
+        {
+          "kind": "music-box.tune",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "n1.",
+          "note": "The tune, to open in Music Box"
+        }
+      ]
+    },
+    {
       "folder": "by-numbers",
       "name": "By Numbers",
       "blurb": "A photo to paint by numbers, with the mix for each colour.",
@@ -1933,6 +2777,62 @@
         }
       ],
       "gives": []
+    },
+    {
+      "folder": "capo",
+      "name": "Capo",
+      "blurb": "Chord charts from text, in any key, as PDF and Word.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "text",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A chart typed or pasted as text"
+        },
+        {
+          "kind": "chordpro",
+          "by": [
+            "file"
+          ],
+          "note": "A ChordPro chart"
+        },
+        {
+          "kind": "capo.chart",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "A chart file Capo made"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "capo.chart",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "The chart, to open again"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The chart, to print"
+        },
+        {
+          "kind": "docx",
+          "by": [
+            "file"
+          ],
+          "note": "The chart, to edit in Word"
+        }
+      ]
     },
     {
       "folder": "chapbook",
@@ -2044,6 +2944,38 @@
       ]
     },
     {
+      "folder": "clip",
+      "name": "Clip",
+      "blurb": "Trim or shrink a video, or make a GIF. Nothing uploaded.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "A film to trim or shrink"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "The trimmed or smaller film"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A GIF made from the film"
+        }
+      ]
+    },
+    {
       "folder": "contrail",
       "name": "Contrail",
       "blurb": "Your trip as a moving line on a globe.",
@@ -2122,6 +3054,117 @@
       ]
     },
     {
+      "folder": "drawn-sound",
+      "name": "Drawn Sound",
+      "blurb": "Paint a picture and hear it play.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A picture to play"
+        },
+        {
+          "kind": "audio",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A recording to draw"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A film to play"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "The picture, played as a recording"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The picture"
+        }
+      ]
+    },
+    {
+      "folder": "echo-chamber",
+      "name": "Echo Chamber",
+      "blurb": "Draw a room. Clap. Hear it answer.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "A clap to hear in the room, or the microphone"
+        },
+        {
+          "kind": "echo-chamber.room",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "e1.",
+          "note": "A room, to open"
+        },
+        {
+          "kind": "echo-chamber.space",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "space=",
+          "note": "A space, to open"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "echo-chamber.room",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "e1.",
+          "note": "The room, to send"
+        },
+        {
+          "kind": "echo-chamber.space",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "space=",
+          "note": "The space, to send"
+        },
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "The room's answer, as a recording"
+        }
+      ]
+    },
+    {
       "folder": "endpaper",
       "name": "Endpaper",
       "blurb": "Marbled paper from ink drops and a comb, at print size.",
@@ -2196,6 +3239,50 @@
             "file"
           ],
           "note": "Every finished photo"
+        }
+      ]
+    },
+    {
+      "folder": "epicycle",
+      "name": "Epicycle",
+      "blurb": "Any drawing rebuilt from turning circles, then heard.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A picture to trace"
+        },
+        {
+          "kind": "epicycle.drawing",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "e1.",
+          "note": "A drawing, to open"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "epicycle.drawing",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "e1.",
+          "note": "The drawing, to send"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "The drawing, as a film"
         }
       ]
     },
@@ -2603,6 +3690,103 @@
       ]
     },
     {
+      "folder": "harmonograph",
+      "name": "Harmonograph",
+      "blurb": "Two notes draw a figure.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "harmonograph.figure",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "h1.",
+          "note": "A figure, to open"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "harmonograph.figure",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "h1.",
+          "note": "The figure, to send"
+        },
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The figure as lines"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The figure as a picture"
+        }
+      ]
+    },
+    {
+      "folder": "hemiola",
+      "name": "Hemiola",
+      "blurb": "Two rhythms at once, to hear, feel and tap.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "hemiola.rhythm",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "h1.",
+          "note": "A rhythm, to open"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "hemiola.rhythm",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "h1.",
+          "note": "The rhythm, to send"
+        }
+      ]
+    },
+    {
+      "folder": "hue-and-cry",
+      "name": "Hue and Cry",
+      "blurb": "Sing, and your voice paints: the note is the colour.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "device"
+          ],
+          "note": "The microphone, to paint with the voice"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The painting"
+        }
+      ]
+    },
+    {
       "folder": "imprint",
       "name": "Imprint",
       "blurb": "Design a book cover, export the print-ready PDF.",
@@ -2890,6 +4074,58 @@
       ]
     },
     {
+      "folder": "music-box",
+      "name": "Music Box",
+      "blurb": "Punch a tune for a paper-strip music box and hear it first.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "midi",
+          "by": [
+            "file"
+          ],
+          "note": "A MIDI file to turn into a tune"
+        },
+        {
+          "kind": "music-box.strip",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "m1.",
+          "note": "A strip, to open"
+        },
+        {
+          "kind": "music-box.tune",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "n1.",
+          "note": "A tune, to open"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "music-box.strip",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "m1.",
+          "note": "The strip, to send"
+        },
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "The strip, to print and cut"
+        }
+      ]
+    },
+    {
       "folder": "negative",
       "name": "Negative",
       "blurb": "Old film negatives back into photos, with a phone.",
@@ -2948,6 +4184,71 @@
       ]
     },
     {
+      "folder": "off-book",
+      "name": "Off Book",
+      "blurb": "Learn your lines by heart. Nothing uploaded.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "Lines pasted in"
+        },
+        {
+          "kind": "audio",
+          "by": [
+            "device"
+          ],
+          "note": "The microphone, to hear the lines"
+        }
+      ],
+      "gives": []
+    },
+    {
+      "folder": "own-voice",
+      "name": "Own Voice",
+      "blurb": "Tune your recorded voice to the one you hear inside.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "device"
+          ],
+          "note": "The microphone, to record a voice"
+        }
+      ],
+      "gives": []
+    },
+    {
+      "folder": "page-turn",
+      "name": "Page Turn",
+      "blurb": "Sheet music that turns the page when you nod.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "pdf",
+          "by": [
+            "file"
+          ],
+          "note": "Sheet music as a PDF"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "device"
+          ],
+          "note": "The camera, to see a nod"
+        }
+      ],
+      "gives": []
+    },
+    {
       "folder": "passport-photo",
       "name": "Passport Photo",
       "blurb": "Passport photos from your phone, six on one 4 × 6 print.",
@@ -2969,6 +4270,35 @@
             "file"
           ],
           "note": "The passport photo, or a print sheet of them"
+        }
+      ]
+    },
+    {
+      "folder": "pendulum",
+      "name": "Pendulum",
+      "blurb": "Swinging weights that play a melody and meet again.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "pendulum.set",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "p1.",
+          "note": "A set of weights, to open"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "pendulum.set",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "p1.",
+          "note": "The set of weights, to send"
         }
       ]
     },
@@ -2995,6 +4325,62 @@
             "paste"
           ],
           "note": "A photo to pick a colour from"
+        }
+      ],
+      "gives": []
+    },
+    {
+      "folder": "prism",
+      "name": "Prism",
+      "blurb": "Hear the colour of anything.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "A picture to hear"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "device"
+          ],
+          "note": "The camera, to hear what it sees"
+        }
+      ],
+      "gives": []
+    },
+    {
+      "folder": "prompter",
+      "name": "Prompter",
+      "blurb": "A teleprompter that waits when you pause. Nothing recorded.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "text",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A script to read"
+        },
+        {
+          "kind": "docx",
+          "by": [
+            "file"
+          ],
+          "note": "A script as a Word file"
+        },
+        {
+          "kind": "audio",
+          "by": [
+            "device"
+          ],
+          "note": "The microphone, to follow the voice"
         }
       ],
       "gives": []
@@ -3056,6 +4442,39 @@
       ]
     },
     {
+      "folder": "rehearse",
+      "name": "Rehearse",
+      "blurb": "A practice talk's pace, pauses and words. Nothing uploaded.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "A talk recording, or the microphone"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "A film of a talk"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "The talk, as a recording"
+        }
+      ]
+    },
+    {
       "folder": "relief",
       "name": "Relief",
       "blurb": "The depth in one photo, made to lean.",
@@ -3089,6 +4508,39 @@
       ]
     },
     {
+      "folder": "replay",
+      "name": "Replay",
+      "blurb": "A swing or jump, slowed down and measured. Nothing uploaded.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "video",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "A film, or the camera"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "The film, slowed or cut"
+        },
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "Stills from the film"
+        }
+      ]
+    },
+    {
       "folder": "retort",
       "name": "Retort",
       "blurb": "Find a GIF from any app with one shortcut. Mac and Windows.",
@@ -3096,6 +4548,40 @@
       "listed": true,
       "takes": [],
       "gives": []
+    },
+    {
+      "folder": "round",
+      "name": "Round",
+      "blurb": "Sing a line once and hear yourself as a choir of four.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "device"
+          ],
+          "note": "The microphone, to sing into"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "The round, as a recording"
+        },
+        {
+          "kind": "round.round",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "round=",
+          "note": "The round, to send to Chorus"
+        }
+      ]
     },
     {
       "folder": "rummage",
@@ -3282,6 +4768,63 @@
       ]
     },
     {
+      "folder": "singalong",
+      "name": "Singalong",
+      "blurb": "Your own songs with the singer out and the words in time.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "A song to sing along to"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The words, pasted in"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "The song with the words in time"
+        }
+      ]
+    },
+    {
+      "folder": "singing-sand",
+      "name": "Singing Sand",
+      "blurb": "Sing a note and watch sand gather into its shape.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "device"
+          ],
+          "note": "The microphone, to sing into"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The sand's shape"
+        }
+      ]
+    },
+    {
       "folder": "sixfold",
       "name": "Sixfold",
       "blurb": "Grow a snow crystal from its weather, to keep, cut or print.",
@@ -3321,6 +4864,31 @@
             "file"
           ],
           "note": "Cut lines for the crystal"
+        }
+      ]
+    },
+    {
+      "folder": "splice",
+      "name": "Splice",
+      "blurb": "Trim, fade, join and export audio clips, nothing uploaded.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "Clips to trim, fade and join"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "The clips, joined"
         }
       ]
     },
@@ -3452,6 +5020,70 @@
       ]
     },
     {
+      "folder": "subtext",
+      "name": "Subtext",
+      "blurb": "Word-by-word captions for short videos. Nothing uploaded.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "A short film to caption"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "The film with captions burned in"
+        },
+        {
+          "kind": "subtitles",
+          "by": [
+            "file"
+          ],
+          "note": "The captions with their times"
+        }
+      ]
+    },
+    {
+      "folder": "take",
+      "name": "Take",
+      "blurb": "Record your screen and webcam. No account, no time cap.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "video",
+          "by": [
+            "device"
+          ],
+          "note": "The camera or the screen"
+        },
+        {
+          "kind": "audio",
+          "by": [
+            "device"
+          ],
+          "note": "The microphone"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "The recording"
+        }
+      ]
+    },
+    {
       "folder": "this-day",
       "name": "This Day",
       "blurb": "Today's date in every year of your photos. Nothing uploaded.",
@@ -3527,6 +5159,23 @@
           "note": "The drawing as a PNG"
         }
       ]
+    },
+    {
+      "folder": "tuning-fork",
+      "name": "Tuning Fork",
+      "blurb": "Tuner, metronome and drone, nothing uploaded.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "device"
+          ],
+          "note": "The microphone, to hear the note"
+        }
+      ],
+      "gives": []
     },
     {
       "folder": "twelve",
@@ -3644,6 +5293,54 @@
       ]
     },
     {
+      "folder": "verbatim",
+      "name": "Verbatim",
+      "blurb": "Transcribe recordings in your browser. Nothing uploaded.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "file",
+            "device"
+          ],
+          "note": "A recording, or the microphone"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "file"
+          ],
+          "note": "A film, for its sound"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The words, as text"
+        },
+        {
+          "kind": "subtitles",
+          "by": [
+            "file"
+          ],
+          "note": "The words with their times"
+        },
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "The recording"
+        }
+      ]
+    },
+    {
       "folder": "vita",
       "name": "Vita",
       "blurb": "Write a résumé, download the PDF. Free, no account.",
@@ -3674,6 +5371,55 @@
           ],
           "v": 1,
           "note": "The résumé as JSON Resume, to open again"
+        }
+      ]
+    },
+    {
+      "folder": "vowel",
+      "name": "Vowel",
+      "blurb": "Hum any vowel from a map of the mouth, then find yours.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "device"
+          ],
+          "note": "The microphone, to find a vowel"
+        }
+      ],
+      "gives": []
+    },
+    {
+      "folder": "warp",
+      "name": "IsoKeys",
+      "blurb": "One audio sample in, a playable instrument out.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "A sample to play as an instrument"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "zip",
+          "by": [
+            "file"
+          ],
+          "note": "The instrument, in a folder"
+        },
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "The sample, as WAV files"
         }
       ]
     },
@@ -3716,16 +5462,37 @@
           "note": "The colour change, for photo and video editors"
         }
       ]
+    },
+    {
+      "folder": "woodshed",
+      "name": "Woodshed",
+      "blurb": "Slow it down, loop it, change its key. Nothing uploaded.",
+      "group": "sound",
+      "listed": true,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "A recording to slow down or loop"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "The recording, slowed or in a new key"
+        }
+      ]
     }
   ],
   "none": [
     {
       "folder": "across",
       "name": "Across"
-    },
-    {
-      "folder": "aloud",
-      "name": "Aloud"
     },
     {
       "folder": "ballpark",
@@ -3748,14 +5515,6 @@
       "name": "Blind Spot"
     },
     {
-      "folder": "booth",
-      "name": "Booth"
-    },
-    {
-      "folder": "by-ear",
-      "name": "By Ear"
-    },
-    {
       "folder": "by-eye",
       "name": "By Eye"
     },
@@ -3764,20 +5523,12 @@
       "name": "Cam"
     },
     {
-      "folder": "capo",
-      "name": "Capo"
-    },
-    {
       "folder": "chance",
       "name": "Chance"
     },
     {
       "folder": "chime",
       "name": "Chime"
-    },
-    {
-      "folder": "clip",
-      "name": "Clip"
     },
     {
       "folder": "clutch",
@@ -3800,20 +5551,12 @@
       "name": "Dish Up"
     },
     {
-      "folder": "drawn-sound",
-      "name": "Drawn Sound"
-    },
-    {
       "folder": "drop",
       "name": "Drop"
     },
     {
       "folder": "dye-lot",
       "name": "Dye Lot"
-    },
-    {
-      "folder": "echo-chamber",
-      "name": "Echo Chamber"
     },
     {
       "folder": "egg-drop",
@@ -3834,10 +5577,6 @@
     {
       "folder": "enough",
       "name": "Enough"
-    },
-    {
-      "folder": "epicycle",
-      "name": "Epicycle"
     },
     {
       "folder": "ether",
@@ -3884,16 +5623,8 @@
       "name": "Graphle"
     },
     {
-      "folder": "harmonograph",
-      "name": "Harmonograph"
-    },
-    {
       "folder": "heat-loss",
       "name": "Heat Loss"
-    },
-    {
-      "folder": "hemiola",
-      "name": "Hemiola"
     },
     {
       "folder": "hindsight",
@@ -3902,10 +5633,6 @@
     {
       "folder": "homing",
       "name": "Homing"
-    },
-    {
-      "folder": "hue-and-cry",
-      "name": "Hue and Cry"
     },
     {
       "folder": "hunt",
@@ -3980,36 +5707,16 @@
       "name": "Murmuration"
     },
     {
-      "folder": "music-box",
-      "name": "Music Box"
-    },
-    {
       "folder": "next-word",
       "name": "Next Word"
-    },
-    {
-      "folder": "off-book",
-      "name": "Off Book"
     },
     {
       "folder": "orbit",
       "name": "Orbit"
     },
     {
-      "folder": "own-voice",
-      "name": "Own Voice"
-    },
-    {
       "folder": "oxbow",
       "name": "Oxbow"
-    },
-    {
-      "folder": "page-turn",
-      "name": "Page Turn"
-    },
-    {
-      "folder": "pendulum",
-      "name": "Pendulum"
     },
     {
       "folder": "peppercorn",
@@ -4032,14 +5739,6 @@
       "name": "Pop-Up"
     },
     {
-      "folder": "prism",
-      "name": "Prism"
-    },
-    {
-      "folder": "prompter",
-      "name": "Prompter"
-    },
-    {
       "folder": "pulse",
       "name": "Pulse"
     },
@@ -4056,16 +5755,8 @@
       "name": "Receipts"
     },
     {
-      "folder": "rehearse",
-      "name": "Rehearse"
-    },
-    {
       "folder": "relay",
       "name": "Relay"
-    },
-    {
-      "folder": "replay",
-      "name": "Replay"
     },
     {
       "folder": "ripple",
@@ -4078,10 +5769,6 @@
     {
       "folder": "rote",
       "name": "Rote"
-    },
-    {
-      "folder": "round",
-      "name": "Round"
     },
     {
       "folder": "route-card",
@@ -4116,14 +5803,6 @@
       "name": "Sidelong"
     },
     {
-      "folder": "singalong",
-      "name": "Singalong"
-    },
-    {
-      "folder": "singing-sand",
-      "name": "Singing Sand"
-    },
-    {
       "folder": "sixth-sense",
       "name": "Sixth Sense"
     },
@@ -4142,10 +5821,6 @@
     {
       "folder": "sounding",
       "name": "Sounding"
-    },
-    {
-      "folder": "splice",
-      "name": "Splice"
     },
     {
       "folder": "spoken-for",
@@ -4176,10 +5851,6 @@
       "name": "Story Stick"
     },
     {
-      "folder": "subtext",
-      "name": "Subtext"
-    },
-    {
       "folder": "sums",
       "name": "Sums"
     },
@@ -4204,10 +5875,6 @@
       "name": "Tailback"
     },
     {
-      "folder": "take",
-      "name": "Take"
-    },
-    {
       "folder": "tell",
       "name": "Tell"
     },
@@ -4226,10 +5893,6 @@
     {
       "folder": "truss",
       "name": "Truss"
-    },
-    {
-      "folder": "tuning-fork",
-      "name": "Tuning Fork"
     },
     {
       "folder": "tunnel-book",
@@ -4252,18 +5915,6 @@
       "name": "Unplug"
     },
     {
-      "folder": "verbatim",
-      "name": "Verbatim"
-    },
-    {
-      "folder": "vowel",
-      "name": "Vowel"
-    },
-    {
-      "folder": "warp",
-      "name": "IsoKeys"
-    },
-    {
       "folder": "watershed",
       "name": "Watershed"
     },
@@ -4278,10 +5929,6 @@
     {
       "folder": "winnow",
       "name": "Winnow"
-    },
-    {
-      "folder": "woodshed",
-      "name": "Woodshed"
     },
     {
       "folder": "yardstick",
