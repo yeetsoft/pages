@@ -521,6 +521,12 @@
           ]
         },
         {
+          "folder": "how-many",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "hue-and-cry",
           "by": [
             "file"
@@ -2122,6 +2128,13 @@
         ".tsv"
       ],
       "gives": [
+        {
+          "folder": "how-many",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
         {
           "folder": "punchcard",
           "by": [
@@ -7420,7 +7433,23 @@
           "note": "A photo to count things in"
         }
       ],
-      "gives": [],
+      "gives": [
+        {
+          "kind": "image",
+          "by": [
+            "file"
+          ],
+          "note": "The photo with its marks and a key, as a PNG"
+        },
+        {
+          "kind": "table",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The list of counts, as CSV or copied to paste"
+        }
+      ],
       "engines": [],
       "borrowedBy": []
     },
