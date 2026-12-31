@@ -1,0 +1,1015 @@
+{
+  "v": 1,
+  "kinds": [
+    {
+      "kind": "pdf",
+      "says": "A PDF document",
+      "types": [
+        "application/pdf"
+      ],
+      "ends": [
+        ".pdf"
+      ],
+      "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "image",
+      "says": "A picture",
+      "types": [
+        "image/png",
+        "image/jpeg",
+        "image/webp",
+        "image/gif",
+        "image/heic",
+        "image/avif"
+      ],
+      "ends": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".webp",
+        ".gif",
+        ".heic",
+        ".avif"
+      ],
+      "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "svg",
+      "says": "A drawing made of lines",
+      "types": [
+        "image/svg+xml"
+      ],
+      "ends": [
+        ".svg"
+      ],
+      "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "audio",
+      "says": "A recording",
+      "types": [
+        "audio/*"
+      ],
+      "ends": [
+        ".wav",
+        ".mp3",
+        ".m4a",
+        ".ogg",
+        ".opus",
+        ".flac",
+        ".aac"
+      ],
+      "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "video",
+      "says": "A film",
+      "types": [
+        "video/*"
+      ],
+      "ends": [
+        ".mp4",
+        ".webm",
+        ".mov"
+      ],
+      "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "text",
+      "says": "Plain text",
+      "types": [
+        "text/plain",
+        "text/markdown"
+      ],
+      "ends": [
+        ".txt",
+        ".md"
+      ],
+      "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "table",
+      "says": "Rows and columns",
+      "types": [
+        "text/csv",
+        "text/tab-separated-values"
+      ],
+      "ends": [
+        ".csv",
+        ".tsv"
+      ],
+      "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "docx",
+      "says": "A Word document",
+      "types": [
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+      ],
+      "ends": [
+        ".docx"
+      ],
+      "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "epub",
+      "says": "An e-book",
+      "types": [
+        "application/epub+zip"
+      ],
+      "ends": [
+        ".epub"
+      ],
+      "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "midi",
+      "says": "Notes as MIDI",
+      "types": [
+        "audio/midi"
+      ],
+      "ends": [
+        ".mid",
+        ".midi"
+      ],
+      "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "font",
+      "says": "A font",
+      "types": [
+        "font/ttf",
+        "font/otf",
+        "font/woff2"
+      ],
+      "ends": [
+        ".ttf",
+        ".otf",
+        ".woff2"
+      ],
+      "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "calendar",
+      "says": "Calendar events",
+      "types": [
+        "text/calendar"
+      ],
+      "ends": [
+        ".ics"
+      ],
+      "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "zip",
+      "says": "Several files in one",
+      "types": [
+        "application/zip"
+      ],
+      "ends": [
+        ".zip"
+      ],
+      "gives": [],
+      "takes": []
+    },
+    {
+      "kind": "route",
+      "says": "A route or a track",
+      "types": [
+        "application/gpx+xml"
+      ],
+      "ends": [
+        ".gpx"
+      ],
+      "gives": [],
+      "takes": []
+    }
+  ],
+  "ways": [
+    {
+      "way": "link",
+      "says": "In the address, after the #",
+      "takes": true,
+      "gives": true
+    },
+    {
+      "way": "file",
+      "says": "As a file, opened or saved",
+      "takes": true,
+      "gives": true
+    },
+    {
+      "way": "paste",
+      "says": "Pasted in, or copied out with Copy",
+      "takes": true,
+      "gives": true
+    },
+    {
+      "way": "device",
+      "says": "From the device's camera or microphone",
+      "takes": true,
+      "gives": false
+    }
+  ],
+  "records": [],
+  "pages": [],
+  "none": [
+    {
+      "folder": "across",
+      "name": "Across"
+    },
+    {
+      "folder": "aloud",
+      "name": "Aloud"
+    },
+    {
+      "folder": "as-others-see",
+      "name": "As Others See"
+    },
+    {
+      "folder": "backbeat",
+      "name": "Backbeat"
+    },
+    {
+      "folder": "ballpark",
+      "name": "Ballpark"
+    },
+    {
+      "folder": "best-fit",
+      "name": "Best Fit"
+    },
+    {
+      "folder": "binary-clock",
+      "name": "Binary Clock"
+    },
+    {
+      "folder": "binder",
+      "name": "Binder"
+    },
+    {
+      "folder": "birds-arent-real",
+      "name": "Birds Aren't Real"
+    },
+    {
+      "folder": "blind-spot",
+      "name": "Blind Spot"
+    },
+    {
+      "folder": "blueline",
+      "name": "Blueline"
+    },
+    {
+      "folder": "booth",
+      "name": "Booth"
+    },
+    {
+      "folder": "broadsheet",
+      "name": "Broadsheet"
+    },
+    {
+      "folder": "bulb",
+      "name": "Bulb"
+    },
+    {
+      "folder": "by-ear",
+      "name": "By Ear"
+    },
+    {
+      "folder": "by-eye",
+      "name": "By Eye"
+    },
+    {
+      "folder": "by-numbers",
+      "name": "By Numbers"
+    },
+    {
+      "folder": "cadence",
+      "name": "Cadence"
+    },
+    {
+      "folder": "cam",
+      "name": "Cam"
+    },
+    {
+      "folder": "capo",
+      "name": "Capo"
+    },
+    {
+      "folder": "chance",
+      "name": "Chance"
+    },
+    {
+      "folder": "chapbook",
+      "name": "Chapbook"
+    },
+    {
+      "folder": "chime",
+      "name": "Chime"
+    },
+    {
+      "folder": "chorus",
+      "name": "Chorus"
+    },
+    {
+      "folder": "clip",
+      "name": "Clip"
+    },
+    {
+      "folder": "clutch",
+      "name": "Clutch"
+    },
+    {
+      "folder": "contour",
+      "name": "Contour"
+    },
+    {
+      "folder": "contrail",
+      "name": "Contrail"
+    },
+    {
+      "folder": "crosstalk",
+      "name": "Crosstalk"
+    },
+    {
+      "folder": "cutout",
+      "name": "Cutout"
+    },
+    {
+      "folder": "dew-point",
+      "name": "Dew Point"
+    },
+    {
+      "folder": "dish-up",
+      "name": "Dish Up"
+    },
+    {
+      "folder": "drawn-sound",
+      "name": "Drawn Sound"
+    },
+    {
+      "folder": "drop",
+      "name": "Drop"
+    },
+    {
+      "folder": "dye-lot",
+      "name": "Dye Lot"
+    },
+    {
+      "folder": "echo-chamber",
+      "name": "Echo Chamber"
+    },
+    {
+      "folder": "egg-drop",
+      "name": "Egg Drop"
+    },
+    {
+      "folder": "eggmarket",
+      "name": "Eggmarket"
+    },
+    {
+      "folder": "eggsponential",
+      "name": "Eggsponential"
+    },
+    {
+      "folder": "either-or",
+      "name": "Either Or"
+    },
+    {
+      "folder": "endpaper",
+      "name": "Endpaper"
+    },
+    {
+      "folder": "enhance",
+      "name": "Enhance"
+    },
+    {
+      "folder": "enough",
+      "name": "Enough"
+    },
+    {
+      "folder": "epicycle",
+      "name": "Epicycle"
+    },
+    {
+      "folder": "ether",
+      "name": "Ether"
+    },
+    {
+      "folder": "fair-share",
+      "name": "Fair Share"
+    },
+    {
+      "folder": "farmula1",
+      "name": "Farmula 1"
+    },
+    {
+      "folder": "favicon-kit",
+      "name": "Favicon Kit"
+    },
+    {
+      "folder": "five-stars",
+      "name": "Five Stars"
+    },
+    {
+      "folder": "flatbed",
+      "name": "Flatbed"
+    },
+    {
+      "folder": "fledge",
+      "name": "Fledge"
+    },
+    {
+      "folder": "flipbook",
+      "name": "Flipbook"
+    },
+    {
+      "folder": "focus",
+      "name": "Focus"
+    },
+    {
+      "folder": "footprints",
+      "name": "Footprints"
+    },
+    {
+      "folder": "forage",
+      "name": "Forage"
+    },
+    {
+      "folder": "forever-qr",
+      "name": "Forever QR"
+    },
+    {
+      "folder": "from-here",
+      "name": "From Here"
+    },
+    {
+      "folder": "fulcrum",
+      "name": "Fulcrum"
+    },
+    {
+      "folder": "galley",
+      "name": "Galley"
+    },
+    {
+      "folder": "gamut",
+      "name": "Gamut"
+    },
+    {
+      "folder": "gnomon",
+      "name": "Gnomon"
+    },
+    {
+      "folder": "graphle",
+      "name": "Graphle"
+    },
+    {
+      "folder": "gridline",
+      "name": "Gridline"
+    },
+    {
+      "folder": "harmonograph",
+      "name": "Harmonograph"
+    },
+    {
+      "folder": "heat-loss",
+      "name": "Heat Loss"
+    },
+    {
+      "folder": "hemiola",
+      "name": "Hemiola"
+    },
+    {
+      "folder": "hindsight",
+      "name": "Hindsight"
+    },
+    {
+      "folder": "homing",
+      "name": "Homing"
+    },
+    {
+      "folder": "hue-and-cry",
+      "name": "Hue and Cry"
+    },
+    {
+      "folder": "hunt",
+      "name": "Hunt"
+    },
+    {
+      "folder": "hush",
+      "name": "Hush"
+    },
+    {
+      "folder": "imprint",
+      "name": "Imprint"
+    },
+    {
+      "folder": "in-case",
+      "name": "In Case"
+    },
+    {
+      "folder": "invoice-forge",
+      "name": "Invoice Forge"
+    },
+    {
+      "folder": "keel",
+      "name": "Keel"
+    },
+    {
+      "folder": "kerf",
+      "name": "Kerf"
+    },
+    {
+      "folder": "kindred",
+      "name": "Kindred"
+    },
+    {
+      "folder": "label-sheet",
+      "name": "Label Sheet"
+    },
+    {
+      "folder": "landing",
+      "name": "Landing"
+    },
+    {
+      "folder": "lantern",
+      "name": "Lantern"
+    },
+    {
+      "folder": "lark",
+      "name": "Lark"
+    },
+    {
+      "folder": "legible",
+      "name": "Legible"
+    },
+    {
+      "folder": "lens",
+      "name": "Lens"
+    },
+    {
+      "folder": "likewise",
+      "name": "Likewise"
+    },
+    {
+      "folder": "linchpin",
+      "name": "Linchpin"
+    },
+    {
+      "folder": "linkage",
+      "name": "Linkage"
+    },
+    {
+      "folder": "load",
+      "name": "Load"
+    },
+    {
+      "folder": "long-odds",
+      "name": "Long Odds"
+    },
+    {
+      "folder": "longhand",
+      "name": "Longhand"
+    },
+    {
+      "folder": "look",
+      "name": "Look"
+    },
+    {
+      "folder": "lumen",
+      "name": "Lumen"
+    },
+    {
+      "folder": "mitre",
+      "name": "Mitre"
+    },
+    {
+      "folder": "motif",
+      "name": "Motif"
+    },
+    {
+      "folder": "murmuration",
+      "name": "Murmuration"
+    },
+    {
+      "folder": "music-box",
+      "name": "Music Box"
+    },
+    {
+      "folder": "negative",
+      "name": "Negative"
+    },
+    {
+      "folder": "next-word",
+      "name": "Next Word"
+    },
+    {
+      "folder": "night-of",
+      "name": "Night Of"
+    },
+    {
+      "folder": "off-book",
+      "name": "Off Book"
+    },
+    {
+      "folder": "orbit",
+      "name": "Orbit"
+    },
+    {
+      "folder": "own-voice",
+      "name": "Own Voice"
+    },
+    {
+      "folder": "oxbow",
+      "name": "Oxbow"
+    },
+    {
+      "folder": "page-turn",
+      "name": "Page Turn"
+    },
+    {
+      "folder": "passport-photo",
+      "name": "Passport Photo"
+    },
+    {
+      "folder": "pendulum",
+      "name": "Pendulum"
+    },
+    {
+      "folder": "peppercorn",
+      "name": "Peppercorn"
+    },
+    {
+      "folder": "phrasebook",
+      "name": "Phrasebook"
+    },
+    {
+      "folder": "pigment",
+      "name": "Pigment"
+    },
+    {
+      "folder": "pivot",
+      "name": "Pivot"
+    },
+    {
+      "folder": "plan-b",
+      "name": "Plan B"
+    },
+    {
+      "folder": "pop-up",
+      "name": "Pop-Up"
+    },
+    {
+      "folder": "prism",
+      "name": "Prism"
+    },
+    {
+      "folder": "prompter",
+      "name": "Prompter"
+    },
+    {
+      "folder": "pulse",
+      "name": "Pulse"
+    },
+    {
+      "folder": "punchcard",
+      "name": "Punchcard"
+    },
+    {
+      "folder": "rattle",
+      "name": "Rattle"
+    },
+    {
+      "folder": "receipts",
+      "name": "Receipts"
+    },
+    {
+      "folder": "redacted",
+      "name": "REDACTED"
+    },
+    {
+      "folder": "redline",
+      "name": "Redline"
+    },
+    {
+      "folder": "rehearse",
+      "name": "Rehearse"
+    },
+    {
+      "folder": "relay",
+      "name": "Relay"
+    },
+    {
+      "folder": "relief",
+      "name": "Relief"
+    },
+    {
+      "folder": "replay",
+      "name": "Replay"
+    },
+    {
+      "folder": "retort",
+      "name": "Retort"
+    },
+    {
+      "folder": "ripple",
+      "name": "Ripple"
+    },
+    {
+      "folder": "rota",
+      "name": "Rota"
+    },
+    {
+      "folder": "rote",
+      "name": "Rote"
+    },
+    {
+      "folder": "round",
+      "name": "Round"
+    },
+    {
+      "folder": "route-card",
+      "name": "Route Card"
+    },
+    {
+      "folder": "rule-of-thumb",
+      "name": "Rule of Thumb"
+    },
+    {
+      "folder": "rummage",
+      "name": "Rummage"
+    },
+    {
+      "folder": "sag",
+      "name": "Sag"
+    },
+    {
+      "folder": "sampler",
+      "name": "Sampler"
+    },
+    {
+      "folder": "seating",
+      "name": "Seating"
+    },
+    {
+      "folder": "second-draft",
+      "name": "Second Draft"
+    },
+    {
+      "folder": "setter",
+      "name": "Setter"
+    },
+    {
+      "folder": "settle",
+      "name": "Settle"
+    },
+    {
+      "folder": "shibori",
+      "name": "Shibori"
+    },
+    {
+      "folder": "shrinkwrap",
+      "name": "Shrinkwrap"
+    },
+    {
+      "folder": "sidelong",
+      "name": "Sidelong"
+    },
+    {
+      "folder": "signet",
+      "name": "Signet"
+    },
+    {
+      "folder": "singalong",
+      "name": "Singalong"
+    },
+    {
+      "folder": "singing-sand",
+      "name": "Singing Sand"
+    },
+    {
+      "folder": "sixfold",
+      "name": "Sixfold"
+    },
+    {
+      "folder": "sixth-sense",
+      "name": "Sixth Sense"
+    },
+    {
+      "folder": "slipstream",
+      "name": "Slipstream"
+    },
+    {
+      "folder": "slow-look",
+      "name": "Slow Look"
+    },
+    {
+      "folder": "snowball",
+      "name": "Snowball"
+    },
+    {
+      "folder": "sounding",
+      "name": "Sounding"
+    },
+    {
+      "folder": "splice",
+      "name": "Splice"
+    },
+    {
+      "folder": "spoken-for",
+      "name": "Spoken For"
+    },
+    {
+      "folder": "spots",
+      "name": "Spots"
+    },
+    {
+      "folder": "stare",
+      "name": "Stare"
+    },
+    {
+      "folder": "steady",
+      "name": "Steady"
+    },
+    {
+      "folder": "stencil",
+      "name": "Stencil"
+    },
+    {
+      "folder": "stepping-stones",
+      "name": "Stepping Stones"
+    },
+    {
+      "folder": "steward",
+      "name": "Steward"
+    },
+    {
+      "folder": "stillness",
+      "name": "Stillness"
+    },
+    {
+      "folder": "story-stick",
+      "name": "Story Stick"
+    },
+    {
+      "folder": "strung",
+      "name": "Strung"
+    },
+    {
+      "folder": "subtext",
+      "name": "Subtext"
+    },
+    {
+      "folder": "sums",
+      "name": "Sums"
+    },
+    {
+      "folder": "suntrap",
+      "name": "Suntrap"
+    },
+    {
+      "folder": "swatch",
+      "name": "Swatch"
+    },
+    {
+      "folder": "swell",
+      "name": "Swell"
+    },
+    {
+      "folder": "tada",
+      "name": "Ta-da"
+    },
+    {
+      "folder": "tailback",
+      "name": "Tailback"
+    },
+    {
+      "folder": "take",
+      "name": "Take"
+    },
+    {
+      "folder": "tell",
+      "name": "Tell"
+    },
+    {
+      "folder": "this-day",
+      "name": "This Day"
+    },
+    {
+      "folder": "tinge",
+      "name": "Tinge"
+    },
+    {
+      "folder": "tip-screen",
+      "name": "Tip Screen"
+    },
+    {
+      "folder": "topcoat",
+      "name": "Topcoat"
+    },
+    {
+      "folder": "trace",
+      "name": "Trace"
+    },
+    {
+      "folder": "truss",
+      "name": "Truss"
+    },
+    {
+      "folder": "tuning-fork",
+      "name": "Tuning Fork"
+    },
+    {
+      "folder": "tunnel-book",
+      "name": "Tunnel Book"
+    },
+    {
+      "folder": "twelve",
+      "name": "Twelve"
+    },
+    {
+      "folder": "twill",
+      "name": "Twill"
+    },
+    {
+      "folder": "underscore",
+      "name": "Underscore"
+    },
+    {
+      "folder": "unfold",
+      "name": "Unfold"
+    },
+    {
+      "folder": "unison",
+      "name": "Unison"
+    },
+    {
+      "folder": "unplug",
+      "name": "Unplug"
+    },
+    {
+      "folder": "veil",
+      "name": "Veil"
+    },
+    {
+      "folder": "verbatim",
+      "name": "Verbatim"
+    },
+    {
+      "folder": "vita",
+      "name": "Vita"
+    },
+    {
+      "folder": "vowel",
+      "name": "Vowel"
+    },
+    {
+      "folder": "warp",
+      "name": "IsoKeys"
+    },
+    {
+      "folder": "wash",
+      "name": "Wash"
+    },
+    {
+      "folder": "watershed",
+      "name": "Watershed"
+    },
+    {
+      "folder": "weigh",
+      "name": "Weigh"
+    },
+    {
+      "folder": "window-seat",
+      "name": "Window Seat"
+    },
+    {
+      "folder": "winnow",
+      "name": "Winnow"
+    },
+    {
+      "folder": "woodshed",
+      "name": "Woodshed"
+    },
+    {
+      "folder": "yardstick",
+      "name": "Yardstick"
+    },
+    {
+      "folder": "zenith",
+      "name": "Zenith"
+    }
+  ]
+}
