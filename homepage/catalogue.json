@@ -1319,7 +1319,8 @@
         {
           "folder": "legible",
           "by": [
-            "file"
+            "file",
+            "hand"
           ]
         },
         {
@@ -1371,7 +1372,8 @@
           "folder": "aloud",
           "by": [
             "file",
-            "paste"
+            "paste",
+            "hand"
           ]
         },
         {
@@ -3066,7 +3068,8 @@
           "kind": "text",
           "by": [
             "file",
-            "paste"
+            "paste",
+            "hand"
           ],
           "note": "Text to read aloud"
         },
@@ -4883,7 +4886,8 @@
         {
           "kind": "text",
           "by": [
-            "file"
+            "file",
+            "hand"
           ]
         },
         {
