@@ -1048,6 +1048,13 @@
           ]
         },
         {
+          "folder": "vanish",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
           "folder": "veil",
           "by": [
             "file",
@@ -8392,6 +8399,12 @@
           ]
         },
         {
+          "folder": "vanish",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
           "folder": "zenith",
           "files": [
             "look.js"
@@ -11713,6 +11726,26 @@
           "note": "The list to cancel, as CSV"
         }
       ],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
+      "folder": "vanish",
+      "name": "Vanish",
+      "blurb": "Rub a thing out of a photo. Nothing uploaded.",
+      "group": "images",
+      "listed": false,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A photo to rub a thing out of"
+        }
+      ],
+      "gives": [],
       "engines": [],
       "borrowedBy": []
     },
