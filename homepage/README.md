@@ -19,7 +19,7 @@ The page follows the system's light or dark setting. Every colour is a `light-da
 - `index.html`: the whole page: markup, styles, the two sheets, their script, the wordmark and the product marks in one file. Fonts load from Google Fonts. The only other request is the ideas form's POST, sent only when someone submits it. No build step.
 - `favicon.svg`: the icon.
 - `projects.json`: the shipped pages as JSON, `{ v: 1, pages: [{ folder, name, blurb, group, url }] }`, one entry for every project "All the web apps" lists, sorted by folder. Generated, never edited by hand; served at `https://www.yeetsoft.net/projects.json` and read by the ideas screen.
-- `catalogue.json`: what the pages take and give, gathered from each project's `contract.json`, with the kinds, the records and the pages that have no contract yet. Generated beside `projects.json` (and `docs/catalogue.md` for people), never edited by hand; served at `https://pages.yeetsoft.net/homepage/catalogue.json`. See `docs/composition.md`.
+- `catalogue.json`: what the pages take and give, gathered from each project's `contract.json`, with the kinds and the records. Generated beside `projects.json` (and `docs/catalogue.md` for people), never edited by hand; served at `https://pages.yeetsoft.net/homepage/catalogue.json`. See `docs/composition.md`.
 - `marks/`: one SVG per featured tool (`<folder>.svg`), shown on its card in Featured. Added by hand; the generator only checks the file is there.
 
 Anything else in this folder is not part of the page.

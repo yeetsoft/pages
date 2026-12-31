@@ -830,6 +830,13 @@
           ]
         },
         {
+          "folder": "how-many",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
           "folder": "imprint",
           "by": [
             "file",
@@ -7379,6 +7386,26 @@
       "borrowedBy": []
     },
     {
+      "folder": "how-many",
+      "name": "How Many",
+      "blurb": "Count things in a photo by tapping one. Nothing uploaded.",
+      "group": "images",
+      "listed": false,
+      "takes": [
+        {
+          "kind": "image",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "A photo to count things in"
+        }
+      ],
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
       "folder": "hue-and-cry",
       "name": "Hue and Cry",
       "blurb": "Sing, and your voice paints: the note is the colour.",
@@ -10483,6 +10510,17 @@
       "borrowedBy": []
     },
     {
+      "folder": "star-wheel",
+      "name": "Star Wheel",
+      "blurb": "A turning map of the night sky, made for your own town.",
+      "group": "home",
+      "listed": false,
+      "takes": [],
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
       "folder": "stare",
       "name": "Stare",
       "blurb": "A 3D picture hidden in a pattern, from your photo or words.",
@@ -12227,16 +12265,6 @@
       "gives": [],
       "engines": [],
       "borrowedBy": []
-    }
-  ],
-  "none": [
-    {
-      "folder": "how-many",
-      "name": "How Many"
-    },
-    {
-      "folder": "star-wheel",
-      "name": "Star Wheel"
     }
   ]
 }
