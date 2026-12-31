@@ -8341,6 +8341,12 @@
           ]
         },
         {
+          "folder": "star-wheel",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
           "folder": "stepping-stones",
           "files": [
             "look.js"
@@ -12227,6 +12233,10 @@
     {
       "folder": "how-many",
       "name": "How Many"
+    },
+    {
+      "folder": "star-wheel",
+      "name": "Star Wheel"
     }
   ]
 }
