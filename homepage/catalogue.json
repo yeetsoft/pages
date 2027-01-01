@@ -10280,7 +10280,7 @@
       "name": "Sight Read",
       "blurb": "A new line of music every time, marked as you play it.",
       "group": "sound",
-      "listed": false,
+      "listed": true,
       "takes": [
         {
           "kind": "sight-read.lines",

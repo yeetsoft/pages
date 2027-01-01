@@ -996,6 +996,13 @@
       "url": "https://pages.yeetsoft.net/sidelong/"
     },
     {
+      "folder": "sight-read",
+      "name": "Sight Read",
+      "blurb": "A new line of music every time, marked as you play it.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/sight-read/"
+    },
+    {
       "folder": "signet",
       "name": "Signet",
       "blurb": "Sign and date a PDF in the browser, nothing uploaded.",
