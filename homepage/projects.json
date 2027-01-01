@@ -1115,6 +1115,13 @@
       "url": "https://pages.yeetsoft.net/spots/"
     },
     {
+      "folder": "standby",
+      "name": "Standby",
+      "blurb": "What a home draws while it sleeps, and where it goes.",
+      "group": "home",
+      "url": "https://pages.yeetsoft.net/standby/"
+    },
+    {
       "folder": "star-wheel",
       "name": "Star Wheel",
       "blurb": "A turning map of the night sky, made for your own town.",

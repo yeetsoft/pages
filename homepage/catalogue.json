@@ -10982,7 +10982,7 @@
       "name": "Standby",
       "blurb": "What a home draws while it sleeps, and where it goes.",
       "group": "home",
-      "listed": false,
+      "listed": true,
       "takes": [
         {
           "kind": "table",
