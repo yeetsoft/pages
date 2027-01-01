@@ -1437,6 +1437,12 @@
           ]
         },
         {
+          "folder": "sight-read",
+          "by": [
+            "device"
+          ]
+        },
+        {
           "folder": "singalong",
           "by": [
             "file"
@@ -10284,6 +10290,13 @@
           "v": 1,
           "prefix": "s1.",
           "note": "A line of music, by its link"
+        },
+        {
+          "kind": "audio",
+          "by": [
+            "device"
+          ],
+          "note": "The microphone, for one played line"
         }
       ],
       "gives": [
