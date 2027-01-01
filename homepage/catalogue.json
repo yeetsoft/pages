@@ -8543,6 +8543,12 @@
           ]
         },
         {
+          "folder": "marble-run",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
           "folder": "mitre",
           "files": [
             "look.js"
@@ -8656,6 +8662,17 @@
           "note": "The plan, to send"
         }
       ],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
+      "folder": "marble-run",
+      "name": "Marble Run",
+      "blurb": "Build ramps and chime bars, and the marbles play a tune.",
+      "group": "sound",
+      "listed": false,
+      "takes": [],
+      "gives": [],
       "engines": [],
       "borrowedBy": []
     },
