@@ -1373,6 +1373,12 @@
           ]
         },
         {
+          "folder": "changes",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "chime",
           "by": [
             "device"
@@ -5769,6 +5775,25 @@
       "borrowedBy": []
     },
     {
+      "folder": "changes",
+      "name": "Changes",
+      "blurb": "The chords of a song you own, in time. Nothing uploaded.",
+      "group": "sound",
+      "listed": false,
+      "takes": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "A song to read the chords of"
+        }
+      ],
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
       "folder": "chapbook",
       "name": "Chapbook",
       "blurb": "Any PDF as a booklet or zine to fold. Nothing uploaded.",
@@ -8564,6 +8589,12 @@
         },
         {
           "folder": "cam",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "changes",
           "files": [
             "look.js"
           ]
