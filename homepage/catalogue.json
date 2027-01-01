@@ -1999,6 +1999,12 @@
           ]
         },
         {
+          "folder": "home-row",
+          "by": [
+            "paste"
+          ]
+        },
+        {
           "folder": "label-sheet",
           "by": [
             "file"
@@ -7519,6 +7525,25 @@
       "borrowedBy": []
     },
     {
+      "folder": "home-row",
+      "name": "Home Row",
+      "blurb": "Learn to type on your own words. Nothing uploaded.",
+      "group": "home",
+      "listed": false,
+      "takes": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "Your own words, to type"
+        }
+      ],
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
       "folder": "homing",
       "name": "Homing",
       "blurb": "Hold up your phone and see where home is.",
@@ -8489,6 +8514,12 @@
         },
         {
           "folder": "grue",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "home-row",
           "files": [
             "look.js"
           ]
