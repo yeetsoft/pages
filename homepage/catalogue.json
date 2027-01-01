@@ -1705,6 +1705,12 @@
           ]
         },
         {
+          "folder": "standby",
+          "by": [
+            "device"
+          ]
+        },
+        {
           "folder": "subtext",
           "by": [
             "file"
@@ -10985,6 +10991,13 @@
             "file"
           ],
           "note": "The same, saved as a .txt file"
+        },
+        {
+          "kind": "video",
+          "by": [
+            "device"
+          ],
+          "note": "The camera, on the meter's light"
         }
       ],
       "gives": [],
