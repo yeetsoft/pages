@@ -5798,7 +5798,7 @@
       "name": "Changes",
       "blurb": "The chords of a song you own, in time. Nothing uploaded.",
       "group": "sound",
-      "listed": false,
+      "listed": true,
       "takes": [
         {
           "kind": "audio",
