@@ -2064,6 +2064,12 @@
           ]
         },
         {
+          "folder": "standby",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "steady",
           "by": [
             "file"
@@ -2256,6 +2262,12 @@
           "by": [
             "file",
             "paste"
+          ]
+        },
+        {
+          "folder": "standby",
+          "by": [
+            "file"
           ]
         },
         {
@@ -10928,7 +10940,22 @@
       "blurb": "What a home draws while it sleeps, and where it goes.",
       "group": "home",
       "listed": false,
-      "takes": [],
+      "takes": [
+        {
+          "kind": "table",
+          "by": [
+            "file"
+          ],
+          "note": "A supplier's file of use, as CSV"
+        },
+        {
+          "kind": "text",
+          "by": [
+            "file"
+          ],
+          "note": "The same, saved as a .txt file"
+        }
+      ],
       "gives": [],
       "engines": [],
       "borrowedBy": []
