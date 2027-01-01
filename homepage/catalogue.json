@@ -1871,6 +1871,12 @@
           ]
         },
         {
+          "folder": "standby",
+          "by": [
+            "paste"
+          ]
+        },
+        {
           "folder": "steady",
           "by": [
             "paste"
@@ -11000,7 +11006,15 @@
           "note": "The camera, on the meter's light"
         }
       ],
-      "gives": [],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "paste"
+          ],
+          "note": "The list of what was found"
+        }
+      ],
       "engines": [],
       "borrowedBy": []
     },
