@@ -667,6 +667,13 @@
       "url": "https://pages.yeetsoft.net/lumen/"
     },
     {
+      "folder": "marble-run",
+      "name": "Marble Run",
+      "blurb": "Build ramps and chime bars, and the marbles play a tune.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/marble-run/"
+    },
+    {
       "folder": "mitre",
       "name": "Mitre",
       "blurb": "Saw settings for any corner, and how to hold each piece.",

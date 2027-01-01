@@ -8731,7 +8731,7 @@
       "name": "Marble Run",
       "blurb": "Build ramps and chime bars, and the marbles play a tune.",
       "group": "sound",
-      "listed": false,
+      "listed": true,
       "takes": [
         {
           "kind": "marble-run.board",
