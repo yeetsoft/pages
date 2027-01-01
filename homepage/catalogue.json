@@ -6030,7 +6030,7 @@
       "name": "Cog",
       "blurb": "Toothed wheels that really mesh, at true size to cut.",
       "group": "home",
-      "listed": false,
+      "listed": true,
       "takes": [],
       "gives": [
         {
