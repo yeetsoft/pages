@@ -37,6 +37,13 @@
       "url": "https://pages.yeetsoft.net/ballpark/"
     },
     {
+      "folder": "baton",
+      "name": "Baton",
+      "blurb": "Beat time with one hand and an orchestra follows.",
+      "group": "sound",
+      "url": "https://pages.yeetsoft.net/baton/"
+    },
+    {
       "folder": "best-fit",
       "name": "Best Fit",
       "blurb": "Is the trend real? The line through your points, in words.",

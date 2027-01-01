@@ -5099,7 +5099,7 @@
       "name": "Baton",
       "blurb": "Beat time with one hand and an orchestra follows.",
       "group": "sound",
-      "listed": false,
+      "listed": true,
       "takes": [
         {
           "kind": "video",
