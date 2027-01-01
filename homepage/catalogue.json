@@ -8658,6 +8658,12 @@
           ]
         },
         {
+          "folder": "standby",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
           "folder": "star-wheel",
           "files": [
             "look.js"
@@ -10882,6 +10888,17 @@
           "note": "The hide or a tile as a PNG, or a GIF film"
         }
       ],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
+      "folder": "standby",
+      "name": "Standby",
+      "blurb": "What a home draws while it sleeps, and where it goes.",
+      "group": "home",
+      "listed": false,
+      "takes": [],
+      "gives": [],
       "engines": [],
       "borrowedBy": []
     },
