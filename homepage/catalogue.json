@@ -1119,6 +1119,12 @@
           ]
         },
         {
+          "folder": "cog",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "favicon-kit",
           "by": [
             "file"
@@ -5955,6 +5961,25 @@
       "borrowedBy": []
     },
     {
+      "folder": "cog",
+      "name": "Cog",
+      "blurb": "Toothed wheels that really mesh, at true size to cut.",
+      "group": "home",
+      "listed": false,
+      "takes": [],
+      "gives": [
+        {
+          "kind": "svg",
+          "by": [
+            "file"
+          ],
+          "note": "The wheels to cut, as a drawing"
+        }
+      ],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
       "folder": "contour",
       "name": "Contour",
       "blurb": "Draw a map's lines and see the hill they make.",
@@ -8527,6 +8552,12 @@
         },
         {
           "folder": "cam",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "cog",
           "files": [
             "look.js"
           ]
