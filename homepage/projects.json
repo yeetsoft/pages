@@ -1010,6 +1010,13 @@
       "url": "https://pages.yeetsoft.net/signet/"
     },
     {
+      "folder": "signpost",
+      "name": "Signpost",
+      "blurb": "Read the letters of the place you are going, in an hour.",
+      "group": "money",
+      "url": "https://pages.yeetsoft.net/signpost/"
+    },
+    {
       "folder": "singalong",
       "name": "Singalong",
       "blurb": "Your own songs with the singer out and the words in time.",

@@ -10375,7 +10375,7 @@
       "name": "Signpost",
       "blurb": "Read the letters of the place you are going, in an hour.",
       "group": "money",
-      "listed": false,
+      "listed": true,
       "takes": [],
       "gives": [],
       "engines": [],
