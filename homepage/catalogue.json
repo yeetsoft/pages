@@ -1780,6 +1780,13 @@
           ]
         },
         {
+          "folder": "changes",
+          "by": [
+            "file",
+            "paste"
+          ]
+        },
+        {
           "folder": "clutch",
           "by": [
             "paste"
@@ -5801,7 +5808,16 @@
           "note": "A song to read the chords of"
         }
       ],
-      "gives": [],
+      "gives": [
+        {
+          "kind": "text",
+          "by": [
+            "file",
+            "paste"
+          ],
+          "note": "The chart, as the text Capo opens"
+        }
+      ],
       "engines": [],
       "borrowedBy": []
     },
