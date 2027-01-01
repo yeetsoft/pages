@@ -3556,6 +3556,28 @@
       ]
     },
     {
+      "kind": "home-row.progress",
+      "owner": "home-row",
+      "v": 1,
+      "prefix": null,
+      "writers": [
+        {
+          "folder": "home-row",
+          "by": [
+            "file"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "home-row",
+          "by": [
+            "file"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "hunt.card",
       "owner": "hunt",
       "v": 1,
@@ -7559,9 +7581,26 @@
             "paste"
           ],
           "note": "Your own words, to type"
+        },
+        {
+          "kind": "home-row.progress",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "Timings, chart, layout and lesson, without the text"
         }
       ],
-      "gives": [],
+      "gives": [
+        {
+          "kind": "home-row.progress",
+          "by": [
+            "file"
+          ],
+          "v": 1,
+          "note": "Timings, chart, layout and lesson, without the text"
+        }
+      ],
       "engines": [],
       "borrowedBy": []
     },
