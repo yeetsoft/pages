@@ -7294,9 +7294,9 @@
     {
       "folder": "grue",
       "name": "Grue",
-      "blurb": "Name eighty colours and see where your blue ends.",
+      "blurb": "See where your blue ends, beside 110 languages' maps.",
       "group": "games",
-      "listed": false,
+      "listed": true,
       "takes": [
         {
           "kind": "grue.map",
