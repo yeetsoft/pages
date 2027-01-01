@@ -8495,6 +8495,12 @@
           ]
         },
         {
+          "folder": "signpost",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
           "folder": "star-wheel",
           "files": [
             "look.js"
@@ -10344,6 +10350,17 @@
           "note": "The signed PDF"
         }
       ],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
+      "folder": "signpost",
+      "name": "Signpost",
+      "blurb": "Read the letters of the place you are going, in an hour.",
+      "group": "money",
+      "listed": false,
+      "takes": [],
+      "gives": [],
       "engines": [],
       "borrowedBy": []
     },
