@@ -3440,6 +3440,28 @@
       ]
     },
     {
+      "kind": "grue.map",
+      "owner": "grue",
+      "v": 1,
+      "prefix": "grue1.",
+      "writers": [
+        {
+          "folder": "grue",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "grue",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "harmonograph.figure",
       "owner": "harmonograph",
       "v": 1,
@@ -7275,8 +7297,28 @@
       "blurb": "Name eighty colours and see where your blue ends.",
       "group": "games",
       "listed": false,
-      "takes": [],
-      "gives": [],
+      "takes": [
+        {
+          "kind": "grue.map",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "grue1.",
+          "note": "A friend's colour words, to compare"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "grue.map",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "grue1.",
+          "note": "Your colour words and eighty answers, to send"
+        }
+      ],
       "engines": [],
       "borrowedBy": []
     },
