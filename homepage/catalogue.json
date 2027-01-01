@@ -1266,6 +1266,12 @@
           ]
         },
         {
+          "folder": "baton",
+          "by": [
+            "file"
+          ]
+        },
+        {
           "folder": "booth",
           "by": [
             "file",
@@ -5103,7 +5109,15 @@
           "note": "The camera, to follow your hand"
         }
       ],
-      "gives": [],
+      "gives": [
+        {
+          "kind": "audio",
+          "by": [
+            "file"
+          ],
+          "note": "A performance, as WAV"
+        }
+      ],
       "engines": [],
       "borrowedBy": []
     },
