@@ -7573,7 +7573,7 @@
       "name": "Home Row",
       "blurb": "Learn to type on your own words. Nothing uploaded.",
       "group": "home",
-      "listed": false,
+      "listed": true,
       "takes": [
         {
           "kind": "text",
