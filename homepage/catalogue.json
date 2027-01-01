@@ -3871,6 +3871,28 @@
       ]
     },
     {
+      "kind": "marble-run.board",
+      "owner": "marble-run",
+      "v": 1,
+      "prefix": "b1.",
+      "writers": [
+        {
+          "folder": "marble-run",
+          "by": [
+            "link"
+          ]
+        }
+      ],
+      "readers": [
+        {
+          "folder": "marble-run",
+          "by": [
+            "link"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "motif.pattern",
       "owner": "motif",
       "v": 1,
@@ -8671,8 +8693,28 @@
       "blurb": "Build ramps and chime bars, and the marbles play a tune.",
       "group": "sound",
       "listed": false,
-      "takes": [],
-      "gives": [],
+      "takes": [
+        {
+          "kind": "marble-run.board",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "b1.",
+          "note": "A board, to open and play"
+        }
+      ],
+      "gives": [
+        {
+          "kind": "marble-run.board",
+          "by": [
+            "link"
+          ],
+          "v": 1,
+          "prefix": "b1.",
+          "note": "The board, to send"
+        }
+      ],
       "engines": [],
       "borrowedBy": []
     },
