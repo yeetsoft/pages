@@ -7270,6 +7270,17 @@
       "borrowedBy": []
     },
     {
+      "folder": "grue",
+      "name": "Grue",
+      "blurb": "Name eighty colours and see where your blue ends.",
+      "group": "games",
+      "listed": false,
+      "takes": [],
+      "gives": [],
+      "engines": [],
+      "borrowedBy": []
+    },
+    {
       "folder": "hand-over",
       "name": "Hand-over",
       "blurb": "Passes a file from one page to the next, no download.",
@@ -8430,6 +8441,12 @@
         },
         {
           "folder": "gnomon",
+          "files": [
+            "look.js"
+          ]
+        },
+        {
+          "folder": "grue",
           "files": [
             "look.js"
           ]
